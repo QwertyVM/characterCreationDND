@@ -22,6 +22,7 @@ import {
   LevelChoicesInput,
   OriginFeatChoicesInput,
   SpeciesChoicesInput,
+  StepErrorsMap,
 } from '../types/character';
 import {
   ABILITY_KEYS,
@@ -270,73 +271,81 @@ export function createDefaultCombatState(): CombatState {
   };
 }
 
-export function validateLevel1Input(input: CreateCharacterInput): string[] {
-  const errors: string[] = [];
+export function validateLevel1ByStep(input: CreateCharacterInput): StepErrorsMap {
+  const stepErrors: StepErrorsMap = {
+    class: [],
+    species: [],
+    background: [],
+    abilities: [],
+    spells: [],
+    equipment: [],
+    identity: [],
+  };
 
   if (!input.name || !input.name.trim()) {
-    errors.push('El personaje debe tener un nombre.');
+    stepErrors.identity.push('El personaje debe tener un nombre.');
   }
 
   const cls = compendium.getClass(input.classId);
-  if (!cls) errors.push(`Clase no encontrada: ${input.classId}`);
+  if (!cls) stepErrors.class.push(`Clase no encontrada: ${input.classId}`);
 
   const bg = compendium.getBackground(input.backgroundId);
-  if (!bg) errors.push(`Trasfondo no encontrado: ${input.backgroundId}`);
+  if (!bg) stepErrors.background.push(`Trasfondo no encontrado: ${input.backgroundId}`);
 
   const species = compendium.getSpecies(input.speciesId);
-  if (!species) errors.push(`Especie no encontrada: ${input.speciesId}`);
+  if (!species) stepErrors.species.push(`Especie no encontrada: ${input.speciesId}`);
 
-  if (!cls || !bg || !species) return errors;
+  if (!cls || !bg || !species) return stepErrors;
 
-  // Validate abilities & background bonuses
-  errors.push(...validateBaseAbilities(input.abilityMethod, input.baseAbilities));
-  errors.push(
+  // Abilities & background bonuses
+  stepErrors.abilities.push(...validateBaseAbilities(input.abilityMethod, input.baseAbilities));
+  stepErrors.abilities.push(
     ...validateBackgroundBonuses(bg, input.baseAbilities, input.backgroundChoices?.abilityBonuses || {})
   );
 
-  // Validate background origin feat choices (Habilidoso, Músico, Fabricante, Iniciado en la magia)
+  // Background origin feat choices (Habilidoso, Músico, Fabricante, Iniciado en la magia)
   validateOriginFeatChoices(
     bg.originFeatId,
     `Trasfondo ${bg.name}`,
     input.backgroundChoices?.originFeatChoices,
-    errors
+    stepErrors.background
   );
 
-  // Validate species choices
+  // Species choices
   if (!input.speciesChoices?.size || !species.sizeOptions.includes(input.speciesChoices.size)) {
-    errors.push(`Tamaño inválido para ${species.name}. Opciones válidas: ${species.sizeOptions.join(', ')}.`);
+    stepErrors.species.push(`Tamaño inválido para ${species.name}. Opciones válidas: ${species.sizeOptions.join(', ')}.`);
   }
   const lineageChoice = species.choices?.find(c => c.id === 'lineage');
   if (lineageChoice) {
     const validIds = new Set((lineageChoice.options || []).map(o => o.id));
     if (!input.speciesChoices.lineage || !validIds.has(input.speciesChoices.lineage)) {
-      errors.push(`Debes elegir ${lineageChoice.label} para la especie ${species.name}.`);
+      stepErrors.species.push(`Debes elegir ${lineageChoice.label} para la especie ${species.name}.`);
     }
   }
   if (species.innateSpellcasting?.chooseAbility) {
     const spAb = input.speciesChoices.spellcastingAbility;
     if (spAb && !['int', 'wis', 'cha'].includes(spAb)) {
-      errors.push(`La aptitud mágica de especie para ${species.name} debe ser INT, SAB o CAR.`);
+      stepErrors.species.push(`La aptitud mágica de especie para ${species.name} debe ser INT, SAB o CAR.`);
     }
   }
   if (species.id === 'humano') {
     if (!input.speciesChoices.extraSkill) {
-      errors.push('Humano (Habilidoso) debe elegir 1 habilidad adicional.');
+      stepErrors.species.push('Humano (Habilidoso) debe elegir 1 habilidad adicional.');
     }
     if (!input.speciesChoices.extraOriginFeatId) {
-      errors.push('Humano (Versátil) debe elegir 1 dote de origen adicional.');
+      stepErrors.species.push('Humano (Versátil) debe elegir 1 dote de origen adicional.');
     } else {
       const f = compendium.getFeat(input.speciesChoices.extraOriginFeatId);
       if (!f || f.category !== 'origin') {
-        errors.push('La dote adicional de Humano (Versátil) debe ser una Dote de origen.');
+        stepErrors.species.push('La dote adicional de Humano (Versátil) debe ser una Dote de origen.');
       } else if (!f.repeatable && f.id === bg.originFeatId) {
-        errors.push(`No puedes repetir la dote de origen ${f.name} que ya otorga tu trasfondo.`);
+        stepErrors.species.push(`No puedes repetir la dote de origen ${f.name} que ya otorga tu trasfondo.`);
       } else {
         validateOriginFeatChoices(
           f.id,
           'Humano (Versátil)',
           input.speciesChoices.extraOriginFeatChoices,
-          errors
+          stepErrors.species
         );
       }
     }
@@ -344,19 +353,19 @@ export function validateLevel1Input(input: CreateCharacterInput): string[] {
   if (species.id === 'elfo') {
     const valid = ['perception', 'insight', 'survival'];
     if (!input.speciesChoices.extraSkill || !valid.includes(input.speciesChoices.extraSkill)) {
-      errors.push('Elfo (Sentidos agudos) debe elegir Percepción, Perspicacia o Supervivencia.');
+      stepErrors.species.push('Elfo (Sentidos agudos) debe elegir Percepción, Perspicacia o Supervivencia.');
     }
   }
 
-  // Validate class skills + duplicate skill replacement rule (PHB 2024 p. 37 / D&D Beyond)
+  // Class skills + duplicate skill replacement rule (PHB 2024 p. 37 / D&D Beyond)
   const chosenSkills = input.level1Choices?.skills || [];
   const uniqueSkills = new Set(chosenSkills);
   if (uniqueSkills.size !== cls.skillChoices.count) {
-    errors.push(`${cls.name} debe elegir exactamente ${cls.skillChoices.count} habilidades distintas.`);
+    stepErrors.class.push(`${cls.name} debe elegir exactamente ${cls.skillChoices.count} habilidades distintas.`);
   }
   for (const sk of chosenSkills) {
     if (!cls.skillChoices.options.includes(sk)) {
-      errors.push(`La habilidad '${sk}' no está disponible en la lista de ${cls.name}.`);
+      stepErrors.class.push(`La habilidad '${sk}' no está disponible en la lista de ${cls.name}.`);
     }
   }
   const baseSkillSources: SkillId[] = [
@@ -369,21 +378,21 @@ export function validateLevel1Input(input: CreateCharacterInput): string[] {
   if (duplicateSkillCount > 0) {
     const repl = (input.level1Choices?.replacementSkills || []).filter(s => !uniqueBaseSkills.has(s));
     if (new Set(repl).size < duplicateSkillCount) {
-      errors.push(
+      stepErrors.background.push(
         `Tienes ${duplicateSkillCount} habilidad(es) duplicada(s) entre Trasfondo, Especie y Clase: elige ${duplicateSkillCount} habilidad(es) de reemplazo (regla PHB 2024).`
       );
     }
   }
 
-  // Validate class tool choices (Bard 3 instruments, Monk 1 artisan/musical)
+  // Class tool choices (Bard 3 instruments, Monk 1 artisan/musical)
   if (cls.toolChoice) {
     const chosenTools = new Set(input.level1Choices?.toolChoices || []);
     if (chosenTools.size !== cls.toolChoice.count) {
-      errors.push(`${cls.name} debe elegir ${cls.toolChoice.count} competencia(s) en ${cls.toolChoice.label}.`);
+      stepErrors.class.push(`${cls.name} debe elegir ${cls.toolChoice.count} competencia(s) en ${cls.toolChoice.label}.`);
     }
   }
 
-  // Validate duplicate tool replacement (e.g. Rogue + Criminal both granting Thieves' Tools)
+  // Duplicate tool replacement (e.g. Rogue + Criminal both granting Thieves' Tools)
   const bgTool = bg.toolProficiency.fixed || input.backgroundChoices?.toolChoice;
   const classTools = [...(cls.toolProficiencies || []), ...(input.level1Choices?.toolChoices || [])];
   const toolSources = [...(bgTool ? [bgTool] : []), ...classTools];
@@ -392,37 +401,37 @@ export function validateLevel1Input(input: CreateCharacterInput): string[] {
   if (dupToolsCount > 0) {
     const replTools = (input.level1Choices?.replacementTools || []).filter(t => t && !uniqueTools.has(t));
     if (new Set(replTools).size < dupToolsCount) {
-      errors.push(
+      stepErrors.background.push(
         `Tienes ${dupToolsCount} herramienta(s) duplicada(s) entre Trasfondo y Clase: elige ${dupToolsCount} herramienta(s) de reemplazo (regla PHB 2024).`
       );
     }
   }
 
-  // Validate languages (Común + at least 2 others; Rogue Thieves' Cant grants +1 extra language)
+  // Languages (Común + at least 2 others; Rogue Thieves' Cant grants +1 extra language)
   const langs = input.languages || [];
   if (!langs.includes('Común')) {
-    errors.push('Todo personaje debe conocer el idioma Común.');
+    stepErrors.background.push('Todo personaje debe conocer el idioma Común.');
   }
   if (new Set(langs).size < 3) {
-    errors.push('Debes elegir Común y al menos otros 2 idiomas estándar.');
+    stepErrors.background.push('Debes elegir Común y al menos otros 2 idiomas estándar.');
   }
   if (cls.id === 'picaro' && input.level1Choices?.extraLanguage) {
     if (langs.includes(input.level1Choices.extraLanguage)) {
-      errors.push('El idioma adicional de Jerga de ladrones debe ser distinto a tus idiomas ya elegidos.');
+      stepErrors.class.push('El idioma adicional de Jerga de ladrones debe ser distinto a tus idiomas ya elegidos.');
     }
   }
 
-  // Validate level 1 class-specific choices (including Weapon Mastery restrictions per class)
+  // Level 1 class-specific choices (including Weapon Mastery restrictions per class)
   const lvl1Masteries = cls.weaponMasteriesByLevel?.[0] || 0;
   if (lvl1Masteries > 0) {
     const wm = input.level1Choices?.weaponMasteries || [];
     if (new Set(wm).size !== lvl1Masteries) {
-      errors.push(`${cls.name} debe elegir ${lvl1Masteries} armas para Maestría con armas en nivel 1.`);
+      stepErrors.class.push(`${cls.name} debe elegir ${lvl1Masteries} armas para Maestría con armas en nivel 1.`);
     }
     for (const wid of wm) {
       if (!isWeaponEligibleForMastery(cls.id, wid)) {
         const w = compendium.getWeapon(wid);
-        errors.push(
+        stepErrors.class.push(
           `${cls.name} no puede elegir Maestría en '${w?.name || wid}' (Bárbaro: solo cuerpo a cuerpo; Pícaro: solo armas competentes).`
         );
       }
@@ -436,28 +445,28 @@ export function validateLevel1Input(input: CreateCharacterInput): string[] {
         const fsId = input.level1Choices?.fightingStyleId;
         const fsFeat = fsId ? compendium.getFeat(fsId) : null;
         if (!fsFeat || fsFeat.category !== 'fighting_style') {
-          errors.push(`${cls.name} debe elegir una dote de Estilo de combate en nivel 1.`);
+          stepErrors.class.push(`${cls.name} debe elegir una dote de Estilo de combate en nivel 1.`);
         }
       } else if (ch.type === 'class_order') {
         const ord = input.level1Choices?.classOrder;
         if (!ord || !(ch.options || []).some(o => o.id === ord)) {
-          errors.push(`${cls.name} debe elegir ${ch.label} en nivel 1.`);
+          stepErrors.class.push(`${cls.name} debe elegir ${ch.label} en nivel 1.`);
         }
       } else if (ch.type === 'eldritch_invocation') {
         const invs = input.level1Choices?.eldritchInvocations || [];
         if (new Set(invs).size !== ch.count) {
-          errors.push(`${cls.name} debe elegir ${ch.count} invocación sobrenatural en nivel 1.`);
+          stepErrors.class.push(`${cls.name} debe elegir ${ch.count} invocación sobrenatural en nivel 1.`);
         }
       } else if (ch.type === 'expertise') {
         const exp = input.level1Choices?.expertise || [];
         if (new Set(exp).size !== ch.count) {
-          errors.push(`${cls.name} debe elegir ${ch.count} habilidades para Pericia en nivel 1.`);
+          stepErrors.class.push(`${cls.name} debe elegir ${ch.count} habilidades para Pericia en nivel 1.`);
         }
       }
     }
   }
 
-  // Validate level 1 spells/cantrips if caster
+  // Level 1 spells/cantrips if caster
   if (cls.spellcasting) {
     const reqCantrips = cls.spellcasting.cantripsByLevel?.[0] || 0;
     const bonusCantrip =
@@ -469,7 +478,7 @@ export function validateLevel1Input(input: CreateCharacterInput): string[] {
     if (totalCantrips > 0) {
       const chosen = input.level1Choices?.cantripsAdded || [];
       if (new Set(chosen).size !== totalCantrips) {
-        errors.push(`${cls.name} debe elegir ${totalCantrips} trucos en nivel 1.`);
+        stepErrors.spells.push(`${cls.name} debe elegir ${totalCantrips} trucos en nivel 1.`);
       }
     }
 
@@ -477,23 +486,28 @@ export function validateLevel1Input(input: CreateCharacterInput): string[] {
     if (cls.id === 'mago' && input.level1Choices?.spellbookAdded && input.level1Choices.spellbookAdded.length > 0) {
       const sb = new Set(input.level1Choices.spellbookAdded);
       if (sb.size !== 6) {
-        errors.push('Mago debe registrar exactamente 6 conjuros de nivel 1 en su Libro de conjuros.');
+        stepErrors.spells.push('Mago debe registrar exactamente 6 conjuros de nivel 1 en su Libro de conjuros.');
       }
       const chosen = input.level1Choices?.spellsAdded || [];
       if (new Set(chosen).size !== reqPrepared) {
-        errors.push(`Mago debe preparar ${reqPrepared} conjuros de nivel 1 de su Libro de conjuros.`);
+        stepErrors.spells.push(`Mago debe preparar ${reqPrepared} conjuros de nivel 1 de su Libro de conjuros.`);
       } else if (chosen.some(id => !sb.has(id))) {
-        errors.push('Todos los conjuros preparados del Mago deben estar en su Libro de conjuros.');
+        stepErrors.spells.push('Todos los conjuros preparados del Mago deben estar en su Libro de conjuros.');
       }
     } else if (reqPrepared > 0) {
       const chosen = input.level1Choices?.spellsAdded || [];
       if (new Set(chosen).size !== reqPrepared) {
-        errors.push(`${cls.name} debe preparar ${reqPrepared} conjuros de nivel 1.`);
+        stepErrors.spells.push(`${cls.name} debe preparar ${reqPrepared} conjuros de nivel 1.`);
       }
     }
   }
 
-  return errors;
+  return stepErrors;
+}
+
+export function validateLevel1Input(input: CreateCharacterInput): string[] {
+  const byStep = validateLevel1ByStep(input);
+  return Object.values(byStep).flat();
 }
 
 export function computeCharacterSheet(

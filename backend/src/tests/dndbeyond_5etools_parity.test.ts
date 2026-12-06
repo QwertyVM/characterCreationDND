@@ -307,4 +307,36 @@ describe('Paridad D&D Beyond 2024 + 5e.tools (XPHB)', async () => {
     );
     assert.equal(ranger.spellcasting.innateGroups.length, 1);
   });
+
+  it('preview-level1 devuelve stepErrors agrupados exactamente por cada uno de los 7 pasos del wizard', async () => {
+    const partialRes = await reqJson(baseUrl, 'POST', '/api/characters/preview-level1', {
+      name: '',
+      classId: 'mago',
+      abilityMethod: 'point_buy',
+      baseAbilities: { str: 15, dex: 15, con: 15, int: 15, wis: 8, cha: 8 }, // > 27 pts -> abilities
+      backgroundId: 'erudito', // Magic Initiate sin elegir -> background
+      backgroundChoices: {
+        abilityBonuses: { int: 2, con: 1 },
+        equipmentChoice: 'A',
+      },
+      speciesId: 'elfo',
+      speciesChoices: { size: 'Mediano' }, // falta linaje y habilidad -> species
+      languages: ['Común'], // faltan 2 idiomas -> background
+      level1Choices: {
+        skills: ['arcana'], // faltan 1 habilidad -> class
+        equipmentChoice: 'A',
+        cantripsAdded: [], // faltan 3 trucos -> spells
+        spellsAdded: [], // faltan 4 conjuros -> spells
+      },
+    });
+    assert.equal(partialRes.status, 200);
+    assert.equal(partialRes.data.valid, false);
+    assert.ok(partialRes.data.stepErrors.identity.length > 0);
+    assert.ok(partialRes.data.stepErrors.class.length > 0);
+    assert.ok(partialRes.data.stepErrors.species.length > 0);
+    assert.ok(partialRes.data.stepErrors.background.length > 0);
+    assert.ok(partialRes.data.stepErrors.abilities.length > 0);
+    assert.ok(partialRes.data.stepErrors.spells.length > 0);
+    assert.equal(partialRes.data.stepErrors.equipment.length, 0);
+  });
 });

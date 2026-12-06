@@ -2,6 +2,17 @@ import { AbilityKey, AbilityScores, SkillId } from './compendium';
 
 export type AbilityGenerationMethod = 'standard_array' | 'point_buy' | 'rolled';
 
+export type WizardStepKey =
+  | 'class'
+  | 'species'
+  | 'background'
+  | 'abilities'
+  | 'spells'
+  | 'equipment'
+  | 'identity';
+
+export type StepErrorsMap = Record<WizardStepKey, string[]>;
+
 export interface OriginFeatChoicesInput {
   skilledSkills?: SkillId[];
   skilledTools?: string[];

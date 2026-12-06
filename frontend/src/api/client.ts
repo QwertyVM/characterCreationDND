@@ -5,6 +5,7 @@ import {
   LevelUpClassOption,
   LevelUpPlan,
   SpellDto,
+  StepErrorsMap,
 } from '../types/api';
 
 async function apiFetch<T>(url: string, options?: RequestInit): Promise<T> {
@@ -51,10 +52,12 @@ export const api = {
     apiFetch<{ roll: number; text: string }>('/api/characters/roll-trinket', { method: 'POST' }),
 
   previewLevel1: (payload: unknown) =>
-    apiFetch<{ valid: boolean; errors: string[]; sheet: ComputedCharacterSheet | null }>(
-      '/api/characters/preview-level1',
-      { method: 'POST', body: JSON.stringify(payload) }
-    ),
+    apiFetch<{
+      valid: boolean;
+      errors: string[];
+      stepErrors: StepErrorsMap;
+      sheet: ComputedCharacterSheet | null;
+    }>('/api/characters/preview-level1', { method: 'POST', body: JSON.stringify(payload) }),
 
   createCharacter: (payload: unknown) =>
     apiFetch<ComputedCharacterSheet>('/api/characters', {

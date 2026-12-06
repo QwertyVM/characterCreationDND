@@ -1,6 +1,17 @@
 export type AbilityKey = 'str' | 'dex' | 'con' | 'int' | 'wis' | 'cha';
 export type AbilityScores = Record<AbilityKey, number>;
 
+export type WizardStepKey =
+  | 'class'
+  | 'species'
+  | 'background'
+  | 'abilities'
+  | 'spells'
+  | 'equipment'
+  | 'identity';
+
+export type StepErrorsMap = Record<WizardStepKey, string[]>;
+
 export const ABILITY_KEYS: AbilityKey[] = ['str', 'dex', 'con', 'int', 'wis', 'cha'];
 export const ABILITY_SHORT: Record<AbilityKey, string> = {
   str: 'FUE',

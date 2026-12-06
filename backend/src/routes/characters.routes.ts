@@ -15,6 +15,7 @@ import {
   buildInitialInventory,
   computeCharacterSheet,
   createDefaultCombatState,
+  validateLevel1ByStep,
   validateLevel1Input,
 } from '../engine/characterSheet';
 import { roll4d6DropLowest, rollDie, rollTrinket, XP_BY_LEVEL } from '../engine/dice';
@@ -43,16 +44,17 @@ export function createCharactersRouter(db: CharacterDatabase) {
     res.json(rollTrinket());
   });
 
-  // Live preview of a Level 1 character without persisting
+  // Live preview of a Level 1 character without persisting (returns step-by-step errors)
   router.post('/preview-level1', (req, res) => {
     const input = req.body as CreateCharacterInput;
-    const errors = validateLevel1Input(input);
+    const stepErrors = validateLevel1ByStep(input);
+    const errors = Object.values(stepErrors).flat();
     const cls = compendium.getClass(input.classId);
     const bg = compendium.getBackground(input.backgroundId);
     const sp = compendium.getSpecies(input.speciesId);
 
     if (!cls || !bg || !sp) {
-      return res.json({ valid: false, errors, sheet: null });
+      return res.json({ valid: false, errors, stepErrors, sheet: null });
     }
 
     const now = new Date().toISOString();
@@ -90,7 +92,7 @@ export function createCharactersRouter(db: CharacterDatabase) {
     };
 
     const sheet = computeCharacterSheet(fakeChar, [fakeLvl1]);
-    res.json({ valid: errors.length === 0, errors, sheet });
+    res.json({ valid: errors.length === 0, errors, stepErrors, sheet });
   });
 
   // Create Level 1 character

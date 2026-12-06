@@ -1,12 +1,21 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 
 @layer base {
   body {
     font-family: 'Inter', system-ui, -apple-system, sans-serif;
     background-image:
-      radial-gradient(ellipse at top, rgba(180, 83, 9, 0.12), transparent 55%),
-      radial-gradient(ellipse at bottom right, rgba(120, 53, 15, 0.08), transparent 45%);
+      radial-gradient(ellipse at top left, rgba(165, 180, 252, 0.22), transparent 52%),
+      radial-gradient(ellipse at bottom right, rgba(253, 186, 116, 0.16), transparent 50%),
+      radial-gradient(ellipse at top right, rgba(167, 243, 208, 0.16), transparent 45%);
     min-height: 100vh;
+  }
+
+  .dark body {
+    background-image:
+      radial-gradient(ellipse at top left, rgba(129, 140, 248, 0.12), transparent 55%),
+      radial-gradient(ellipse at bottom right, rgba(251, 191, 36, 0.08), transparent 50%),
+      radial-gradient(ellipse at top right, rgba(52, 211, 153, 0.07), transparent 45%);
   }
 
   h1, h2, h3, .font-display {
@@ -14,18 +23,28 @@
   }
 }
 
-/* Custom sleek scrollbar */
+/* Custom sleek scrollbar (light + dark) */
 ::-webkit-scrollbar {
   width: 8px;
   height: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #1c1917;
+  background: #f1ede6;
 }
 ::-webkit-scrollbar-thumb {
-  background: #44403c;
+  background: #cfc8bc;
   border-radius: 9999px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #78716c;
+  background: #b5aca0;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: #171b24;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #333b4d;
+}
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #4b5670;
 }
