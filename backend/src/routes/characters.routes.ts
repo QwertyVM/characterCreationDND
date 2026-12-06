@@ -351,6 +351,7 @@ export function createCharactersRouter(db: CharacterDatabase) {
           kind: 'weapon',
           refId: w.id,
           quantity: 1,
+          weightKg: w.weightKg,
           equipped: true,
         });
       }
@@ -364,6 +365,7 @@ export function createCharactersRouter(db: CharacterDatabase) {
           kind: a.category === 'Escudo' ? 'shield' : 'armor',
           refId: a.id,
           quantity: 1,
+          weightKg: a.weightKg,
           equipped: false,
         });
       }

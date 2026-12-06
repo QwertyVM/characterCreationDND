@@ -269,23 +269,43 @@ export function CharacterSheetPage({ characterId, compendium, onBack }: Characte
           className="rounded-2xl border border-sky-500/25 bg-stone-900/90 p-4"
           title={sheet.combat.acFormula}
         >
-          <div className="flex items-center gap-1.5 text-xs font-bold uppercase text-sky-300">
-            <Shield className="h-4 w-4" /> Armadura (CA)
+          <div className="flex items-center justify-between gap-1 text-xs font-bold uppercase text-sky-300">
+            <span className="flex items-center gap-1.5">
+              <Shield className="h-4 w-4" /> Armadura (CA)
+            </span>
+            {sheet.combat.stealthDisadvantage && (
+              <span
+                title="Tu armadura equipada impone desventaja en pruebas de Sigilo"
+                className="rounded bg-amber-500/20 px-1.5 py-0.5 text-[9px] font-bold text-amber-300"
+              >
+                Desv. Sigilo
+              </span>
+            )}
           </div>
           <div className="mt-1.5 text-3xl font-bold text-stone-100">{sheet.combat.armorClass}</div>
           <div className="mt-0.5 truncate text-[10px] text-stone-400">{sheet.combat.acFormula}</div>
         </div>
 
-        {/* Initiative */}
+        {/* Initiative & Passives */}
         <div className="rounded-2xl border border-stone-800 bg-stone-900/90 p-4">
           <div className="text-xs font-bold uppercase text-stone-400">Iniciativa</div>
           <div className="mt-1.5 text-3xl font-bold text-amber-200">{fmtSign(sheet.combat.initiative)}</div>
-          <div className="mt-0.5 text-[10px] text-stone-400">Percepción pasiva: {sheet.combat.passivePerception}</div>
+          <div className="mt-0.5 text-[10px] text-stone-400">
+            Pasivas: Per {sheet.combat.passivePerception} · Inv {sheet.combat.passiveInvestigation} · Persp{' '}
+            {sheet.combat.passiveInsight}
+          </div>
         </div>
 
         {/* Speed */}
         <div className="rounded-2xl border border-stone-800 bg-stone-900/90 p-4">
-          <div className="text-xs font-bold uppercase text-stone-400">Velocidad</div>
+          <div className="flex items-center justify-between">
+            <span className="text-xs font-bold uppercase text-stone-400">Velocidad</span>
+            {sheet.combat.armorStrPenaltyApplied && (
+              <span className="rounded bg-rose-500/20 px-1.5 py-0.5 text-[9px] font-bold text-rose-300">
+                -3 m (FUE)
+              </span>
+            )}
+          </div>
           <div className="mt-1.5 text-3xl font-bold text-stone-100">{sheet.combat.speed} m</div>
           <div className="mt-0.5 text-[10px] text-stone-400">
             {sheet.species.darkvision > 0 ? `Visión oscuridad ${sheet.species.darkvision} m` : 'Visión normal'}
@@ -684,7 +704,11 @@ export function CharacterSheetPage({ characterId, compendium, onBack }: Characte
 
                           <div>
                             <div className="text-[11px] font-bold uppercase text-stone-400 mb-1.5">
-                              Conjuros Preparados ({sc.preparedSpells.length}/{sc.preparedMax})
+                              Conjuros Preparados ({sc.preparedSpells.filter(s => !s.alwaysPrepared).length}/{sc.preparedMax}
+                              {sc.preparedSpells.some(s => s.alwaysPrepared)
+                                ? ` + ${sc.preparedSpells.filter(s => s.alwaysPrepared).length} siempre prep.`
+                                : ''}
+                              )
                             </div>
                             <div className="grid grid-cols-1 gap-1.5 sm:grid-cols-2">
                               {sc.preparedSpells.map(sp => (
@@ -697,9 +721,13 @@ export function CharacterSheetPage({ characterId, compendium, onBack }: Characte
                                     <span className="font-semibold text-stone-100">{sp.name}</span>
                                     <div className="text-[10px] text-stone-400">
                                       Nv.{sp.level} {sp.school} · {sp.castingTime}
+                                      {sp.note ? ` · ${sp.note}` : ''}
                                     </div>
                                   </div>
                                   <div className="flex gap-1 text-[10px]">
+                                    {sp.alwaysPrepared && (
+                                      <span className="rounded bg-indigo-500/20 px-1.5 text-indigo-200">Siempre</span>
+                                    )}
                                     {sp.concentration && <span className="rounded bg-amber-500/20 px-1.5 text-amber-300">C</span>}
                                     {sp.ritual && <span className="rounded bg-emerald-500/20 px-1.5 text-emerald-300">R</span>}
                                   </div>
@@ -707,6 +735,84 @@ export function CharacterSheetPage({ characterId, compendium, onBack }: Characte
                               ))}
                             </div>
                           </div>
+
+                          {sc.spellbook && sc.spellbook.length > 0 && (
+                            <div className="border-t border-stone-800 pt-3">
+                              <div className="text-[11px] font-bold uppercase text-amber-300/90 mb-1.5">
+                                Libro de Conjuros ({sc.spellbook.length} inscritos)
+                              </div>
+                              <div className="flex flex-wrap gap-1.5">
+                                {sc.spellbook.map(sb => (
+                                  <button
+                                    key={sb.id}
+                                    onClick={() => openSpellDetail(sb.id)}
+                                    className="cursor-pointer rounded-lg border border-amber-500/25 bg-stone-900 px-2.5 py-1 text-xs text-stone-200 hover:border-amber-400"
+                                  >
+                                    {sb.name} (Nv.{sb.level}){sb.ritual ? ' · R' : ''}
+                                  </button>
+                                ))}
+                              </div>
+                            </div>
+                          )}
+                        </div>
+                      ))}
+
+                      {/* Innate & Origin Feat Spellcasting (Species + Magic Initiate) */}
+                      {(sheet.spellcasting.innateGroups || []).map(grp => (
+                        <div
+                          key={grp.source}
+                          className="space-y-3 rounded-xl border border-emerald-500/25 bg-emerald-950/15 p-4"
+                        >
+                          <div className="flex flex-wrap items-center justify-between gap-2">
+                            <h4 className="font-display text-sm font-bold text-emerald-200">
+                              {grp.source} ({ABILITY_NAMES[grp.ability]})
+                            </h4>
+                            <div className="flex gap-2 text-xs">
+                              <span className="rounded-lg bg-stone-800 px-2.5 py-1 font-semibold text-indigo-200">
+                                CD {grp.spellSaveDc}
+                              </span>
+                              <span className="rounded-lg bg-stone-800 px-2.5 py-1 font-semibold text-amber-200">
+                                Ataque {fmtSign(grp.spellAttackBonus)}
+                              </span>
+                            </div>
+                          </div>
+                          {grp.cantrips.length > 0 && (
+                            <div>
+                              <div className="text-[11px] font-bold uppercase text-stone-400 mb-1">Trucos innatos</div>
+                              <div className="flex flex-wrap gap-1.5">
+                                {grp.cantrips.map(c => (
+                                  <button
+                                    key={c.id}
+                                    onClick={() => openSpellDetail(c.id)}
+                                    className="cursor-pointer rounded-lg border border-emerald-500/30 bg-stone-900 px-2.5 py-1 text-xs text-stone-100 hover:border-emerald-400"
+                                  >
+                                    {c.name}
+                                  </button>
+                                ))}
+                              </div>
+                            </div>
+                          )}
+                          {grp.spells.length > 0 && (
+                            <div>
+                              <div className="text-[11px] font-bold uppercase text-stone-400 mb-1">Conjuros innatos</div>
+                              <div className="grid grid-cols-1 gap-1.5 sm:grid-cols-2">
+                                {grp.spells.map(sp => (
+                                  <button
+                                    key={sp.id}
+                                    onClick={() => openSpellDetail(sp.id)}
+                                    className="flex cursor-pointer items-center justify-between rounded-lg border border-emerald-500/25 bg-stone-900/80 px-3 py-2 text-left text-xs hover:border-emerald-400"
+                                  >
+                                    <div>
+                                      <span className="font-semibold text-stone-100">{sp.name}</span>
+                                      <div className="text-[10px] text-stone-400">
+                                        Nv.{sp.level} {sp.school} {sp.note ? `· ${sp.note}` : ''}
+                                      </div>
+                                    </div>
+                                  </button>
+                                ))}
+                              </div>
+                            </div>
+                          )}
                         </div>
                       ))}
                     </>
@@ -716,7 +822,7 @@ export function CharacterSheetPage({ characterId, compendium, onBack }: Characte
                   <div className="rounded-xl border border-stone-800 bg-stone-950/60 p-4">
                     <div className="flex items-center gap-2 text-xs font-bold uppercase text-stone-300 mb-2">
                       <Search className="h-3.5 w-3.5 text-amber-400" />
-                      Consultar Compendio de 375 Conjuros del Manual 2024
+                      Consultar Compendio de Conjuros del Manual 2024
                     </div>
                     <input
                       type="text"
@@ -748,25 +854,42 @@ export function CharacterSheetPage({ characterId, compendium, onBack }: Characte
               {/* TAB: INVENTORY */}
               {tab === 'inventory' && (
                 <div className="space-y-5">
-                  {/* Coins */}
-                  <div className="flex flex-wrap items-center gap-3 rounded-xl border border-amber-500/20 bg-stone-950/70 p-4">
-                    <Coins className="h-5 w-5 text-amber-400" />
-                    {[
-                      { label: 'Oro (po)', key: 'goldGp', val: sheet.inventory.goldGp },
-                      { label: 'Plata (pp)', key: 'silverSp', val: sheet.inventory.silverSp },
-                      { label: 'Cobre (pc)', key: 'copperCp', val: sheet.inventory.copperCp },
-                    ].map(c => (
-                      <div key={c.key} className="flex items-center gap-1.5 text-xs">
-                        <span className="text-stone-400">{c.label}:</span>
-                        <input
-                          type="number"
-                          min={0}
-                          value={c.val}
-                          onChange={e => patchState({ [c.key]: Number(e.target.value) })}
-                          className="w-20 rounded-lg border border-stone-700 bg-stone-900 px-2 py-1 text-right font-bold text-amber-200"
-                        />
-                      </div>
-                    ))}
+                  {/* Coins & Carrying Capacity */}
+                  <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-amber-500/20 bg-stone-950/70 p-4">
+                    <div className="flex flex-wrap items-center gap-3">
+                      <Coins className="h-5 w-5 text-amber-400" />
+                      {[
+                        { label: 'Oro (po)', key: 'goldGp', val: sheet.inventory.goldGp },
+                        { label: 'Plata (pp)', key: 'silverSp', val: sheet.inventory.silverSp },
+                        { label: 'Cobre (pc)', key: 'copperCp', val: sheet.inventory.copperCp },
+                      ].map(c => (
+                        <div key={c.key} className="flex items-center gap-1.5 text-xs">
+                          <span className="text-stone-400">{c.label}:</span>
+                          <input
+                            type="number"
+                            min={0}
+                            value={c.val}
+                            onChange={e => patchState({ [c.key]: Number(e.target.value) })}
+                            className="w-20 rounded-lg border border-stone-700 bg-stone-900 px-2 py-1 text-right font-bold text-amber-200"
+                          />
+                        </div>
+                      ))}
+                    </div>
+                    <div className="text-xs">
+                      <span className="text-stone-400">Carga: </span>
+                      <span
+                        className={`font-bold ${
+                          sheet.combat.totalWeightKg > sheet.combat.carryingCapacityKg
+                            ? 'text-rose-400'
+                            : 'text-emerald-300'
+                        }`}
+                      >
+                        {sheet.combat.totalWeightKg} / {sheet.combat.carryingCapacityKg} kg
+                      </span>
+                      <span className="ml-1 text-[10px] text-stone-500">
+                        ({Math.round(sheet.combat.totalWeightKg * 2)} / {Math.round(sheet.combat.carryingCapacityKg * 2)} lb)
+                      </span>
+                    </div>
                   </div>
 
                   {/* Quick Add Weapons / Armors / Gear */}
@@ -851,7 +974,22 @@ export function CharacterSheetPage({ characterId, compendium, onBack }: Characte
                               {item.equipped ? 'Equipado' : 'Equipar'}
                             </button>
                           )}
-                          <span className="font-medium text-stone-100">{item.name}</span>
+                          <span className="font-medium text-stone-100">
+                            {item.name}
+                            {item.quantity > 1 && (
+                              <span className="ml-1.5 font-bold text-amber-300">×{item.quantity}</span>
+                            )}
+                          </span>
+                          {item.weightKg !== undefined && item.weightKg > 0 && (
+                            <span className="text-[10px] text-stone-500">
+                              {Number((item.weightKg * item.quantity).toFixed(2))} kg
+                            </span>
+                          )}
+                          {item.source && (
+                            <span className="hidden rounded bg-stone-900 px-1.5 py-0.5 text-[10px] text-stone-500 sm:inline">
+                              {item.source}
+                            </span>
+                          )}
                           <span className="rounded bg-stone-800 px-1.5 py-0.5 text-[10px] text-stone-400">
                             {item.kind === 'weapon'
                               ? 'Arma'

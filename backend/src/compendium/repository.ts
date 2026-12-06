@@ -5,6 +5,7 @@ import {
   BackgroundDefinition,
   ClassDefinition,
   CompendiumData,
+  EquipmentPackDef,
   FeatCategory,
   FeatDefinition,
   SkillDefinition,
@@ -25,6 +26,7 @@ class CompendiumRepository {
   private readonly featMap = new Map<string, FeatDefinition>();
   private readonly weaponMap = new Map<string, WeaponDefinition>();
   private readonly armorMap = new Map<string, ArmorDefinition>();
+  private readonly packMap = new Map<string, EquipmentPackDef>();
   private readonly masteryMap = new Map<string, WeaponMasteryDef>();
   private readonly spellMap = new Map<string, SpellDefinition>();
   private readonly skillMap = new Map<SkillId, SkillDefinition>();
@@ -47,6 +49,7 @@ class CompendiumRepository {
     for (const f of this.data.feats) this.featMap.set(f.id, f);
     for (const w of this.data.weapons) this.weaponMap.set(w.id, w);
     for (const a of this.data.armors) this.armorMap.set(a.id, a);
+    for (const p of this.data.equipmentPacks || []) this.packMap.set(p.id, p);
     for (const m of this.data.weaponMasteries) this.masteryMap.set(m.id, m);
     for (const sp of this.data.spells) this.spellMap.set(sp.id, sp);
     for (const sk of this.data.skills) this.skillMap.set(sk.id, sk);
@@ -79,6 +82,9 @@ class CompendiumRepository {
   }
   getArmor(id: string) {
     return this.armorMap.get(id);
+  }
+  getEquipmentPack(id: string) {
+    return this.packMap.get(id);
   }
   getMastery(id: string) {
     return this.masteryMap.get(id);

@@ -2,19 +2,30 @@ import { AbilityKey, AbilityScores, SkillId } from './compendium';
 
 export type AbilityGenerationMethod = 'standard_array' | 'point_buy' | 'rolled';
 
+export interface OriginFeatChoicesInput {
+  skilledSkills?: SkillId[];
+  skilledTools?: string[];
+  musicianInstruments?: string[];
+  crafterTools?: string[];
+  magicInitiateAbility?: 'int' | 'wis' | 'cha';
+  magicInitiateCantrips?: string[];
+  magicInitiateSpell?: string;
+}
+
 export interface BackgroundChoicesInput {
   abilityBonuses: Partial<Record<AbilityKey, number>>; // +2/+1 or +1/+1/+1
   toolChoice?: string;
   equipmentChoice: 'A' | 'B';
-  originFeatChoices?: Record<string, string[]>;
+  originFeatChoices?: OriginFeatChoicesInput;
 }
 
 export interface SpeciesChoicesInput {
   size: 'Pequeño' | 'Mediano';
   lineage?: string;
+  spellcastingAbility?: 'int' | 'wis' | 'cha';
   extraSkill?: SkillId;
   extraOriginFeatId?: string;
-  extraOriginFeatChoices?: Record<string, string[]>;
+  extraOriginFeatChoices?: OriginFeatChoicesInput;
 }
 
 export interface AsiOrFeatChoice {
@@ -28,6 +39,10 @@ export interface AsiOrFeatChoice {
 export interface LevelChoicesInput {
   subclassId?: string;
   skills?: SkillId[];
+  replacementSkills?: SkillId[];
+  toolChoices?: string[];
+  replacementTools?: string[];
+  extraLanguage?: string;
   equipmentChoice?: 'A' | 'B' | 'C';
   weaponMasteries?: string[];
   fightingStyleId?: string;
@@ -38,6 +53,7 @@ export interface LevelChoicesInput {
   maneuvers?: string[];
   asiOrFeat?: AsiOrFeatChoice;
   cantripsAdded?: string[];
+  spellbookAdded?: string[];
   spellsAdded?: string[];
   spellsRemoved?: string[];
   multiclassSkill?: SkillId;
@@ -74,6 +90,8 @@ export interface InventoryItem {
   kind: 'weapon' | 'armor' | 'shield' | 'gear';
   refId?: string; // weaponId or armorId
   quantity: number;
+  weightKg?: number;
+  source?: string;
   equipped: boolean;
 }
 
@@ -140,6 +158,19 @@ export interface ComputedAttack {
   masteryDescription?: string;
 }
 
+export interface ComputedSpellEntry {
+  id: string;
+  name: string;
+  level: number;
+  school: string;
+  castingTime: string;
+  range: string;
+  concentration: boolean;
+  ritual: boolean;
+  alwaysPrepared?: boolean;
+  note?: string;
+}
+
 export interface ComputedSpellcastingClass {
   classId: string;
   className: string;
@@ -150,7 +181,17 @@ export interface ComputedSpellcastingClass {
   preparedMax: number;
   maxSpellLevel: number;
   cantrips: { id: string; name: string; school: string; castingTime: string; range: string }[];
-  preparedSpells: { id: string; name: string; level: number; school: string; castingTime: string; range: string; concentration: boolean; ritual: boolean }[];
+  preparedSpells: ComputedSpellEntry[];
+  spellbook?: ComputedSpellEntry[];
+}
+
+export interface ComputedInnateSpellGroup {
+  source: string;
+  ability: AbilityKey;
+  spellSaveDc: number;
+  spellAttackBonus: number;
+  cantrips: { id: string; name: string; school: string; castingTime: string; range: string }[];
+  spells: ComputedSpellEntry[];
 }
 
 export interface ComputedCharacterSheet {
@@ -205,6 +246,12 @@ export interface ComputedCharacterSheet {
     initiative: number;
     speed: number;
     passivePerception: number;
+    passiveInvestigation: number;
+    passiveInsight: number;
+    stealthDisadvantage: boolean;
+    armorStrPenaltyApplied: boolean;
+    totalWeightKg: number;
+    carryingCapacityKg: number;
     hitDice: { die: string; total: number; used: number }[];
     heroicInspiration: boolean;
   };
@@ -223,6 +270,7 @@ export interface ComputedCharacterSheet {
     spellSlots: Record<number, { total: number; used: number }>;
     pactMagic: { slots: number; used: number; slotLevel: number } | null;
     classes: ComputedSpellcastingClass[];
+    innateGroups: ComputedInnateSpellGroup[];
   };
   inventory: CharacterInventory;
   combatNotes: string;

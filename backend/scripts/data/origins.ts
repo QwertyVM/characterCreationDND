@@ -12,6 +12,13 @@ export const BACKGROUNDS: BackgroundDefinition[] = [
     equipmentOptionA: {
       label: 'Suministros de calígrafo, libro de oraciones, pergamino (10 hojas), símbolo sagrado, túnica y 8 po',
       goldGp: 8,
+      gearItems: [
+        { name: 'Suministros de calígrafo', quantity: 1, weightKg: 2.5 },
+        { name: 'Libro (de oraciones)', quantity: 1, weightKg: 2.5 },
+        { name: 'Pergamino (hoja)', quantity: 10, weightKg: 0 },
+        { name: 'Símbolo sagrado', quantity: 1, weightKg: 0.5 },
+        { name: 'Túnica', quantity: 1, weightKg: 2 },
+      ],
       items: ['Suministros de calígrafo', 'Libro (de oraciones)', 'Pergamino (10 hojas)', 'Símbolo sagrado', 'Túnica'],
     },
     goldOptionB: 50,
@@ -28,6 +35,13 @@ export const BACKGROUNDS: BackgroundDefinition[] = [
     equipmentOptionA: {
       label: 'Instrumento musical elegido, 2 disfraces, espejo, perfume, ropas de viaje y 11 po',
       goldGp: 11,
+      gearItems: [
+        { name: 'Instrumento musical', quantity: 1, weightKg: 1, usesChosenTool: true },
+        { name: 'Disfraz', quantity: 2, weightKg: 2 },
+        { name: 'Espejo', quantity: 1, weightKg: 0.25 },
+        { name: 'Perfume (frasco)', quantity: 1, weightKg: 0 },
+        { name: 'Ropas de viaje', quantity: 1, weightKg: 2 },
+      ],
       items: ['Instrumento musical', '2 disfraces', 'Espejo', 'Perfume', 'Ropas de viaje'],
     },
     goldOptionB: 50,
@@ -44,6 +58,11 @@ export const BACKGROUNDS: BackgroundDefinition[] = [
     equipmentOptionA: {
       label: 'Herramientas de artesano elegidas, 2 bolsas, ropas de viaje y 32 po',
       goldGp: 32,
+      gearItems: [
+        { name: 'Herramientas de artesano', quantity: 1, weightKg: 2.5, usesChosenTool: true },
+        { name: 'Bolsa', quantity: 2, weightKg: 0.5 },
+        { name: 'Ropas de viaje', quantity: 1, weightKg: 2 },
+      ],
       items: ['Herramientas de artesano', '2 bolsas', 'Ropas de viaje'],
     },
     goldOptionB: 50,
@@ -60,6 +79,14 @@ export const BACKGROUNDS: BackgroundDefinition[] = [
     equipmentOptionA: {
       label: 'Hoz, herramientas de carpintero, útiles de sanador, olla de hierro, pala, ropas de viaje y 30 po',
       goldGp: 30,
+      weaponEntries: [{ weaponId: 'hoz', quantity: 1 }],
+      gearItems: [
+        { name: 'Herramientas de carpintero', quantity: 1, weightKg: 3 },
+        { name: 'Útiles de sanador', quantity: 1, weightKg: 1.5 },
+        { name: 'Olla de hierro', quantity: 1, weightKg: 5 },
+        { name: 'Pala', quantity: 1, weightKg: 2.5 },
+        { name: 'Ropas de viaje', quantity: 1, weightKg: 2 },
+      ],
       items: ['Hoz', 'Herramientas de carpintero', 'Útiles de sanador', 'Olla de hierro', 'Pala', 'Ropas de viaje'],
     },
     goldOptionB: 50,
@@ -76,6 +103,11 @@ export const BACKGROUNDS: BackgroundDefinition[] = [
     equipmentOptionA: {
       label: 'Útiles para falsificar, disfraz, ropas de calidad y 15 po',
       goldGp: 15,
+      gearItems: [
+        { name: 'Útiles para falsificar', quantity: 1, weightKg: 2.5 },
+        { name: 'Disfraz', quantity: 1, weightKg: 2 },
+        { name: 'Ropas de calidad', quantity: 1, weightKg: 3 },
+      ],
       items: ['Útiles para falsificar', 'Disfraz', 'Ropas de calidad'],
     },
     goldOptionB: 50,
@@ -92,6 +124,11 @@ export const BACKGROUNDS: BackgroundDefinition[] = [
     equipmentOptionA: {
       label: 'Herramientas de navegante, 2 bolsas, ropas de viaje y 22 po',
       goldGp: 22,
+      gearItems: [
+        { name: 'Herramientas de navegante', quantity: 1, weightKg: 1 },
+        { name: 'Bolsa', quantity: 2, weightKg: 0.5 },
+        { name: 'Ropas de viaje', quantity: 1, weightKg: 2 },
+      ],
       items: ['Herramientas de navegante', '2 bolsas', 'Ropas de viaje'],
     },
     goldOptionB: 50,
@@ -108,6 +145,13 @@ export const BACKGROUNDS: BackgroundDefinition[] = [
     equipmentOptionA: {
       label: '2 dagas, herramientas de ladrón, 2 bolsas, palanqueta, ropas de viaje y 16 po',
       goldGp: 16,
+      weaponEntries: [{ weaponId: 'daga', quantity: 2 }],
+      gearItems: [
+        { name: 'Herramientas de ladrón', quantity: 1, weightKg: 0.5 },
+        { name: 'Bolsa', quantity: 2, weightKg: 0.5 },
+        { name: 'Palanqueta', quantity: 1, weightKg: 2.5 },
+        { name: 'Ropas de viaje', quantity: 1, weightKg: 2 },
+      ],
       items: ['2 dagas', 'Herramientas de ladrón', '2 bolsas', 'Palanqueta', 'Ropas de viaje'],
     },
     goldOptionB: 50,
@@ -124,6 +168,15 @@ export const BACKGROUNDS: BackgroundDefinition[] = [
     equipmentOptionA: {
       label: 'Bastón, útiles de herborista, aceite (3 frascos), lámpara, libro de filosofía, petate, ropas de viaje y 16 po',
       goldGp: 16,
+      weaponEntries: [{ weaponId: 'baston', quantity: 1 }],
+      gearItems: [
+        { name: 'Útiles de herborista', quantity: 1, weightKg: 1.5 },
+        { name: 'Aceite (frasco)', quantity: 3, weightKg: 0.5 },
+        { name: 'Lámpara', quantity: 1, weightKg: 0.5 },
+        { name: 'Libro (de filosofía)', quantity: 1, weightKg: 2.5 },
+        { name: 'Petate', quantity: 1, weightKg: 3.5 },
+        { name: 'Ropas de viaje', quantity: 1, weightKg: 2 },
+      ],
       items: ['Bastón', 'Útiles de herborista', 'Aceite (3 frascos)', 'Lámpara', 'Libro (de filosofía)', 'Petate', 'Ropas de viaje'],
     },
     goldOptionB: 50,
@@ -140,6 +193,13 @@ export const BACKGROUNDS: BackgroundDefinition[] = [
     equipmentOptionA: {
       label: 'Bastón, suministros de calígrafo, libro de historia, pergamino (3 hojas), túnica y 8 po',
       goldGp: 8,
+      weaponEntries: [{ weaponId: 'baston', quantity: 1 }],
+      gearItems: [
+        { name: 'Suministros de calígrafo', quantity: 1, weightKg: 2.5 },
+        { name: 'Libro (de historia)', quantity: 1, weightKg: 2.5 },
+        { name: 'Pergamino (hoja)', quantity: 3, weightKg: 0 },
+        { name: 'Túnica', quantity: 1, weightKg: 2 },
+      ],
       items: ['Bastón', 'Suministros de calígrafo', 'Libro (de historia)', 'Pergamino (3 hojas)', 'Túnica'],
     },
     goldOptionB: 50,
@@ -156,6 +216,13 @@ export const BACKGROUNDS: BackgroundDefinition[] = [
     equipmentOptionA: {
       label: 'Suministros de calígrafo, aceite (3 frascos), lámpara, pergamino (12 hojas), ropas de calidad y 23 po',
       goldGp: 23,
+      gearItems: [
+        { name: 'Suministros de calígrafo', quantity: 1, weightKg: 2.5 },
+        { name: 'Aceite (frasco)', quantity: 3, weightKg: 0.5 },
+        { name: 'Lámpara', quantity: 1, weightKg: 0.5 },
+        { name: 'Pergamino (hoja)', quantity: 12, weightKg: 0 },
+        { name: 'Ropas de calidad', quantity: 1, weightKg: 3 },
+      ],
       items: ['Suministros de calígrafo', 'Aceite (3 frascos)', 'Lámpara', 'Pergamino (12 hojas)', 'Ropas de calidad'],
     },
     goldOptionB: 50,
@@ -172,6 +239,18 @@ export const BACKGROUNDS: BackgroundDefinition[] = [
     equipmentOptionA: {
       label: 'Lanza, ballesta ligera, 20 virotes, juego, aljaba, esposas, linterna sorda, ropas de viaje y 12 po',
       goldGp: 12,
+      weaponEntries: [
+        { weaponId: 'lanza', quantity: 1 },
+        { weaponId: 'ballesta_ligera', quantity: 1 },
+      ],
+      gearItems: [
+        { name: 'Virotes', quantity: 20, weightKg: 0.0375 },
+        { name: 'Juego', quantity: 1, weightKg: 0.25, usesChosenTool: true },
+        { name: 'Aljaba', quantity: 1, weightKg: 0.5 },
+        { name: 'Esposas', quantity: 1, weightKg: 3 },
+        { name: 'Linterna sorda', quantity: 1, weightKg: 1 },
+        { name: 'Ropas de viaje', quantity: 1, weightKg: 2 },
+      ],
       items: ['Lanza', 'Ballesta ligera', '20 virotes', 'Juego', 'Aljaba', 'Esposas', 'Linterna sorda', 'Ropas de viaje'],
     },
     goldOptionB: 50,
@@ -188,6 +267,15 @@ export const BACKGROUNDS: BackgroundDefinition[] = [
     equipmentOptionA: {
       label: 'Arco corto, 20 flechas, herramientas de cartógrafo, aljaba, petate, tienda, ropas de viaje y 3 po',
       goldGp: 3,
+      weaponEntries: [{ weaponId: 'arco_corto', quantity: 1 }],
+      gearItems: [
+        { name: 'Flechas', quantity: 20, weightKg: 0.025 },
+        { name: 'Herramientas de cartógrafo', quantity: 1, weightKg: 3 },
+        { name: 'Aljaba', quantity: 1, weightKg: 0.5 },
+        { name: 'Petate', quantity: 1, weightKg: 3.5 },
+        { name: 'Tienda', quantity: 1, weightKg: 10 },
+        { name: 'Ropas de viaje', quantity: 1, weightKg: 2 },
+      ],
       items: ['Arco corto', '20 flechas', 'Herramientas de cartógrafo', 'Aljaba', 'Petate', 'Tienda', 'Ropas de viaje'],
     },
     goldOptionB: 50,
@@ -204,6 +292,12 @@ export const BACKGROUNDS: BackgroundDefinition[] = [
     equipmentOptionA: {
       label: 'Daga, herramientas de navegante, cuerda, ropas de viaje y 20 po',
       goldGp: 20,
+      weaponEntries: [{ weaponId: 'daga', quantity: 1 }],
+      gearItems: [
+        { name: 'Herramientas de navegante', quantity: 1, weightKg: 1 },
+        { name: 'Cuerda (15 m)', quantity: 1, weightKg: 2.5 },
+        { name: 'Ropas de viaje', quantity: 1, weightKg: 2 },
+      ],
       items: ['Daga', 'Herramientas de navegante', 'Cuerda', 'Ropas de viaje'],
     },
     goldOptionB: 50,
@@ -220,6 +314,11 @@ export const BACKGROUNDS: BackgroundDefinition[] = [
     equipmentOptionA: {
       label: 'Juego elegido, perfume, ropas de calidad y 29 po',
       goldGp: 29,
+      gearItems: [
+        { name: 'Juego', quantity: 1, weightKg: 0.25, usesChosenTool: true },
+        { name: 'Perfume (frasco)', quantity: 1, weightKg: 0 },
+        { name: 'Ropas de calidad', quantity: 1, weightKg: 3 },
+      ],
       items: ['Juego', 'Perfume', 'Ropas de calidad'],
     },
     goldOptionB: 50,
@@ -236,6 +335,17 @@ export const BACKGROUNDS: BackgroundDefinition[] = [
     equipmentOptionA: {
       label: 'Lanza, arco corto, 20 flechas, aljaba, juego, útiles de sanador, ropas de viaje y 14 po',
       goldGp: 14,
+      weaponEntries: [
+        { weaponId: 'lanza', quantity: 1 },
+        { weaponId: 'arco_corto', quantity: 1 },
+      ],
+      gearItems: [
+        { name: 'Flechas', quantity: 20, weightKg: 0.025 },
+        { name: 'Aljaba', quantity: 1, weightKg: 0.5 },
+        { name: 'Juego', quantity: 1, weightKg: 0.25, usesChosenTool: true },
+        { name: 'Útiles de sanador', quantity: 1, weightKg: 1.5 },
+        { name: 'Ropas de viaje', quantity: 1, weightKg: 2 },
+      ],
       items: ['Lanza', 'Arco corto', '20 flechas', 'Aljaba', 'Juego', 'Útiles de sanador', 'Ropas de viaje'],
     },
     goldOptionB: 50,
@@ -252,6 +362,14 @@ export const BACKGROUNDS: BackgroundDefinition[] = [
     equipmentOptionA: {
       label: '2 dagas, herramientas de ladrón, juego, 2 bolsas, petate, ropas de viaje y 16 po',
       goldGp: 16,
+      weaponEntries: [{ weaponId: 'daga', quantity: 2 }],
+      gearItems: [
+        { name: 'Herramientas de ladrón', quantity: 1, weightKg: 0.5 },
+        { name: 'Juego (Dados)', quantity: 1, weightKg: 0.25 },
+        { name: 'Bolsa', quantity: 2, weightKg: 0.5 },
+        { name: 'Petate', quantity: 1, weightKg: 3.5 },
+        { name: 'Ropas de viaje', quantity: 1, weightKg: 2 },
+      ],
       items: ['2 dagas', 'Herramientas de ladrón', 'Juego', '2 bolsas', 'Petate', 'Ropas de viaje'],
     },
     goldOptionB: 50,
@@ -268,6 +386,10 @@ export const SPECIES: SpeciesDefinition[] = [
     sizeOptions: ['Mediano', 'Pequeño'],
     speed: 9,
     darkvision: 18,
+    innateSpellcasting: {
+      fixedAbility: 'cha',
+      grants: [{ minLevel: 1, spellId: 'luz', fallbackName: 'Luz', isCantrip: true }],
+    },
     traits: [
       { name: 'Resistencia celestial', summary: 'Resistencia al daño necrótico y al daño radiante.' },
       { name: 'Visión en la oscuridad', summary: 'Ves en la oscuridad hasta 18 m.' },
@@ -322,6 +444,20 @@ export const SPECIES: SpeciesDefinition[] = [
     sizeOptions: ['Mediano'],
     speed: 9,
     darkvision: 18,
+    innateSpellcasting: {
+      chooseAbility: true,
+      grants: [
+        { minLevel: 1, spellId: 'prestidigitacion', fallbackName: 'Prestidigitación', isCantrip: true, lineageId: 'alto_elfo' },
+        { minLevel: 3, spellId: 'detectar_magia', fallbackName: 'Detectar magia', isCantrip: false, lineageId: 'alto_elfo' },
+        { minLevel: 5, spellId: 'paso_brumoso', fallbackName: 'Paso brumoso', isCantrip: false, lineageId: 'alto_elfo' },
+        { minLevel: 1, spellId: 'luces_danzantes', fallbackName: 'Luces danzantes', isCantrip: true, lineageId: 'drow' },
+        { minLevel: 3, spellId: 'fuego_feerico', fallbackName: 'Fuego feérico', isCantrip: false, lineageId: 'drow' },
+        { minLevel: 5, spellId: 'oscuridad', fallbackName: 'Oscuridad', isCantrip: false, lineageId: 'drow' },
+        { minLevel: 1, spellId: 'saber_druidico', fallbackName: 'Saber druídico', isCantrip: true, lineageId: 'elfo_bosques' },
+        { minLevel: 3, spellId: 'zancada_prodigiosa', fallbackName: 'Zancada prodigiosa', isCantrip: false, lineageId: 'elfo_bosques' },
+        { minLevel: 5, spellId: 'pasar_sin_rastro', fallbackName: 'Pasar sin rastro', isCantrip: false, lineageId: 'elfo_bosques' },
+      ],
+    },
     traits: [
       { name: 'Visión en la oscuridad', summary: 'Ves en la oscuridad hasta 18 m (36 m si eres Drow).' },
       { name: 'Linaje élfico', summary: 'Otorga truco y conjuros de nivel 3 y 5 según tu linaje (Alto elfo, Drow o Elfo de los bosques).' },
@@ -380,6 +516,15 @@ export const SPECIES: SpeciesDefinition[] = [
     sizeOptions: ['Pequeño'],
     speed: 9,
     darkvision: 18,
+    innateSpellcasting: {
+      chooseAbility: true,
+      grants: [
+        { minLevel: 1, spellId: 'ilusion_menor', fallbackName: 'Ilusión menor', isCantrip: true, lineageId: 'gnomo_bosques' },
+        { minLevel: 1, spellId: 'hablar_con_los_animales', fallbackName: 'Hablar con los animales', isCantrip: false, lineageId: 'gnomo_bosques' },
+        { minLevel: 1, spellId: 'reparar', fallbackName: 'Reparar', isCantrip: true, lineageId: 'gnomo_rocas' },
+        { minLevel: 1, spellId: 'prestidigitacion', fallbackName: 'Prestidigitación', isCantrip: true, lineageId: 'gnomo_rocas' },
+      ],
+    },
     traits: [
       { name: 'Visión en la oscuridad', summary: 'Ves en la oscuridad hasta 18 m.' },
       { name: 'Astucia gnoma', summary: 'Ventaja en las tiradas de salvación de Inteligencia, Sabiduría y Carisma.' },
@@ -488,6 +633,21 @@ export const SPECIES: SpeciesDefinition[] = [
     sizeOptions: ['Mediano', 'Pequeño'],
     speed: 9,
     darkvision: 18,
+    innateSpellcasting: {
+      chooseAbility: true,
+      grants: [
+        { minLevel: 1, spellId: 'taumaturgia', fallbackName: 'Taumaturgia', isCantrip: true },
+        { minLevel: 1, spellId: 'rociada_venenosa', fallbackName: 'Rociada venenosa', isCantrip: true, lineageId: 'abisal' },
+        { minLevel: 3, spellId: 'rayo_nauseabundo', fallbackName: 'Rayo nauseabundo', isCantrip: false, lineageId: 'abisal' },
+        { minLevel: 5, spellId: 'inmovilizar_persona', fallbackName: 'Inmovilizar persona', isCantrip: false, lineageId: 'abisal' },
+        { minLevel: 1, spellId: 'toque_helado', fallbackName: 'Toque helado', isCantrip: true, lineageId: 'ctonico' },
+        { minLevel: 3, spellId: 'falsa_vida', fallbackName: 'Falsa vida', isCantrip: false, lineageId: 'ctonico' },
+        { minLevel: 5, spellId: 'rayo_debilitador', fallbackName: 'Rayo debilitador', isCantrip: false, lineageId: 'ctonico' },
+        { minLevel: 1, spellId: 'descarga_de_fuego', fallbackName: 'Descarga de fuego', isCantrip: true, lineageId: 'infernal' },
+        { minLevel: 3, spellId: 'reprension_infernal', fallbackName: 'Reprensión infernal', isCantrip: false, lineageId: 'infernal' },
+        { minLevel: 5, spellId: 'oscuridad', fallbackName: 'Oscuridad', isCantrip: false, lineageId: 'infernal' },
+      ],
+    },
     traits: [
       { name: 'Visión en la oscuridad', summary: 'Ves en la oscuridad hasta 18 m.' },
       { name: 'Legado infernal', summary: 'Define tu resistencia al daño, truco inicial y conjuros de nivel 3 y 5 (Abisal, Ctónico o Infernal).' },

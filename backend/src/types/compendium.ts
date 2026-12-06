@@ -73,12 +73,40 @@ export interface SpellcastingConfig {
   spellListId: string;             // e.g. 'mago', 'clerigo', 'bardo'
 }
 
+export interface StartingWeaponEntry {
+  weaponId: string;
+  quantity: number;
+}
+
+export interface StartingArmorEntry {
+  armorId: string;
+  quantity: number;
+}
+
+export interface StartingGearItem {
+  name: string;
+  quantity: number;
+  weightKg: number;
+  usesChosenTool?: boolean;
+}
+
+export interface EquipmentPackDef {
+  id: string;
+  name: string;
+  costGp: number;
+  items: { name: string; quantity: number; weightKg: number }[];
+}
+
 export interface StartingEquipmentOption {
   code: 'A' | 'B' | 'C';
   label: string;
   goldGp: number;
   weaponIds?: string[];
   armorIds?: string[];
+  weaponEntries?: StartingWeaponEntry[];
+  armorEntries?: StartingArmorEntry[];
+  packId?: string;
+  gearItems?: StartingGearItem[];
   items: string[];
 }
 
@@ -96,6 +124,11 @@ export interface ClassDefinition {
   armorTraining: string[];
   weaponProficiencies: string[];
   toolProficiencies?: string[];
+  toolChoice?: {
+    count: number;
+    categories: ('artisan' | 'musical' | 'gaming')[];
+    label: string;
+  };
   skillChoices: {
     count: number;
     options: SkillId[];
@@ -156,6 +189,8 @@ export interface BackgroundDefinition {
   equipmentOptionA: {
     label: string;
     goldGp: number;
+    weaponEntries?: StartingWeaponEntry[];
+    gearItems?: StartingGearItem[];
     items: string[];
   };
   goldOptionB: number; // Always 50 po in D&D 2024
@@ -167,6 +202,14 @@ export interface SpeciesTraitDef {
   summary: string;
 }
 
+export interface SpeciesInnateSpellGrant {
+  minLevel: number;
+  spellId: string;
+  fallbackName: string;
+  isCantrip: boolean;
+  lineageId?: string;
+}
+
 export interface SpeciesDefinition {
   id: string;
   name: string;
@@ -176,6 +219,11 @@ export interface SpeciesDefinition {
   speed: number; // in meters (e.g. 9, 10.5)
   darkvision: number; // in meters (0, 18, 36)
   hpBonusPerLevel?: number; // e.g. Enano (+1 PG/nivel)
+  innateSpellcasting?: {
+    fixedAbility?: AbilityKey;
+    chooseAbility?: boolean; // INT, WIS or CHA in D&D 2024
+    grants: SpeciesInnateSpellGrant[];
+  };
   traits: SpeciesTraitDef[];
   choices?: FeatureChoiceSpec[];
   bookPage: number;
@@ -270,6 +318,7 @@ export interface CompendiumData {
   weaponMasteries: WeaponMasteryDef[];
   weapons: WeaponDefinition[];
   armors: ArmorDefinition[];
+  equipmentPacks: EquipmentPackDef[];
   tools: {
     artisan: string[];
     musical: string[];

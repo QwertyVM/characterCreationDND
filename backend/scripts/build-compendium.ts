@@ -13,8 +13,10 @@ import {
   ARMORS,
   BATTLE_MASTER_MANEUVERS,
   ELDRITCH_INVOCATIONS,
+  EQUIPMENT_PACKS,
   LANGUAGES,
   METAMAGIC_OPTIONS,
+  OFFICIAL_TRINKETS,
   SKILLS,
   TOOLS,
   WEAPON_MASTERIES,
@@ -214,9 +216,11 @@ function parseFeats(): FeatDefinition[] {
     }
   }
 
-  // Add the 3 background-linked variants of Iniciado en la magia if base exists
-  const baseMagicInit = feats.find(f => f.id === 'iniciado_en_la_magia');
-  if (baseMagicInit) {
+  // Replace generic Iniciado en la magia with the 3 official spell-list variants (Clérigo, Druida, Mago)
+  const baseMagicInitIdx = feats.findIndex(f => f.id === 'iniciado_en_la_magia');
+  if (baseMagicInitIdx !== -1) {
+    const baseMagicInit = feats[baseMagicInitIdx];
+    feats.splice(baseMagicInitIdx, 1);
     const variants: [string, string][] = [
       ['iniciado_en_la_magia_clerigo', 'Iniciado en la magia (Clérigo)'],
       ['iniciado_en_la_magia_druida', 'Iniciado en la magia (Druida)'],
@@ -247,7 +251,7 @@ function parseSpells(): SpellDefinition[] {
     '07_conjuros/05_conjuros_S_Z.md',
   ].map(f => path.join(MANUAL_DIR, f));
 
-  const schoolRe = /^(Truco\s+de\s+([A-Za-záéíóúñ]+)|([A-Za-záéíóúñ]+)\s+de\s+nivel\s+(\d))\s*\(([^)]+)\)/i;
+  const schoolStartRe = /^(Truco\s+de\s+([A-Za-záéíóúñ]+)|([A-Za-záéíóúñ]+)\s+de\s+nivel\s+(\d))\s*\((.*)$/i;
   const classNameToId: Record<string, string> = {
     bardo: 'bardo',
     brujo: 'brujo',
@@ -267,7 +271,7 @@ function parseSpells(): SpellDefinition[] {
     let curPage: number | null = null;
     const starts: {
       nameIdx: number;
-      metaIdx: number;
+      metaEndIdx: number;
       name: string;
       level: number;
       school: string;
@@ -280,17 +284,30 @@ function parseSpells(): SpellDefinition[] {
       if (pMatch) curPage = parseInt(pMatch[1], 10);
 
       const ln = lines[i].trim();
-      const m = ln.match(schoolRe);
+      const m = ln.match(schoolStartRe);
       if (m) {
         const isCantrip = Boolean(m[2]);
         const level = isCantrip ? 0 : parseInt(m[4], 10);
         const rawSchool = (m[2] || m[3] || '').trim();
         const school = rawSchool.charAt(0).toUpperCase() + rawSchool.slice(1).toLowerCase();
-        const rawClasses = m[5]
+
+        // Collect class list across up to 2 wrapped lines until closing ')'
+        let rest = m[5];
+        let metaEndIdx = i;
+        while (!rest.includes(')') && metaEndIdx + 1 < lines.length && metaEndIdx < i + 2) {
+          metaEndIdx++;
+          rest += ' ' + lines[metaEndIdx].trim();
+        }
+        const closePos = rest.indexOf(')');
+        if (closePos === -1) continue;
+        const classesRawStr = rest.slice(0, closePos);
+
+        const rawClasses = classesRawStr
           .split(',')
           .map(c => c.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''))
           .map(c => classNameToId[c])
           .filter((c): c is string => Boolean(c));
+        if (rawClasses.length === 0) continue;
 
         // Find spell title line above meta line
         let j = i - 1;
@@ -303,21 +320,26 @@ function parseSpells(): SpellDefinition[] {
         if (rawName.includes('   ')) {
           rawName = rawName.split('   ')[0].trim();
         }
-        // Handle 2-line ALL CAPS title
+        // Handle 2-line ALL CAPS title (avoiding image caption lines)
+        const prevLine = j - 1 >= 0 ? lines[j - 1].trim() : '';
         if (
-          j - 1 >= 0 &&
-          /^[A-ZÁÉÍÓÚÑ\s,'’\-:]+$/.test(lines[j - 1].trim()) &&
-          lines[j - 1].trim().length >= 3 &&
-          lines[j - 1].trim().length <= 32 &&
+          prevLine &&
+          /^[A-ZÁÉÍÓÚÑ\s,'’\-:]+$/.test(prevLine) &&
+          prevLine.length >= 3 &&
+          prevLine.length <= 28 &&
           rawName.length <= 28 &&
-          !/DESCRIPCIONES|CAP[ÍI]TULO|CONJUROS/.test(lines[j - 1].trim())
+          !prevLine.includes('   ') &&
+          !/DESCRIPCIONES|CAP[ÍI]TULO|CONJUROS|CHARLAR|CORTE VAMP|HABLAR CON/.test(prevLine)
         ) {
-          rawName = `${lines[j - 1].trim()} ${rawName}`;
+          rawName = `${prevLine} ${rawName}`;
         }
+        rawName = rawName.replace(/\s+/g, ' ').trim();
+        // Clean known OCR caption bleed into title line
+        rawName = rawName.replace(/^A UNA CORTE VAMP[ÍI]RICA\s+/i, '').trim();
 
         const cleanName = titleCaseSpanish(rawName.replace(/^[^A-Za-zÁÉÍÓÚÑáéíóúñ]+/, ''));
         if (cleanName.length < 2) continue;
-        starts.push({ nameIdx: j, metaIdx: i, name: cleanName, level, school, classes: rawClasses, page: curPage });
+        starts.push({ nameIdx: j, metaEndIdx, name: cleanName, level, school, classes: rawClasses, page: curPage });
       }
     }
 
@@ -325,7 +347,7 @@ function parseSpells(): SpellDefinition[] {
       const st = starts[sIdx];
       const nextIdx = sIdx + 1 < starts.length ? starts[sIdx + 1].nameIdx : lines.length;
       const bodyLines = lines
-        .slice(st.metaIdx + 1, nextIdx)
+        .slice(st.metaEndIdx + 1, nextIdx)
         .filter(l => !l.trim().startsWith('<!--') && l.trim() !== '---');
 
       let castingTime = 'Acción';
@@ -407,7 +429,7 @@ function main() {
   const subclasses = [...SUBCLASSES_PART1, ...SUBCLASSES_PART2];
   const feats = parseFeats();
   const spells = parseSpells();
-  const trinkets = parseTrinkets();
+  const trinkets = OFFICIAL_TRINKETS;
 
   // Referential integrity validation
   const featIds = new Set(feats.map(f => f.id));
@@ -439,7 +461,8 @@ function main() {
   for (const w of WEAPONS) {
     if (!masteryIds.has(w.masteryId)) errors.push(`Weapon ${w.id} references missing mastery ${w.masteryId}`);
   }
-  if (spells.length < 340) errors.push(`Expected >= 340 spells, got ${spells.length}`);
+  if (spells.length < 385) errors.push(`Expected >= 385 spells, got ${spells.length}`);
+  if (trinkets.length !== 100) errors.push(`Expected 100 trinkets, got ${trinkets.length}`);
   if (feats.length < 60) errors.push(`Expected >= 60 feats, got ${feats.length}`);
 
   if (errors.length > 0) {
@@ -455,6 +478,7 @@ function main() {
     weaponMasteries: WEAPON_MASTERIES,
     weapons: WEAPONS,
     armors: ARMORS,
+    equipmentPacks: EQUIPMENT_PACKS,
     tools: TOOLS,
     eldritchInvocations: ELDRITCH_INVOCATIONS,
     metamagicOptions: METAMAGIC_OPTIONS,

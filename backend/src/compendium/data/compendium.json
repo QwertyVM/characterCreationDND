@@ -130,265 +130,409 @@
   "trinkets": [
     {
       "roll": 1,
-      "text": "La mano momificada de un goblin"
+      "text": "La mano momificada de un goblin."
     },
     {
       "roll": 2,
-      "text": "Untrozo de cristal que brilla débilmente a la luz de la luna"
+      "text": "Un trozo de cristal que brilla débilmente a la luz de la luna."
     },
     {
       "roll": 3,
-      "text": "Una moneda de oro acuñada en una tierra desconocida"
+      "text": "Una moneda de oro acuñada en una tierra desconocida."
     },
     {
       "roll": 4,
-      "text": "Un diario escrito en un idioma que desconoces"
+      "text": "Un diario escrito en un idioma que desconoces."
     },
     {
       "roll": 5,
-      "text": "Unanillo de latón que nunca pierde su lustre"
+      "text": "Un anillo de latón que nunca pierde su lustre."
     },
     {
       "roll": 6,
-      "text": "Una antigua pieza de ajedrez hecha de vidrio"
+      "text": "Una antigua pieza de ajedrez hecha de vidrio."
     },
     {
       "roll": 7,
-      "text": "Un par de dados de hueso, ambos con una calavera en lugar del seis"
+      "text": "Un par de dados de hueso, ambos con una calavera en lugar del seis."
     },
     {
       "roll": 8,
-      "text": "Un pequeño ídolo que representa una criatura horrible y te provoca sueños inquietantes cuando duermes cerca de él"
+      "text": "Un pequeño ídolo que representa una criatura horrible y te provoca sueños inquietantes cuando duermes cerca de él."
     },
     {
       "roll": 9,
-      "text": "Un mechón de pelo de alguien"
+      "text": "Un mechón de pelo de alguien."
     },
     {
       "roll": 10,
-      "text": "La cédula de propiedad de un terreno situado en un reino que no conoces"
+      "text": "La cédula de propiedad de un terreno situado en un reino que no conoces."
     },
     {
       "roll": 11,
-      "text": "Un bloque de 30 g de un material desconocido"
+      "text": "Un bloque de 30 g de un material desconocido."
     },
     {
       "roll": 12,
-      "text": "Una pequeña muñeca de trapo atravesada por agujas"
+      "text": "Una pequeña muñeca de trapo atravesada por agujas."
     },
     {
       "roll": 13,
-      "text": "Un diente de una bestia desconocida"
+      "text": "Un diente de una bestia desconocida."
     },
     {
       "roll": 14,
-      "text": "Una escama enorme, quizá de un dragón"
+      "text": "Una escama enorme, quizá de un dragón."
     },
     {
       "roll": 15,
-      "text": "Una pluma de un color verde intenso"
+      "text": "Una pluma de un color verde intenso."
     },
     {
       "roll": 16,
-      "text": "Una antigua carta para adivinar el futuro que lleva tu efigie"
+      "text": "Una antigua carta para adivinar el futuro que lleva tu efigie."
     },
     {
       "roll": 17,
-      "text": "Unorbe de cristal lleno de humo serpenteante"
+      "text": "Un orbe de cristal lleno de humo serpenteante."
     },
     {
       "roll": 18,
-      "text": "Un huevo con una cáscara de color rojo intenso que pesa 0,5 kg"
+      "text": "Un huevo con una cáscara de color rojo intenso que pesa 0,5 kg."
     },
     {
       "roll": 19,
-      "text": "Una pipa que expulsa burbujas"
+      "text": "Una pipa que expulsa burbujas."
     },
     {
       "roll": 20,
-      "text": "Un tarro de cristal que contiene un extraño trozo de carne encurtida"
+      "text": "Un tarro de cristal que contiene un extraño trozo de carne encurtida."
     },
     {
       "roll": 21,
-      "text": "Una cajita de música fabricada por gnomos que toca una canción que recuerdas vagamente de tu infancia"
+      "text": "Una cajita de música fabricada por gnomos que toca una canción que recuerdas vagamente de tu infancia."
     },
     {
       "roll": 22,
-      "text": "Una estatuilla de madera que representa a un mediano engreído"
+      "text": "Una estatuilla de madera que representa a un mediano engreído."
     },
     {
       "roll": 23,
-      "text": "Unorbe de latón grabado con runas extrañas"
+      "text": "Un orbe de latón grabado con runas extrañas."
     },
     {
       "roll": 24,
-      "text": "Undisco de piedra multicolor"
+      "text": "Un disco de piedra multicolor."
     },
     {
       "roll": 25,
-      "text": "Uniicono de plata de un cuervo"
+      "text": "Un icono de plata de un cuervo."
     },
     {
       "roll": 26,
-      "text": "Una bolsa que contiene cuarenta y siete dientes, uno de ellos podrido 14100 Bagatela"
+      "text": "Una bolsa que contiene cuarenta y siete dientes, uno de ellos podrido."
     },
     {
       "roll": 27,
-      "text": "Una esquirla de obsidiana que siempre está caliente al tacto"
+      "text": "Una esquirla de obsidiana que siempre está caliente al tacto."
     },
     {
       "roll": 28,
-      "text": "Una garra de dragón atada a un colgante de cuero"
+      "text": "Una garra de dragón atada a un colgante de cuero."
     },
     {
       "roll": 29,
-      "text": "Un par de calcetines viejos"
+      "text": "Un par de calcetines viejos."
     },
     {
       "roll": 30,
-      "text": "Un libro en blanco cuyas páginas no retienen la tinta, la tiza, el grafito u otras sustancias para escribir"
+      "text": "Un libro en blanco cuyas páginas no retienen la tinta, la tiza, el grafito u otras sustancias para escribir."
     },
     {
       "roll": 31,
-      "text": "Un emblema de plata con la forma de una estrella de cinco puntas"
+      "text": "Un emblema de plata con la forma de una estrella de cinco puntas."
     },
     {
       "roll": 32,
-      "text": "Un cuchillo que pertenecía a un familiar"
+      "text": "Un cuchillo que pertenecía a un familiar."
     },
     {
       "roll": 33,
-      "text": "Un vial de cristal lleno de uñas cortadas"
-    },
-    {
-      "roll": 33,
-      "text": "Un guante blanco con lentejuelas de talla humana"
+      "text": "Un vial de cristal lleno de uñas cortadas."
     },
     {
       "roll": 34,
-      "text": "Un artilugio metálico y rectangular con dos minúsculas copas de metal en uno de sus lados que lanza chispas cuando se moja"
+      "text": "Un artilugio metálico y rectangular con dos minúsculas copas de metal en uno de sus lados que lanza chispas cuando se moja."
+    },
+    {
+      "roll": 35,
+      "text": "Un guante blanco con lentejuelas de talla humana."
     },
     {
       "roll": 36,
-      "text": "Un chaleco con cien bolsillos diminutos 3   Una piedra que no pesa nada"
+      "text": "Un chaleco con cien bolsillos diminutos."
+    },
+    {
+      "roll": 37,
+      "text": "Una piedra que no pesa nada."
     },
     {
       "roll": 38,
-      "text": "Un boceto de un goblin"
+      "text": "Un boceto de un goblin."
     },
     {
       "roll": 39,
-      "text": "Un vial de cristal vacío que huele a perfume"
+      "text": "Un vial de cristal vacío que huele a perfume."
     },
     {
       "roll": 40,
-      "text": "Una gema que parece un pedazo de carbón cuando la mira alguien que no seas tú"
+      "text": "Una gema que parece un pedazo de carbón cuando la mira alguien que no seas tú."
     },
     {
       "roll": 41,
-      "text": "Un jirón de tela de un estandarte antiguo"
+      "text": "Un jirón de tela de un estandarte antiguo."
     },
     {
       "roll": 42,
-      "text": "Una insignia que indica el rango de un legionario perdido"
+      "text": "Una insignia que indica el rango de un legionario perdido."
     },
     {
       "roll": 43,
-      "text": "Una campana de plata sin el badajo"
+      "text": "Una campana de plata sin el badajo."
     },
     {
       "roll": 44,
-      "text": "Un canario mecánico dentro de una lámpara"
+      "text": "Un canario mecánico dentro de una lámpara."
     },
     {
       "roll": 45,
-      "text": "Un cofre en miniatura tallado para que parezca que tiene muchos pies en la base"
+      "text": "Un cofre en miniatura tallado para que parezca que tiene muchos pies en la base."
     },
     {
       "roll": 46,
-      "text": "Un duende muerto dentro de una botella de cristal"
+      "text": "Un duende muerto dentro de una botella de cristal."
     },
     {
       "roll": 47,
-      "text": "Una lata de metal que no tiene abertura, pero suena como si estuviera llena de líquido, arena, arañas o cristales rotos (a tu elección)"
+      "text": "Una lata de metal que no tiene abertura, pero suena como si estuviera llena de líquido, arena, arañas o cristales rotos (a tu elección)."
     },
     {
       "roll": 48,
-      "text": "Un orbe de cristal lleno de agua en el que nada un pez mecánico"
+      "text": "Un orbe de cristal lleno de agua en el que nada un pez mecánico."
     },
     {
       "roll": 49,
-      "text": "Una cuchara de plata con una “M” grabada en el mango"
+      "text": "Una cuchara de plata con una “M” grabada en el mango."
     },
     {
       "roll": 50,
-      "text": "Un silbato de madera dorada s1   Un escarabajo muerto del tamaño de tu mano 7   Dos soldados de juguete, a uno de los cuales le falta la cabeza Bagatela Una cajita llena de botones de diferentes tamaños Una vela imposible de encender Una jaula en miniatura sin puerta Una llave vieja Un mapa del tesoro indescifrable La empuñadura de una espada rota Una pata de conejo Un ojo de cristal Un camafeo tallado con la efigie de una persona horrorosa Una calavera de plata del tamaño de una moneda Una máscara de alabastro Un cono de incienso negro y pegajoso que apesta Un gorro de dormir que te produce sueños agradables cuando lo llevas puesto Un único abrojo hecho de hueso Una montura de monóculo dorada y sin lente Un cubo de 2,5 cm que tiene cada lado pintado de un color distinto Un pomo hecho de cristal Un paquete lleno de polvo rosa Un fragmento de una bella canción, escrita en forma de notas musicales en dos trozos de pergamino Un pendiente de plata con forma de lágrima que contiene una lágrima de verdad Una cáscara de huevo pintada con escenas perturbadoras de miseria muy detalladas Un abanico que muestra un gato durmiendo al abrirlo Un juego de pipas de hueso Un trébol de cuatro hojas prensado en el interior de un libro que habla de modales y etiqueta Un pergamino en el que hay dibujado un artilugio mecánico Una vaina ornamentada que no sirve para ninguna espada que hayas encontrado Una invitación a una fiesta en la que tuvo lugar un asesinato Un pentáculo de bronce con la cabeza de una rata grabada en el centro Un pañuelo violeta que lleva bordado el nombre de una archimaga La mitad del plano de un templo, castillo u otro edificio Un trozo de tela doblado que se convierte en un elegante gorro al desplegarlo Un recibo de un ingreso en un banco de una ciudad remota 14100 Bagatela"
+      "text": "Un silbato de madera dorada."
+    },
+    {
+      "roll": 51,
+      "text": "Un escarabajo muerto del tamaño de tu mano."
+    },
+    {
+      "roll": 52,
+      "text": "Dos soldados de juguete, a uno de los cuales le falta la cabeza."
+    },
+    {
+      "roll": 53,
+      "text": "Una cajita llena de botones de diferentes tamaños."
+    },
+    {
+      "roll": 54,
+      "text": "Una vela imposible de encender."
+    },
+    {
+      "roll": 55,
+      "text": "Una jaula en miniatura sin puerta."
+    },
+    {
+      "roll": 56,
+      "text": "Una llave vieja."
+    },
+    {
+      "roll": 57,
+      "text": "Un mapa del tesoro indescifrable."
+    },
+    {
+      "roll": 58,
+      "text": "La empuñadura de una espada rota."
+    },
+    {
+      "roll": 59,
+      "text": "Una pata de conejo."
+    },
+    {
+      "roll": 60,
+      "text": "Un ojo de cristal."
+    },
+    {
+      "roll": 61,
+      "text": "Un camafeo tallado con la efigie de una persona horrorosa."
+    },
+    {
+      "roll": 62,
+      "text": "Una calavera de plata del tamaño de una moneda."
+    },
+    {
+      "roll": 63,
+      "text": "Una máscara de alabastro."
+    },
+    {
+      "roll": 64,
+      "text": "Un cono de incienso negro y pegajoso que apesta."
+    },
+    {
+      "roll": 65,
+      "text": "Un gorro de dormir que te produce sueños agradables cuando lo llevas puesto."
+    },
+    {
+      "roll": 66,
+      "text": "Un único abrojo hecho de hueso."
+    },
+    {
+      "roll": 67,
+      "text": "Una montura de monóculo dorada y sin lente."
+    },
+    {
+      "roll": 68,
+      "text": "Un cubo de 2,5 cm que tiene cada lado pintado de un color distinto."
+    },
+    {
+      "roll": 69,
+      "text": "Un pomo hecho de cristal."
+    },
+    {
+      "roll": 70,
+      "text": "Un paquete lleno de polvo rosa."
+    },
+    {
+      "roll": 71,
+      "text": "Un fragmento de una bella canción, escrita en forma de notas musicales en dos trozos de pergamino."
+    },
+    {
+      "roll": 72,
+      "text": "Un pendiente de plata con forma de lágrima que contiene una lágrima de verdad."
+    },
+    {
+      "roll": 73,
+      "text": "Una cáscara de huevo pintada con escenas perturbadoras de miseria muy detalladas."
+    },
+    {
+      "roll": 74,
+      "text": "Un abanico que muestra un gato durmiendo al abrirlo."
+    },
+    {
+      "roll": 75,
+      "text": "Un juego de pipas de hueso."
+    },
+    {
+      "roll": 76,
+      "text": "Un trébol de cuatro hojas prensado en el interior de un libro que habla de modales y etiqueta."
+    },
+    {
+      "roll": 77,
+      "text": "Un pergamino en el que hay dibujado un artilugio mecánico."
+    },
+    {
+      "roll": 78,
+      "text": "Una vaina ornamentada que no sirve para ninguna espada que hayas encontrado."
+    },
+    {
+      "roll": 79,
+      "text": "Una invitación a una fiesta en la que tuvo lugar un asesinato."
+    },
+    {
+      "roll": 80,
+      "text": "Un pentáculo de bronce con la cabeza de una rata grabada en el centro."
+    },
+    {
+      "roll": 81,
+      "text": "Un pañuelo violeta que lleva bordado el nombre de una archimaga."
+    },
+    {
+      "roll": 82,
+      "text": "La mitad del plano de un templo, castillo u otro edificio."
+    },
+    {
+      "roll": 83,
+      "text": "Un trozo de tela doblado que se convierte en un elegante gorro al desplegarlo."
+    },
+    {
+      "roll": 84,
+      "text": "Un recibo de un ingreso en un banco de una ciudad remota."
     },
     {
       "roll": 85,
-      "text": "Un diario al que le faltan siete páginas"
+      "text": "Un diario al que le faltan siete páginas."
     },
     {
       "roll": 86,
-      "text": "Una tabaquera de plata vacía con la palabra “sueños” inscrita en la tapa"
+      "text": "Una tabaquera de plata vacía con la palabra “sueños” inscrita en la tapa."
     },
     {
       "roll": 87,
-      "text": "Un símbolo sagrado de hierro dedicado a un dios desconocido"
+      "text": "Un símbolo sagrado de hierro dedicado a un dios desconocido."
     },
     {
       "roll": 88,
-      "text": "Un libro sobre el auge y caída de un héroe legendario al que le falta el último capítulo"
+      "text": "Un libro sobre el auge y caída de un héroe legendario al que le falta el último capítulo."
     },
     {
       "roll": 89,
-      "text": "Un vial de sangre de dragón"
+      "text": "Un vial de sangre de dragón."
     },
     {
       "roll": 90,
-      "text": "Una flecha antigua de diseño élfico"
+      "text": "Una flecha antigua de diseño élfico."
     },
     {
       "roll": 91,
-      "text": "Una aguja que nunca se dobla"
+      "text": "Una aguja que nunca se dobla."
     },
     {
       "roll": 92,
-      "text": "Un broche ornamentado de diseño enano"
+      "text": "Un broche ornamentado de diseño enano."
     },
     {
       "roll": 93,
-      "text": "Una botella de vino vacía con una bonita etiqueta que dice: “Bodega El Mago de los Vinos, Cosecha del Dragón Rojo, 331422-W”"
+      "text": "Una botella de vino vacía con una bonita etiqueta que dice: “Bodega El Mago de los Vinos, Cosecha del Dragón Rojo, 331422-W”."
     },
     {
       "roll": 94,
-      "text": "Una loseta de un mosaico cuya superficie está vidriada y es multicolor"
+      "text": "Una loseta de un mosaico cuya superficie está vidriada y es multicolor."
     },
     {
       "roll": 95,
-      "text": "Un ratón petrificado"
+      "text": "Un ratón petrificado."
     },
     {
       "roll": 96,
-      "text": "Una bandera pirata negra y adornada con un cráneo de dragón y dos tibias"
+      "text": "Una bandera pirata negra y adornada con un cráneo de dragón y dos tibias."
     },
     {
       "roll": 97,
-      "text": "Un diminuto cangrejo o araña mecánico que se mueve cuando nadie lo mira"
+      "text": "Un diminuto cangrejo o araña mecánico que se mueve cuando nadie lo mira."
     },
     {
       "roll": 98,
-      "text": "Un tarro de cristal lleno de manteca cuya etiqueta reza: “Grasa de grifo”"
+      "text": "Un tarro de cristal lleno de manteca cuya etiqueta reza: “Grasa de grifo”."
     },
     {
       "roll": 99,
-      "text": "Una caja de madera con base de cerámica y que contiene un gusano vivo con una cabeza en cada extremo de su cuerpo 00   Una urna de metal que contiene las cenizas de un héroe"
+      "text": "Una caja de madera con base de cerámica y que contiene un gusano vivo con una cabeza en cada extremo de su cuerpo."
+    },
+    {
+      "roll": 100,
+      "text": "Una urna de metal que contiene las cenizas de un héroe."
     }
   ],
   "weaponMasteries": [
     {
       "id": "agil",
-      "name": "Ágil",
+      "name": "Mellar",
       "description": "Cuando haces el ataque adicional de la propiedad Ligera, puedes hacerlo como parte de la acción de Atacar en lugar de como acción adicional (una vez por turno)."
     },
     {
@@ -408,12 +552,12 @@
     },
     {
       "id": "hendir",
-      "name": "Hendir",
+      "name": "Hender",
       "description": "Si aciertas un ataque cuerpo a cuerpo, puedes hacer un ataque cuerpo a cuerpo contra una segunda criatura a 1,5 m de la primera dentro de tu alcance (sin sumar modificador al daño salvo que sea negativo; 1/turno)."
     },
     {
       "id": "hostigar",
-      "name": "Hostigar",
+      "name": "Molestar",
       "description": "Si aciertas y causas daño a una criatura, tienes ventaja en tu siguiente tirada de ataque contra ella antes del final de tu siguiente turno."
     },
     {
@@ -831,7 +975,7 @@
         "Versátil (1d10)"
       ],
       "masteryId": "empujar",
-      "weightKg": 1,
+      "weightKg": 2.5,
       "costGp": 15
     },
     {
@@ -1146,6 +1290,377 @@
       "stealthDisadvantage": false,
       "weightKg": 3,
       "costGp": 10
+    }
+  ],
+  "equipmentPacks": [
+    {
+      "id": "ladron",
+      "name": "Paquete de ladrón",
+      "costGp": 16,
+      "items": [
+        {
+          "name": "Mochila",
+          "quantity": 1,
+          "weightKg": 2.5
+        },
+        {
+          "name": "Bolas de metal (bolsa de 1.000)",
+          "quantity": 1,
+          "weightKg": 1
+        },
+        {
+          "name": "Campana",
+          "quantity": 1,
+          "weightKg": 0
+        },
+        {
+          "name": "Vela",
+          "quantity": 10,
+          "weightKg": 0
+        },
+        {
+          "name": "Palanqueta",
+          "quantity": 1,
+          "weightKg": 2.5
+        },
+        {
+          "name": "Linterna sorda",
+          "quantity": 1,
+          "weightKg": 1
+        },
+        {
+          "name": "Aceite (frasco)",
+          "quantity": 7,
+          "weightKg": 0.5
+        },
+        {
+          "name": "Raciones (1 día)",
+          "quantity": 5,
+          "weightKg": 1
+        },
+        {
+          "name": "Cuerda (15 m)",
+          "quantity": 1,
+          "weightKg": 2.5
+        },
+        {
+          "name": "Yesquero",
+          "quantity": 1,
+          "weightKg": 0.5
+        },
+        {
+          "name": "Odre",
+          "quantity": 1,
+          "weightKg": 2.5
+        }
+      ]
+    },
+    {
+      "id": "diplomatico",
+      "name": "Paquete de diplomático",
+      "costGp": 39,
+      "items": [
+        {
+          "name": "Cofre",
+          "quantity": 1,
+          "weightKg": 12.5
+        },
+        {
+          "name": "Ropas de calidad",
+          "quantity": 1,
+          "weightKg": 3
+        },
+        {
+          "name": "Tinta (frasco de 30 ml)",
+          "quantity": 1,
+          "weightKg": 0
+        },
+        {
+          "name": "Pluma de tinta",
+          "quantity": 5,
+          "weightKg": 0
+        },
+        {
+          "name": "Lámpara",
+          "quantity": 1,
+          "weightKg": 0.5
+        },
+        {
+          "name": "Estuche para mapas o pergaminos",
+          "quantity": 2,
+          "weightKg": 0.5
+        },
+        {
+          "name": "Aceite (frasco)",
+          "quantity": 4,
+          "weightKg": 0.5
+        },
+        {
+          "name": "Papel (hoja)",
+          "quantity": 5,
+          "weightKg": 0
+        },
+        {
+          "name": "Pergamino (hoja)",
+          "quantity": 5,
+          "weightKg": 0
+        },
+        {
+          "name": "Perfume (frasco)",
+          "quantity": 1,
+          "weightKg": 0
+        },
+        {
+          "name": "Yesquero",
+          "quantity": 1,
+          "weightKg": 0.5
+        }
+      ]
+    },
+    {
+      "id": "explorador_mazmorras",
+      "name": "Paquete de explorador de mazmorras",
+      "costGp": 12,
+      "items": [
+        {
+          "name": "Mochila",
+          "quantity": 1,
+          "weightKg": 2.5
+        },
+        {
+          "name": "Abrojos (bolsa de 20)",
+          "quantity": 1,
+          "weightKg": 1
+        },
+        {
+          "name": "Palanqueta",
+          "quantity": 1,
+          "weightKg": 2.5
+        },
+        {
+          "name": "Aceite (frasco)",
+          "quantity": 2,
+          "weightKg": 0.5
+        },
+        {
+          "name": "Raciones (1 día)",
+          "quantity": 10,
+          "weightKg": 1
+        },
+        {
+          "name": "Cuerda (15 m)",
+          "quantity": 1,
+          "weightKg": 2.5
+        },
+        {
+          "name": "Yesquero",
+          "quantity": 1,
+          "weightKg": 0.5
+        },
+        {
+          "name": "Antorcha",
+          "quantity": 10,
+          "weightKg": 0.5
+        },
+        {
+          "name": "Odre",
+          "quantity": 1,
+          "weightKg": 2.5
+        }
+      ]
+    },
+    {
+      "id": "artista",
+      "name": "Paquete de artista",
+      "costGp": 40,
+      "items": [
+        {
+          "name": "Mochila",
+          "quantity": 1,
+          "weightKg": 2.5
+        },
+        {
+          "name": "Petate",
+          "quantity": 1,
+          "weightKg": 3.5
+        },
+        {
+          "name": "Campana",
+          "quantity": 1,
+          "weightKg": 0
+        },
+        {
+          "name": "Linterna de ojo de buey",
+          "quantity": 1,
+          "weightKg": 1
+        },
+        {
+          "name": "Disfraz",
+          "quantity": 3,
+          "weightKg": 2
+        },
+        {
+          "name": "Espejo",
+          "quantity": 1,
+          "weightKg": 0.25
+        },
+        {
+          "name": "Aceite (frasco)",
+          "quantity": 8,
+          "weightKg": 0.5
+        },
+        {
+          "name": "Raciones (1 día)",
+          "quantity": 9,
+          "weightKg": 1
+        },
+        {
+          "name": "Yesquero",
+          "quantity": 1,
+          "weightKg": 0.5
+        },
+        {
+          "name": "Odre",
+          "quantity": 1,
+          "weightKg": 2.5
+        }
+      ]
+    },
+    {
+      "id": "explorador",
+      "name": "Paquete de explorador",
+      "costGp": 10,
+      "items": [
+        {
+          "name": "Mochila",
+          "quantity": 1,
+          "weightKg": 2.5
+        },
+        {
+          "name": "Petate",
+          "quantity": 1,
+          "weightKg": 3.5
+        },
+        {
+          "name": "Aceite (frasco)",
+          "quantity": 2,
+          "weightKg": 0.5
+        },
+        {
+          "name": "Raciones (1 día)",
+          "quantity": 10,
+          "weightKg": 1
+        },
+        {
+          "name": "Cuerda (15 m)",
+          "quantity": 1,
+          "weightKg": 2.5
+        },
+        {
+          "name": "Yesquero",
+          "quantity": 1,
+          "weightKg": 0.5
+        },
+        {
+          "name": "Antorcha",
+          "quantity": 10,
+          "weightKg": 0.5
+        },
+        {
+          "name": "Odre",
+          "quantity": 1,
+          "weightKg": 2.5
+        }
+      ]
+    },
+    {
+      "id": "sacerdote",
+      "name": "Paquete de sacerdote",
+      "costGp": 19,
+      "items": [
+        {
+          "name": "Mochila",
+          "quantity": 1,
+          "weightKg": 2.5
+        },
+        {
+          "name": "Manta",
+          "quantity": 1,
+          "weightKg": 1.5
+        },
+        {
+          "name": "Agua bendita (frasco)",
+          "quantity": 1,
+          "weightKg": 0.5
+        },
+        {
+          "name": "Lámpara",
+          "quantity": 1,
+          "weightKg": 0.5
+        },
+        {
+          "name": "Raciones (1 día)",
+          "quantity": 7,
+          "weightKg": 1
+        },
+        {
+          "name": "Túnica",
+          "quantity": 1,
+          "weightKg": 2
+        },
+        {
+          "name": "Yesquero",
+          "quantity": 1,
+          "weightKg": 0.5
+        }
+      ]
+    },
+    {
+      "id": "erudito",
+      "name": "Paquete de erudito",
+      "costGp": 40,
+      "items": [
+        {
+          "name": "Mochila",
+          "quantity": 1,
+          "weightKg": 2.5
+        },
+        {
+          "name": "Libro",
+          "quantity": 1,
+          "weightKg": 2.5
+        },
+        {
+          "name": "Tinta (frasco de 30 ml)",
+          "quantity": 1,
+          "weightKg": 0
+        },
+        {
+          "name": "Pluma de tinta",
+          "quantity": 1,
+          "weightKg": 0
+        },
+        {
+          "name": "Lámpara",
+          "quantity": 1,
+          "weightKg": 0.5
+        },
+        {
+          "name": "Aceite (frasco)",
+          "quantity": 10,
+          "weightKg": 0.5
+        },
+        {
+          "name": "Pergamino (hoja)",
+          "quantity": 10,
+          "weightKg": 0
+        },
+        {
+          "name": "Yesquero",
+          "quantity": 1,
+          "weightKg": 0.5
+        }
+      ]
     }
   ],
   "tools": {
@@ -1527,6 +2042,18 @@
             "hacha_a_dos_manos",
             "hacha_de_mano"
           ],
+          "weaponEntries": [
+            {
+              "weaponId": "hacha_a_dos_manos",
+              "quantity": 1
+            },
+            {
+              "weaponId": "hacha_de_mano",
+              "quantity": 4
+            }
+          ],
+          "packId": "explorador",
+          "gearItems": [],
           "items": [
             "Hacha a dos manos",
             "4 hachas de mano",
@@ -1776,9 +2303,14 @@
       "weaponProficiencies": [
         "Armas sencillas"
       ],
-      "toolProficiencies": [
-        "Tres instrumentos musicales a elección"
-      ],
+      "toolProficiencies": [],
+      "toolChoice": {
+        "count": 3,
+        "categories": [
+          "musical"
+        ],
+        "label": "Tres instrumentos musicales a elección"
+      },
       "skillChoices": {
         "count": 3,
         "options": [
@@ -1812,6 +2344,27 @@
           ],
           "armorIds": [
             "cuero"
+          ],
+          "weaponEntries": [
+            {
+              "weaponId": "daga",
+              "quantity": 2
+            }
+          ],
+          "armorEntries": [
+            {
+              "armorId": "cuero",
+              "quantity": 1
+            }
+          ],
+          "packId": "artista",
+          "gearItems": [
+            {
+              "name": "Instrumento musical",
+              "quantity": 1,
+              "weightKg": 1,
+              "usesChosenTool": true
+            }
           ],
           "items": [
             "Armadura de cuero",
@@ -2075,6 +2628,35 @@
           ],
           "armorIds": [
             "cuero"
+          ],
+          "weaponEntries": [
+            {
+              "weaponId": "hoz",
+              "quantity": 1
+            },
+            {
+              "weaponId": "daga",
+              "quantity": 2
+            }
+          ],
+          "armorEntries": [
+            {
+              "armorId": "cuero",
+              "quantity": 1
+            }
+          ],
+          "packId": "erudito",
+          "gearItems": [
+            {
+              "name": "Canalizador arcano (orbe)",
+              "quantity": 1,
+              "weightKg": 1.5
+            },
+            {
+              "name": "Libro (de conocimiento oculto)",
+              "quantity": 1,
+              "weightKg": 2.5
+            }
           ],
           "items": [
             "Armadura de cuero",
@@ -2429,6 +3011,30 @@
             "camisote_de_mallas",
             "escudo"
           ],
+          "weaponEntries": [
+            {
+              "weaponId": "maza",
+              "quantity": 1
+            }
+          ],
+          "armorEntries": [
+            {
+              "armorId": "camisote_de_mallas",
+              "quantity": 1
+            },
+            {
+              "armorId": "escudo",
+              "quantity": 1
+            }
+          ],
+          "packId": "sacerdote",
+          "gearItems": [
+            {
+              "name": "Símbolo sagrado",
+              "quantity": 1,
+              "weightKg": 0.5
+            }
+          ],
           "items": [
             "Camisote de mallas",
             "Escudo",
@@ -2688,6 +3294,34 @@
           "armorIds": [
             "cuero",
             "escudo"
+          ],
+          "weaponEntries": [
+            {
+              "weaponId": "hoz",
+              "quantity": 1
+            },
+            {
+              "weaponId": "baston",
+              "quantity": 1
+            }
+          ],
+          "armorEntries": [
+            {
+              "armorId": "cuero",
+              "quantity": 1
+            },
+            {
+              "armorId": "escudo",
+              "quantity": 1
+            }
+          ],
+          "packId": "explorador",
+          "gearItems": [
+            {
+              "name": "Útiles de herborista",
+              "quantity": 1,
+              "weightKg": 1.5
+            }
           ],
           "items": [
             "Armadura de cuero",
@@ -2957,7 +3591,7 @@
       "startingEquipment": [
         {
           "code": "A",
-          "label": "Armadura de cuero tachonado, cimitarra, espada corta, arco largo, 20 flechas, aljaba, canalizador druídico, paquete de explorador y 7 po",
+          "label": "Armadura de cuero tachonado, cimitarra, espada corta, arco largo, 20 flechas, aljaba, canalizador druídico (muérdago), paquete de explorador y 7 po",
           "goldGp": 7,
           "weaponIds": [
             "cimitarra",
@@ -2966,6 +3600,44 @@
           ],
           "armorIds": [
             "cuero_tachonado"
+          ],
+          "weaponEntries": [
+            {
+              "weaponId": "cimitarra",
+              "quantity": 1
+            },
+            {
+              "weaponId": "espada_corta",
+              "quantity": 1
+            },
+            {
+              "weaponId": "arco_largo",
+              "quantity": 1
+            }
+          ],
+          "armorEntries": [
+            {
+              "armorId": "cuero_tachonado",
+              "quantity": 1
+            }
+          ],
+          "packId": "explorador",
+          "gearItems": [
+            {
+              "name": "Flechas",
+              "quantity": 20,
+              "weightKg": 0.025
+            },
+            {
+              "name": "Aljaba",
+              "quantity": 1,
+              "weightKg": 0.5
+            },
+            {
+              "name": "Canalizador druídico (rama de muérdago)",
+              "quantity": 1,
+              "weightKg": 0
+            }
           ],
           "items": [
             "Armadura de cuero tachonado",
@@ -3281,7 +3953,7 @@
       "startingEquipment": [
         {
           "code": "A",
-          "label": "Cota de malla, espadón, mangual, 3 jabalinas, paquete de explorador de mazmorras y 4 po",
+          "label": "Cota de malla, espadón, mangual, 8 jabalinas, paquete de explorador de mazmorras y 4 po",
           "goldGp": 4,
           "weaponIds": [
             "espadon",
@@ -3291,11 +3963,33 @@
           "armorIds": [
             "cota_de_malla"
           ],
+          "weaponEntries": [
+            {
+              "weaponId": "espadon",
+              "quantity": 1
+            },
+            {
+              "weaponId": "mangual",
+              "quantity": 1
+            },
+            {
+              "weaponId": "jabalina",
+              "quantity": 8
+            }
+          ],
+          "armorEntries": [
+            {
+              "armorId": "cota_de_malla",
+              "quantity": 1
+            }
+          ],
+          "packId": "explorador_mazmorras",
+          "gearItems": [],
           "items": [
             "Cota de malla",
             "Espadón",
             "Mangual",
-            "3 jabalinas",
+            "8 jabalinas",
             "Paquete de explorador de mazmorras"
           ]
         },
@@ -3310,6 +4004,39 @@
           ],
           "armorIds": [
             "cuero_tachonado"
+          ],
+          "weaponEntries": [
+            {
+              "weaponId": "cimitarra",
+              "quantity": 1
+            },
+            {
+              "weaponId": "espada_corta",
+              "quantity": 1
+            },
+            {
+              "weaponId": "arco_largo",
+              "quantity": 1
+            }
+          ],
+          "armorEntries": [
+            {
+              "armorId": "cuero_tachonado",
+              "quantity": 1
+            }
+          ],
+          "packId": "explorador_mazmorras",
+          "gearItems": [
+            {
+              "name": "Flechas",
+              "quantity": 20,
+              "weightKg": 0.025
+            },
+            {
+              "name": "Aljaba",
+              "quantity": 1,
+              "weightKg": 0.5
+            }
           ],
           "items": [
             "Armadura de cuero tachonado",
@@ -3574,6 +4301,24 @@
             "lanza",
             "daga"
           ],
+          "weaponEntries": [
+            {
+              "weaponId": "lanza",
+              "quantity": 1
+            },
+            {
+              "weaponId": "daga",
+              "quantity": 2
+            }
+          ],
+          "packId": "explorador_mazmorras",
+          "gearItems": [
+            {
+              "name": "Canalizador arcano (cristal)",
+              "quantity": 1,
+              "weightKg": 0.5
+            }
+          ],
           "items": [
             "Lanza",
             "2 dagas",
@@ -3834,6 +4579,29 @@
             "daga",
             "baston"
           ],
+          "weaponEntries": [
+            {
+              "weaponId": "daga",
+              "quantity": 2
+            },
+            {
+              "weaponId": "baston",
+              "quantity": 1
+            }
+          ],
+          "packId": "erudito",
+          "gearItems": [
+            {
+              "name": "Túnica",
+              "quantity": 1,
+              "weightKg": 2
+            },
+            {
+              "name": "Libro de conjuros",
+              "quantity": 1,
+              "weightKg": 1.5
+            }
+          ],
           "items": [
             "2 dagas",
             "Canalizador arcano (bastón)",
@@ -4048,9 +4816,15 @@
         "Armas sencillas",
         "Armas marciales con propiedad Ligera"
       ],
-      "toolProficiencies": [
-        "Herramientas de artesano o instrumento musical a elección"
-      ],
+      "toolProficiencies": [],
+      "toolChoice": {
+        "count": 1,
+        "categories": [
+          "artisan",
+          "musical"
+        ],
+        "label": "Herramientas de artesano o instrumento musical"
+      },
       "skillChoices": {
         "count": 2,
         "options": [
@@ -4070,6 +4844,25 @@
           "weaponIds": [
             "lanza",
             "daga"
+          ],
+          "weaponEntries": [
+            {
+              "weaponId": "lanza",
+              "quantity": 1
+            },
+            {
+              "weaponId": "daga",
+              "quantity": 5
+            }
+          ],
+          "packId": "explorador",
+          "gearItems": [
+            {
+              "name": "Herramientas de artesano o instrumento musical",
+              "quantity": 1,
+              "weightKg": 1.5,
+              "usesChosenTool": true
+            }
           ],
           "items": [
             "Lanza",
@@ -4324,6 +5117,34 @@
           "armorIds": [
             "cota_de_malla",
             "escudo"
+          ],
+          "weaponEntries": [
+            {
+              "weaponId": "espada_larga",
+              "quantity": 1
+            },
+            {
+              "weaponId": "jabalina",
+              "quantity": 6
+            }
+          ],
+          "armorEntries": [
+            {
+              "armorId": "cota_de_malla",
+              "quantity": 1
+            },
+            {
+              "armorId": "escudo",
+              "quantity": 1
+            }
+          ],
+          "packId": "sacerdote",
+          "gearItems": [
+            {
+              "name": "Símbolo sagrado",
+              "quantity": 1,
+              "weightKg": 0.5
+            }
           ],
           "items": [
             "Cota de malla",
@@ -4619,6 +5440,44 @@
           ],
           "armorIds": [
             "cuero"
+          ],
+          "weaponEntries": [
+            {
+              "weaponId": "daga",
+              "quantity": 2
+            },
+            {
+              "weaponId": "espada_corta",
+              "quantity": 1
+            },
+            {
+              "weaponId": "arco_corto",
+              "quantity": 1
+            }
+          ],
+          "armorEntries": [
+            {
+              "armorId": "cuero",
+              "quantity": 1
+            }
+          ],
+          "packId": "ladron",
+          "gearItems": [
+            {
+              "name": "Flechas",
+              "quantity": 20,
+              "weightKg": 0.025
+            },
+            {
+              "name": "Aljaba",
+              "quantity": 1,
+              "weightKg": 0.5
+            },
+            {
+              "name": "Herramientas de ladrón",
+              "quantity": 1,
+              "weightKg": 0.5
+            }
           ],
           "items": [
             "Armadura de cuero",
@@ -6397,6 +7256,33 @@
       "equipmentOptionA": {
         "label": "Suministros de calígrafo, libro de oraciones, pergamino (10 hojas), símbolo sagrado, túnica y 8 po",
         "goldGp": 8,
+        "gearItems": [
+          {
+            "name": "Suministros de calígrafo",
+            "quantity": 1,
+            "weightKg": 2.5
+          },
+          {
+            "name": "Libro (de oraciones)",
+            "quantity": 1,
+            "weightKg": 2.5
+          },
+          {
+            "name": "Pergamino (hoja)",
+            "quantity": 10,
+            "weightKg": 0
+          },
+          {
+            "name": "Símbolo sagrado",
+            "quantity": 1,
+            "weightKg": 0.5
+          },
+          {
+            "name": "Túnica",
+            "quantity": 1,
+            "weightKg": 2
+          }
+        ],
         "items": [
           "Suministros de calígrafo",
           "Libro (de oraciones)",
@@ -6429,6 +7315,34 @@
       "equipmentOptionA": {
         "label": "Instrumento musical elegido, 2 disfraces, espejo, perfume, ropas de viaje y 11 po",
         "goldGp": 11,
+        "gearItems": [
+          {
+            "name": "Instrumento musical",
+            "quantity": 1,
+            "weightKg": 1,
+            "usesChosenTool": true
+          },
+          {
+            "name": "Disfraz",
+            "quantity": 2,
+            "weightKg": 2
+          },
+          {
+            "name": "Espejo",
+            "quantity": 1,
+            "weightKg": 0.25
+          },
+          {
+            "name": "Perfume (frasco)",
+            "quantity": 1,
+            "weightKg": 0
+          },
+          {
+            "name": "Ropas de viaje",
+            "quantity": 1,
+            "weightKg": 2
+          }
+        ],
         "items": [
           "Instrumento musical",
           "2 disfraces",
@@ -6461,6 +7375,24 @@
       "equipmentOptionA": {
         "label": "Herramientas de artesano elegidas, 2 bolsas, ropas de viaje y 32 po",
         "goldGp": 32,
+        "gearItems": [
+          {
+            "name": "Herramientas de artesano",
+            "quantity": 1,
+            "weightKg": 2.5,
+            "usesChosenTool": true
+          },
+          {
+            "name": "Bolsa",
+            "quantity": 2,
+            "weightKg": 0.5
+          },
+          {
+            "name": "Ropas de viaje",
+            "quantity": 1,
+            "weightKg": 2
+          }
+        ],
         "items": [
           "Herramientas de artesano",
           "2 bolsas",
@@ -6491,6 +7423,39 @@
       "equipmentOptionA": {
         "label": "Hoz, herramientas de carpintero, útiles de sanador, olla de hierro, pala, ropas de viaje y 30 po",
         "goldGp": 30,
+        "weaponEntries": [
+          {
+            "weaponId": "hoz",
+            "quantity": 1
+          }
+        ],
+        "gearItems": [
+          {
+            "name": "Herramientas de carpintero",
+            "quantity": 1,
+            "weightKg": 3
+          },
+          {
+            "name": "Útiles de sanador",
+            "quantity": 1,
+            "weightKg": 1.5
+          },
+          {
+            "name": "Olla de hierro",
+            "quantity": 1,
+            "weightKg": 5
+          },
+          {
+            "name": "Pala",
+            "quantity": 1,
+            "weightKg": 2.5
+          },
+          {
+            "name": "Ropas de viaje",
+            "quantity": 1,
+            "weightKg": 2
+          }
+        ],
         "items": [
           "Hoz",
           "Herramientas de carpintero",
@@ -6524,6 +7489,23 @@
       "equipmentOptionA": {
         "label": "Útiles para falsificar, disfraz, ropas de calidad y 15 po",
         "goldGp": 15,
+        "gearItems": [
+          {
+            "name": "Útiles para falsificar",
+            "quantity": 1,
+            "weightKg": 2.5
+          },
+          {
+            "name": "Disfraz",
+            "quantity": 1,
+            "weightKg": 2
+          },
+          {
+            "name": "Ropas de calidad",
+            "quantity": 1,
+            "weightKg": 3
+          }
+        ],
         "items": [
           "Útiles para falsificar",
           "Disfraz",
@@ -6554,6 +7536,23 @@
       "equipmentOptionA": {
         "label": "Herramientas de navegante, 2 bolsas, ropas de viaje y 22 po",
         "goldGp": 22,
+        "gearItems": [
+          {
+            "name": "Herramientas de navegante",
+            "quantity": 1,
+            "weightKg": 1
+          },
+          {
+            "name": "Bolsa",
+            "quantity": 2,
+            "weightKg": 0.5
+          },
+          {
+            "name": "Ropas de viaje",
+            "quantity": 1,
+            "weightKg": 2
+          }
+        ],
         "items": [
           "Herramientas de navegante",
           "2 bolsas",
@@ -6584,6 +7583,34 @@
       "equipmentOptionA": {
         "label": "2 dagas, herramientas de ladrón, 2 bolsas, palanqueta, ropas de viaje y 16 po",
         "goldGp": 16,
+        "weaponEntries": [
+          {
+            "weaponId": "daga",
+            "quantity": 2
+          }
+        ],
+        "gearItems": [
+          {
+            "name": "Herramientas de ladrón",
+            "quantity": 1,
+            "weightKg": 0.5
+          },
+          {
+            "name": "Bolsa",
+            "quantity": 2,
+            "weightKg": 0.5
+          },
+          {
+            "name": "Palanqueta",
+            "quantity": 1,
+            "weightKg": 2.5
+          },
+          {
+            "name": "Ropas de viaje",
+            "quantity": 1,
+            "weightKg": 2
+          }
+        ],
         "items": [
           "2 dagas",
           "Herramientas de ladrón",
@@ -6616,6 +7643,44 @@
       "equipmentOptionA": {
         "label": "Bastón, útiles de herborista, aceite (3 frascos), lámpara, libro de filosofía, petate, ropas de viaje y 16 po",
         "goldGp": 16,
+        "weaponEntries": [
+          {
+            "weaponId": "baston",
+            "quantity": 1
+          }
+        ],
+        "gearItems": [
+          {
+            "name": "Útiles de herborista",
+            "quantity": 1,
+            "weightKg": 1.5
+          },
+          {
+            "name": "Aceite (frasco)",
+            "quantity": 3,
+            "weightKg": 0.5
+          },
+          {
+            "name": "Lámpara",
+            "quantity": 1,
+            "weightKg": 0.5
+          },
+          {
+            "name": "Libro (de filosofía)",
+            "quantity": 1,
+            "weightKg": 2.5
+          },
+          {
+            "name": "Petate",
+            "quantity": 1,
+            "weightKg": 3.5
+          },
+          {
+            "name": "Ropas de viaje",
+            "quantity": 1,
+            "weightKg": 2
+          }
+        ],
         "items": [
           "Bastón",
           "Útiles de herborista",
@@ -6650,6 +7715,34 @@
       "equipmentOptionA": {
         "label": "Bastón, suministros de calígrafo, libro de historia, pergamino (3 hojas), túnica y 8 po",
         "goldGp": 8,
+        "weaponEntries": [
+          {
+            "weaponId": "baston",
+            "quantity": 1
+          }
+        ],
+        "gearItems": [
+          {
+            "name": "Suministros de calígrafo",
+            "quantity": 1,
+            "weightKg": 2.5
+          },
+          {
+            "name": "Libro (de historia)",
+            "quantity": 1,
+            "weightKg": 2.5
+          },
+          {
+            "name": "Pergamino (hoja)",
+            "quantity": 3,
+            "weightKg": 0
+          },
+          {
+            "name": "Túnica",
+            "quantity": 1,
+            "weightKg": 2
+          }
+        ],
         "items": [
           "Bastón",
           "Suministros de calígrafo",
@@ -6682,6 +7775,33 @@
       "equipmentOptionA": {
         "label": "Suministros de calígrafo, aceite (3 frascos), lámpara, pergamino (12 hojas), ropas de calidad y 23 po",
         "goldGp": 23,
+        "gearItems": [
+          {
+            "name": "Suministros de calígrafo",
+            "quantity": 1,
+            "weightKg": 2.5
+          },
+          {
+            "name": "Aceite (frasco)",
+            "quantity": 3,
+            "weightKg": 0.5
+          },
+          {
+            "name": "Lámpara",
+            "quantity": 1,
+            "weightKg": 0.5
+          },
+          {
+            "name": "Pergamino (hoja)",
+            "quantity": 12,
+            "weightKg": 0
+          },
+          {
+            "name": "Ropas de calidad",
+            "quantity": 1,
+            "weightKg": 3
+          }
+        ],
         "items": [
           "Suministros de calígrafo",
           "Aceite (3 frascos)",
@@ -6714,6 +7834,49 @@
       "equipmentOptionA": {
         "label": "Lanza, ballesta ligera, 20 virotes, juego, aljaba, esposas, linterna sorda, ropas de viaje y 12 po",
         "goldGp": 12,
+        "weaponEntries": [
+          {
+            "weaponId": "lanza",
+            "quantity": 1
+          },
+          {
+            "weaponId": "ballesta_ligera",
+            "quantity": 1
+          }
+        ],
+        "gearItems": [
+          {
+            "name": "Virotes",
+            "quantity": 20,
+            "weightKg": 0.0375
+          },
+          {
+            "name": "Juego",
+            "quantity": 1,
+            "weightKg": 0.25,
+            "usesChosenTool": true
+          },
+          {
+            "name": "Aljaba",
+            "quantity": 1,
+            "weightKg": 0.5
+          },
+          {
+            "name": "Esposas",
+            "quantity": 1,
+            "weightKg": 3
+          },
+          {
+            "name": "Linterna sorda",
+            "quantity": 1,
+            "weightKg": 1
+          },
+          {
+            "name": "Ropas de viaje",
+            "quantity": 1,
+            "weightKg": 2
+          }
+        ],
         "items": [
           "Lanza",
           "Ballesta ligera",
@@ -6749,6 +7912,44 @@
       "equipmentOptionA": {
         "label": "Arco corto, 20 flechas, herramientas de cartógrafo, aljaba, petate, tienda, ropas de viaje y 3 po",
         "goldGp": 3,
+        "weaponEntries": [
+          {
+            "weaponId": "arco_corto",
+            "quantity": 1
+          }
+        ],
+        "gearItems": [
+          {
+            "name": "Flechas",
+            "quantity": 20,
+            "weightKg": 0.025
+          },
+          {
+            "name": "Herramientas de cartógrafo",
+            "quantity": 1,
+            "weightKg": 3
+          },
+          {
+            "name": "Aljaba",
+            "quantity": 1,
+            "weightKg": 0.5
+          },
+          {
+            "name": "Petate",
+            "quantity": 1,
+            "weightKg": 3.5
+          },
+          {
+            "name": "Tienda",
+            "quantity": 1,
+            "weightKg": 10
+          },
+          {
+            "name": "Ropas de viaje",
+            "quantity": 1,
+            "weightKg": 2
+          }
+        ],
         "items": [
           "Arco corto",
           "20 flechas",
@@ -6783,6 +7984,29 @@
       "equipmentOptionA": {
         "label": "Daga, herramientas de navegante, cuerda, ropas de viaje y 20 po",
         "goldGp": 20,
+        "weaponEntries": [
+          {
+            "weaponId": "daga",
+            "quantity": 1
+          }
+        ],
+        "gearItems": [
+          {
+            "name": "Herramientas de navegante",
+            "quantity": 1,
+            "weightKg": 1
+          },
+          {
+            "name": "Cuerda (15 m)",
+            "quantity": 1,
+            "weightKg": 2.5
+          },
+          {
+            "name": "Ropas de viaje",
+            "quantity": 1,
+            "weightKg": 2
+          }
+        ],
         "items": [
           "Daga",
           "Herramientas de navegante",
@@ -6814,6 +8038,24 @@
       "equipmentOptionA": {
         "label": "Juego elegido, perfume, ropas de calidad y 29 po",
         "goldGp": 29,
+        "gearItems": [
+          {
+            "name": "Juego",
+            "quantity": 1,
+            "weightKg": 0.25,
+            "usesChosenTool": true
+          },
+          {
+            "name": "Perfume (frasco)",
+            "quantity": 1,
+            "weightKg": 0
+          },
+          {
+            "name": "Ropas de calidad",
+            "quantity": 1,
+            "weightKg": 3
+          }
+        ],
         "items": [
           "Juego",
           "Perfume",
@@ -6844,6 +8086,44 @@
       "equipmentOptionA": {
         "label": "Lanza, arco corto, 20 flechas, aljaba, juego, útiles de sanador, ropas de viaje y 14 po",
         "goldGp": 14,
+        "weaponEntries": [
+          {
+            "weaponId": "lanza",
+            "quantity": 1
+          },
+          {
+            "weaponId": "arco_corto",
+            "quantity": 1
+          }
+        ],
+        "gearItems": [
+          {
+            "name": "Flechas",
+            "quantity": 20,
+            "weightKg": 0.025
+          },
+          {
+            "name": "Aljaba",
+            "quantity": 1,
+            "weightKg": 0.5
+          },
+          {
+            "name": "Juego",
+            "quantity": 1,
+            "weightKg": 0.25,
+            "usesChosenTool": true
+          },
+          {
+            "name": "Útiles de sanador",
+            "quantity": 1,
+            "weightKg": 1.5
+          },
+          {
+            "name": "Ropas de viaje",
+            "quantity": 1,
+            "weightKg": 2
+          }
+        ],
         "items": [
           "Lanza",
           "Arco corto",
@@ -6878,6 +8158,39 @@
       "equipmentOptionA": {
         "label": "2 dagas, herramientas de ladrón, juego, 2 bolsas, petate, ropas de viaje y 16 po",
         "goldGp": 16,
+        "weaponEntries": [
+          {
+            "weaponId": "daga",
+            "quantity": 2
+          }
+        ],
+        "gearItems": [
+          {
+            "name": "Herramientas de ladrón",
+            "quantity": 1,
+            "weightKg": 0.5
+          },
+          {
+            "name": "Juego (Dados)",
+            "quantity": 1,
+            "weightKg": 0.25
+          },
+          {
+            "name": "Bolsa",
+            "quantity": 2,
+            "weightKg": 0.5
+          },
+          {
+            "name": "Petate",
+            "quantity": 1,
+            "weightKg": 3.5
+          },
+          {
+            "name": "Ropas de viaje",
+            "quantity": 1,
+            "weightKg": 2
+          }
+        ],
         "items": [
           "2 dagas",
           "Herramientas de ladrón",
@@ -6903,6 +8216,17 @@
       ],
       "speed": 9,
       "darkvision": 18,
+      "innateSpellcasting": {
+        "fixedAbility": "cha",
+        "grants": [
+          {
+            "minLevel": 1,
+            "spellId": "luz",
+            "fallbackName": "Luz",
+            "isCantrip": true
+          }
+        ]
+      },
       "traits": [
         {
           "name": "Resistencia celestial",
@@ -7031,6 +8355,74 @@
       ],
       "speed": 9,
       "darkvision": 18,
+      "innateSpellcasting": {
+        "chooseAbility": true,
+        "grants": [
+          {
+            "minLevel": 1,
+            "spellId": "prestidigitacion",
+            "fallbackName": "Prestidigitación",
+            "isCantrip": true,
+            "lineageId": "alto_elfo"
+          },
+          {
+            "minLevel": 3,
+            "spellId": "detectar_magia",
+            "fallbackName": "Detectar magia",
+            "isCantrip": false,
+            "lineageId": "alto_elfo"
+          },
+          {
+            "minLevel": 5,
+            "spellId": "paso_brumoso",
+            "fallbackName": "Paso brumoso",
+            "isCantrip": false,
+            "lineageId": "alto_elfo"
+          },
+          {
+            "minLevel": 1,
+            "spellId": "luces_danzantes",
+            "fallbackName": "Luces danzantes",
+            "isCantrip": true,
+            "lineageId": "drow"
+          },
+          {
+            "minLevel": 3,
+            "spellId": "fuego_feerico",
+            "fallbackName": "Fuego feérico",
+            "isCantrip": false,
+            "lineageId": "drow"
+          },
+          {
+            "minLevel": 5,
+            "spellId": "oscuridad",
+            "fallbackName": "Oscuridad",
+            "isCantrip": false,
+            "lineageId": "drow"
+          },
+          {
+            "minLevel": 1,
+            "spellId": "saber_druidico",
+            "fallbackName": "Saber druídico",
+            "isCantrip": true,
+            "lineageId": "elfo_bosques"
+          },
+          {
+            "minLevel": 3,
+            "spellId": "zancada_prodigiosa",
+            "fallbackName": "Zancada prodigiosa",
+            "isCantrip": false,
+            "lineageId": "elfo_bosques"
+          },
+          {
+            "minLevel": 5,
+            "spellId": "pasar_sin_rastro",
+            "fallbackName": "Pasar sin rastro",
+            "isCantrip": false,
+            "lineageId": "elfo_bosques"
+          }
+        ]
+      },
       "traits": [
         {
           "name": "Visión en la oscuridad",
@@ -7141,6 +8533,39 @@
       ],
       "speed": 9,
       "darkvision": 18,
+      "innateSpellcasting": {
+        "chooseAbility": true,
+        "grants": [
+          {
+            "minLevel": 1,
+            "spellId": "ilusion_menor",
+            "fallbackName": "Ilusión menor",
+            "isCantrip": true,
+            "lineageId": "gnomo_bosques"
+          },
+          {
+            "minLevel": 1,
+            "spellId": "hablar_con_los_animales",
+            "fallbackName": "Hablar con los animales",
+            "isCantrip": false,
+            "lineageId": "gnomo_bosques"
+          },
+          {
+            "minLevel": 1,
+            "spellId": "reparar",
+            "fallbackName": "Reparar",
+            "isCantrip": true,
+            "lineageId": "gnomo_rocas"
+          },
+          {
+            "minLevel": 1,
+            "spellId": "prestidigitacion",
+            "fallbackName": "Prestidigitación",
+            "isCantrip": true,
+            "lineageId": "gnomo_rocas"
+          }
+        ]
+      },
       "traits": [
         {
           "name": "Visión en la oscuridad",
@@ -7351,6 +8776,80 @@
       ],
       "speed": 9,
       "darkvision": 18,
+      "innateSpellcasting": {
+        "chooseAbility": true,
+        "grants": [
+          {
+            "minLevel": 1,
+            "spellId": "taumaturgia",
+            "fallbackName": "Taumaturgia",
+            "isCantrip": true
+          },
+          {
+            "minLevel": 1,
+            "spellId": "rociada_venenosa",
+            "fallbackName": "Rociada venenosa",
+            "isCantrip": true,
+            "lineageId": "abisal"
+          },
+          {
+            "minLevel": 3,
+            "spellId": "rayo_nauseabundo",
+            "fallbackName": "Rayo nauseabundo",
+            "isCantrip": false,
+            "lineageId": "abisal"
+          },
+          {
+            "minLevel": 5,
+            "spellId": "inmovilizar_persona",
+            "fallbackName": "Inmovilizar persona",
+            "isCantrip": false,
+            "lineageId": "abisal"
+          },
+          {
+            "minLevel": 1,
+            "spellId": "toque_helado",
+            "fallbackName": "Toque helado",
+            "isCantrip": true,
+            "lineageId": "ctonico"
+          },
+          {
+            "minLevel": 3,
+            "spellId": "falsa_vida",
+            "fallbackName": "Falsa vida",
+            "isCantrip": false,
+            "lineageId": "ctonico"
+          },
+          {
+            "minLevel": 5,
+            "spellId": "rayo_debilitador",
+            "fallbackName": "Rayo debilitador",
+            "isCantrip": false,
+            "lineageId": "ctonico"
+          },
+          {
+            "minLevel": 1,
+            "spellId": "descarga_de_fuego",
+            "fallbackName": "Descarga de fuego",
+            "isCantrip": true,
+            "lineageId": "infernal"
+          },
+          {
+            "minLevel": 3,
+            "spellId": "reprension_infernal",
+            "fallbackName": "Reprensión infernal",
+            "isCantrip": false,
+            "lineageId": "infernal"
+          },
+          {
+            "minLevel": 5,
+            "spellId": "oscuridad",
+            "fallbackName": "Oscuridad",
+            "isCantrip": false,
+            "lineageId": "infernal"
+          }
+        ]
+      },
       "traits": [
         {
           "name": "Visión en la oscuridad",
@@ -8190,15 +9689,6 @@
       "summary": "Tu exposición a la magia del Páramo Sombrío te otorga los siguientes beneficios. Mejora de característica. Aumenta tu puntuación de Inteligencia, Sabiduría o Carisma en 1, hasta un máximo de 20. Magia…",
       "description": "Tu exposición a la magia del Páramo Sombrío te otorga\nlos siguientes beneficios.\nMejora de característica. Aumenta tu puntuación de\nInteligencia, Sabiduría o Carisma en 1, hasta un máximo\nde 20.\nMagia de las sombras. Elige un conjuro de nivel 1 de las\nescuelas mágicas de ilusionismo o nigromancia. Siempre\ntendrás ese conjuro y el conjuro invisibilidad preparados.\nPuedes lanzar cada uno de estos conjuros sin gastar un\nespacio de conjuro. Cuando lances cualquiera de esos\nconjuros de esta forma, no podrás volver a lanzar ese\nconjuro de este modo hasta que finalices un descanso\nlargo. También puedes lanzar estos conjuros usando\nespacios de conjuro que tengas del nivel apropiado,\nLa aptitud mágica de los conjuros es la característica\naumentada por esta dote.",
       "bookPage": 205
-    },
-    {
-      "id": "iniciado_en_la_magia",
-      "name": "Iniciado en la Magia",
-      "category": "origin",
-      "repeatable": true,
-      "summary": "Obtienes los siguientes beneficios: Dos trucos. Aprendes dos trucos de tu elección escogidos de entre los de la lista de conjuros de clérigo, druida o mago. Tu aptitud mágica para los conjuros de esta…",
-      "description": "Obtienes los siguientes beneficios:\nDos trucos. Aprendes dos trucos de tu elección\nescogidos de entre los de la lista de conjuros de clérigo,\ndruida o mago. Tu aptitud mágica para los conjuros de\nesta dote es la Inteligencia, la Sabiduría o el Carisma\n(elígela cuando selecciones esta dote).\nConjuro de nivel 1. Elige un conjuro de nivel 1 de la\nmisma lista que seleccionaste para los trucos de esta dote.\nSiempre tienes ese conjuro preparado. Puedes lanzarlo\nuna vez sin gastar un espacio de conjuro y recuperas\nla capacidad de hacerlo de esta forma tras finalizar un\ndescanso largo. También puedes lanzar el conjuro usando\ncualquier espacio de conjuro que tengas.\nCambiar conjuro. Cada vez que subas un nivel, puedes\nreemplazar uno de los conjuros que elijas con esta dote\npor un conjuro distinto del mismo nivel de la lista de\nconjuros seleccionada.\nRepetible. Puedes elegir esta dote más de una vez,\npero debes elegir una lista de conjuros distinta cada vez.",
-      "bookPage": 201
     },
     {
       "id": "iniciado_en_la_magia_clerigo",
@@ -9192,12 +10682,12 @@
         "mago"
       ],
       "castingTime": "Acción",
-      "range": "18 m",
-      "components": "V, S",
+      "range": "Toque",
+      "components": "V, M (una luciérnaga o musgo fosforescente)",
       "duration": "1 hora",
       "concentration": false,
       "ritual": false,
-      "description": "Tocas un objeto Grande o más pequeño que nadie lleve\no vista. Hasta que el conjuro termine, el objeto emitirá luz\nbrillante en un radio de 6 m y luz tenue otros 6 m más allá.\nLa luz puede tener el color que desees.\nTapar completamente el objeto con un material opaco\nbloquea la luz. El conjuro termina si lo vuelves a lanzar.\nLuz DEL DÍA\nEvocación de nivel 3 (clérigo, druida, explorador, hechicero,\npaladín)\nHasta que el conjuro termine, una luz solar se extiende\ndesde un punto dentro del alcance y llena una esfera\nde 18 m de radio. La zona que cubre es de luz brillante\ny emite una luz tenue 18 m más allá.\nComo alternativa, lanzas el conjuro sobre un objeto\nque no lleve o vista nadie, lo que hará que la luz solar\nllene una emanación de 18 m metros que se origina en él.\nCubrir el objeto con algo opaco, como un cuenco o un\ncasco, bloqueará la luz solar.\nSi cualquier zona del conjuro se superpone con una\nzona de oscuridad creada por un conjuro de nivel 3\no inferior, el conjuro que creó esa oscuridad se disipa.",
+      "description": "Tocas un objeto Grande o más pequeño que nadie lleve\no vista. Hasta que el conjuro termine, el objeto emitirá luz\nbrillante en un radio de 6 m y luz tenue otros 6 m más allá.\nLa luz puede tener el color que desees.\nTapar completamente el objeto con un material opaco\nbloquea la luz. El conjuro termina si lo vuelves a lanzar.",
       "bookPage": 306
     },
     {
@@ -9312,6 +10802,27 @@
       "ritual": false,
       "description": "Lanzas un rayo helado de luz blanquiazul hacia una\ncriatura dentro del alcance. Haz un ataque de conjuro\na distancia contra el objetivo. Si acierta, el objetivo recibe\n1d8 de daño de frío y su velocidad se reduce en 3 m hasta\nel principio de tu siguiente turno.\nMejora de truco. El daño aumenta en 1d8 cuando\nalcanzas los niveles 5 (2d8), 11 (3d8) y 17 (4d8).",
       "bookPage": 325
+    },
+    {
+      "id": "reparar",
+      "name": "Reparar",
+      "level": 0,
+      "school": "Transmutación",
+      "classes": [
+        "bardo",
+        "clerigo",
+        "druida",
+        "hechicero",
+        "mago"
+      ],
+      "castingTime": "1 minuto",
+      "range": "Toque",
+      "components": "V, S, M (dos imanes naturales)",
+      "duration": "Instantáneo",
+      "concentration": false,
+      "ritual": false,
+      "description": "Este conjuro repara una sola grieta o desgarrón en un\nobjeto que toques, como un eslabón roto en una cadena,\nlas dos mitades de una llave partida, una capa rasgada\no una fuga en una bota de vino. Mientras la grieta o el\ndesgarrón no tenga más de 30 cm de tamaño en ninguna\nde sus dimensiones, lo arreglarás sin dejar rastro del daño.\nEste conjuro puede reparar el componente físico de un\nobjeto mágico, pero no puede restaurar su magia.",
+      "bookPage": 327
     },
     {
       "id": "resistencia",
@@ -9728,6 +11239,27 @@
       "bookPage": 267
     },
     {
+      "id": "curar_heridas",
+      "name": "Curar Heridas",
+      "level": 1,
+      "school": "Abjuración",
+      "classes": [
+        "bardo",
+        "clerigo",
+        "druida",
+        "explorador",
+        "paladin"
+      ],
+      "castingTime": "Acción   |",
+      "range": "Toque",
+      "components": "V, S   |",
+      "duration": "Instantáneo",
+      "concentration": false,
+      "ritual": false,
+      "description": "Una criatura a la que toques recupera una cantidad\nde puntos de golpe igual a 2d8 más tu modificador por   |\naptitud mágica.   ]\nCon un espacio de conjuro de nivel superior. La curación\naumenta en 2d8 por cada nivel por encima de 1 que tenga\nel espacio.",
+      "bookPage": 267
+    },
+    {
       "id": "detectar_el_bien_y_el_mal",
       "name": "Detectar el Bien y el Mal",
       "level": 1,
@@ -9736,13 +11268,37 @@
         "clerigo",
         "paladin"
       ],
+      "castingTime": "Acción",
+      "range": "Lanzador",
+      "components": "V, S",
+      "duration": "Concentración, hasta 10 minutos",
+      "concentration": true,
+      "ritual": false,
+      "description": "Hasta que el conjuro termine, percibes la ubicación de\ncualquier aberración, celestial, elemental, feérico, infernal\no muerto viviente a 9 m o menos de ti. También percibes\nsi hay un conjuro consagrar activo en el espacio y su\nubicación.\nEl conjuro no puede atravesar 30 cm de piedra, tierra\no madera, 2,5 cm de metal o una lámina fina de plomo.",
+      "bookPage": 270
+    },
+    {
+      "id": "detectar_magia",
+      "name": "Detectar Magia",
+      "level": 1,
+      "school": "Adivinación",
+      "classes": [
+        "bardo",
+        "brujo",
+        "clerigo",
+        "druida",
+        "explorador",
+        "hechicero",
+        "mago",
+        "paladin"
+      ],
       "castingTime": "Acción o ritual",
       "range": "Lanzador",
       "components": "V, S",
       "duration": "Concentración, hasta 10 minutos",
       "concentration": true,
       "ritual": true,
-      "description": "Hasta que el conjuro termine, percibes la ubicación de\ncualquier aberración, celestial, elemental, feérico, infernal\no muerto viviente a 9 m o menos de ti. También percibes\nsi hay un conjuro consagrar activo en el espacio y su\nubicación.\nEl conjuro no puede atravesar 30 cm de piedra, tierra\no madera, 2,5 cm de metal o una lámina fina de plomo.\nDETECTAR MAGIA\nAdivinación de nivel 1 (bardo, brujo, clérigo, druida,\nexplorador, hechicero, mago, paladín)\nHasta que el conjuro termine, podrás percibir la presencia\nde efectos mágicos a 9 m o menos de ti. Si percibes alguno,\npuedes usar una acción de magia para ver una débil aura\nalrededor de cualquier objeto o criatura visible dentro de\nla zona que esté afectada por la magia y, si el efecto lo creó\nun conjuro, distingues a qué escuela mágica pertenece.\nEl conjuro no puede atravesar 30 cm de piedra, tierra\no madera, 2,5 cm de metal o una lámina fina de plomo.",
+      "description": "Hasta que el conjuro termine, podrás percibir la presencia\nde efectos mágicos a 9 m o menos de ti. Si percibes alguno,\npuedes usar una acción de magia para ver una débil aura\nalrededor de cualquier objeto o criatura visible dentro de\nla zona que esté afectada por la magia y, si el efecto lo creó\nun conjuro, distingues a qué escuela mágica pertenece.\nEl conjuro no puede atravesar 30 cm de piedra, tierra\no madera, 2,5 cm de metal o una lámina fina de plomo.",
       "bookPage": 270
     },
     {
@@ -10329,11 +11885,11 @@
       ],
       "castingTime": "Acción",
       "range": "Toque",
-      "components": "V, S",
-      "duration": "Concentración, hasta 1 hora",
+      "components": "V, S, M (un frasco de agua bendita que valga",
+      "duration": "Concentración, hasta 10 minutos",
       "concentration": true,
       "ritual": false,
-      "description": "al menos 25 po, que se consume como parte del conjuro)\nHasta que el conjuro termine, una criatura voluntaria\na la que toques estará protegida contra aberraciones,\ncelestiales, elementales, feéricos, infernales o muertos\nvivientes. La protección concede varios beneficios.\nLas criaturas de esos tipos tendrán desventaja en las\ntiradas de ataque contra el objetivo. El objetivo tampoco\npuede ser poseído por las criaturas ni obtener los estados\nde asustado o hechizado a causa de ellas. Si el objetivo\nya está asustado, hechizado o poseído por una criatura\nde estos tipos, dicho objetivo tendrá ventaja en cualquier\nnueva tirada de salvación contra el efecto correspondiente.\nPROTECCIÓN CONTRA ENERGÍA\nAbjuración de nivel 3 (clérigo, druida, explorador, hechicero,\nmago)\nHasta que termine el conjuro, una criatura voluntaria\na la que toques tendrá resistencia a un tipo de daño de\ntu elección: ácido, frío, fuego, relámpago o trueno.",
+      "description": "al menos 25 po, que se consume como parte del conjuro)\nHasta que el conjuro termine, una criatura voluntaria\na la que toques estará protegida contra aberraciones,\ncelestiales, elementales, feéricos, infernales o muertos\nvivientes. La protección concede varios beneficios.\nLas criaturas de esos tipos tendrán desventaja en las\ntiradas de ataque contra el objetivo. El objetivo tampoco\npuede ser poseído por las criaturas ni obtener los estados\nde asustado o hechizado a causa de ellas. Si el objetivo\nya está asustado, hechizado o poseído por una criatura\nde estos tipos, dicho objetivo tendrá ventaja en cualquier\nnueva tirada de salvación contra el efecto correspondiente.",
       "bookPage": 322
     },
     {
@@ -11130,6 +12686,28 @@
       "bookPage": 293
     },
     {
+      "id": "inmovilizar_persona",
+      "name": "Inmovilizar Persona",
+      "level": 2,
+      "school": "Encantamiento",
+      "classes": [
+        "bardo",
+        "brujo",
+        "clerigo",
+        "druida",
+        "hechicero",
+        "mago"
+      ],
+      "castingTime": "Acción",
+      "range": "18 m",
+      "components": "V, S, M (un trozo de hierro recto)",
+      "duration": "Instantáneo",
+      "concentration": false,
+      "ritual": false,
+      "description": "y la duración pasará a ser de 8 horas (espacio de nivel 5 o 6)   Duración: Concentración, hasta 1 minuto\no de 24 horas (espacio de nivel 7 u 8). Si usas un espacio de\nconjuro de nivel 9, el conjuro durará hasta que sea disipado.",
+      "bookPage": 294
+    },
+    {
       "id": "invisibilidad",
       "name": "Invisibilidad",
       "level": 2,
@@ -11214,14 +12792,36 @@
         "druida",
         "explorador"
       ],
+      "castingTime": "Acción o ritual",
+      "range": "Lanzador",
+      "components": "V, S, M (pelaje de un sabueso)",
+      "duration": "Instantáneo",
+      "concentration": false,
+      "ritual": true,
+      "description": "Describe o nombra un tipo concreto de bestia, criatura de\ntipo “planta” o planta no mágica. Descubres la dirección\ny la distancia hasta la criatura o la planta de ese tipo más\ncercana que esté a 7,5 km o menos, siempre y cuando haya\nalguna.",
+      "bookPage": 305
+    },
+    {
+      "id": "localizar_objeto",
+      "name": "Localizar Objeto",
+      "level": 2,
+      "school": "Adivinación",
+      "classes": [
+        "bardo",
+        "clerigo",
+        "druida",
+        "explorador",
+        "mago",
+        "paladin"
+      ],
       "castingTime": "Acción",
       "range": "Lanzador",
       "components": "V, S, M (una ramita con forma de horquilla)",
       "duration": "Concentración, hasta 10 minutos",
       "concentration": true,
       "ritual": false,
-      "description": "Describe o nombra un tipo concreto de bestia, criatura de\ntipo “planta” o planta no mágica. Descubres la dirección\ny la distancia hasta la criatura o la planta de ese tipo más\ncercana que esté a 7,5 km o menos, siempre y cuando haya\nalguna.\nLOCALIZAR CRIATURA\nAdivinación de nivel 4 (bardo, clérigo, druida, explorador,\nmago, paladín)\nDescribe o nombra una criatura que conozcas. Presientes\nla dirección en la que se encuentra dicha criatura si está\na 300 m o menos de ti. Si la criatura se está moviendo,\nconoces la dirección de su movimiento.\nEl conjuro puede localizar a una criatura específica que\nconozcas o a la criatura más cercana de un tipo específico\n(como un humano o un unicornio) si has visto a una\ncriatura así de cerca (a 9 m o menos) al menos una vez.\nSi una criatura que describas o nombres está adoptando\nuna forma distinta, por ejemplo bajo los efectos de un\nconjuro de la carne a la piedra o polimorfar, este conjuro\nno la localiza.\nEl conjuro no puede localizar a una criatura si hay\ncualquier grosor de plomo que bloquee una ruta directa\nentre la criatura y tú.\n\nUN CLÉRIGO ELFO USA EL\nCONJURO LUZ DEL DÍA PARA\nTRAER LA LUZ DEL AMANECER\nA UNA CORTE VAMPÍRICA\nLOCALIZAR OBJETO\nAdivinación de nivel 2 (bardo, clérigo, druida, explorador,\nmago, paladín)\nDescribe o nombra un objeto que conozcas. Presientes\nla dirección en la que se encuentra dicho objeto si está\na 300 m o menos de ti. Si el objeto se está moviendo,\nconoces la dirección de su movimiento.\nEl conjuro puede localizar un objeto específico que\nconozcas si lo has visto de cerca (a 9 m o menos) al menos\nuna vez. Como alternativa, el conjuro puede localizar el\nobjeto más cercano de un tipo particular, como un cierto\ntipo de ropa, joyas, muebles, herramientas o armas.\nEl conjuro no puede localizar un objeto si hay cualquier\ngrosor de plomo que bloquee una ruta directa entre dicho\nobjeto y tú.",
-      "bookPage": 305
+      "description": "Describe o nombra un objeto que conozcas. Presientes\nla dirección en la que se encuentra dicho objeto si está\na 300 m o menos de ti. Si el objeto se está moviendo,\nconoces la dirección de su movimiento.\nEl conjuro puede localizar un objeto específico que\nconozcas si lo has visto de cerca (a 9 m o menos) al menos\nuna vez. Como alternativa, el conjuro puede localizar el\nobjeto más cercano de un tipo particular, como un cierto\ntipo de ropa, joyas, muebles, herramientas o armas.\nEl conjuro no puede localizar un objeto si hay cualquier\ngrosor de plomo que bloquee una ruta directa entre dicho\nobjeto y tú.",
+      "bookPage": 306
     },
     {
       "id": "mensajero_animal",
@@ -11370,6 +12970,28 @@
       "ritual": false,
       "description": "CAPÍTULO 7 | CONJUROS   319\na |\n\nHasta cinco criaturas de tu elección que permanezcan\ndentro del alcance del conjuro durante todo su lanzamiento\nobtienen los beneficios de un descanso corto y también\nrecuperan 2d8 puntos de golpe. Las criaturas no pueden\nvolver a beneficiarse de este conjuro hasta que finalicen\nun descanso largo.\nCon un espacio de conjuro de nivel superior. La curación\naumenta en 1d8 por cada nivel por encima de 2 que tenga\nel espacio.",
       "bookPage": 319
+    },
+    {
+      "id": "potenciar_caracteristica",
+      "name": "Potenciar Característica",
+      "level": 2,
+      "school": "Transmutación",
+      "classes": [
+        "bardo",
+        "clerigo",
+        "druida",
+        "explorador",
+        "hechicero",
+        "mago"
+      ],
+      "castingTime": "Acción",
+      "range": "Toque",
+      "components": "V, S, M (pelo de animal o una pluma)",
+      "duration": "Concentración, hasta 1 hora",
+      "concentration": true,
+      "ritual": false,
+      "description": "Tocas a una criatura y eliges Fuerza, Destreza,\nInteligencia, Sabiduría o Carisma. Hasta que termine\nel conjuro, el objetivo tiene ventaja en las pruebas con\nla característica elegida.\nCon un espacio de conjuro de nivel superior. Puedes\nhacer objetivo a una criatura adicional por cada nivel\npor encima de 2 que tenga el espacio. Puedes elegir una\ncaracterística distinta para cada objetivo.",
+      "bookPage": 321
     },
     {
       "id": "proteccion_contra_veneno",
@@ -11837,26 +13459,6 @@
       "bookPage": 255
     },
     {
-      "id": "circulo_magico_clavo_mental",
-      "name": "Círculo Mágico Clavo Mental",
-      "level": 3,
-      "school": "Abjuración",
-      "classes": [
-        "brujo",
-        "clerigo",
-        "mago",
-        "paladin"
-      ],
-      "castingTime": "1 minuto   Tiempo de lanzamiento: Acción",
-      "range": "3 m   Alcance: 36 m",
-      "components": "",
-      "duration": "Instantáneo",
-      "concentration": false,
-      "ritual": false,
-      "description": "S\nmenos 100 po, que se consumen como parte del conjuro)   Duración: Concentración, hasta 1 hora\nIntroduces\nuna púa de energía psiónica en la mente de una\nCreas un cilindro de energía mágica de 3 m de radio y 6 m   criatura que puedas ver dentro del alcance. El objetivo\nde altura centrado en un punto del suelo que puedas ver   hace una tirada de salvación de Sabiduría; sufrirá 3d8 de\ndentro del alcance. En los puntos de intersección entre el   daño psíquico si la falla o la mitad del daño si la supera.\ncilindro y el suelo o cualquier otra superficie aparecerán   Además, si falla la tirada, conocerás en todo momento\nunas runas brillantes.   la ubicación del objetivo hasta que el conjuro termine,\nElige uno o más de los siguientes tipos de criaturas:   pero solo mientras los dos estéis en el mismo plano de\ncelestiales, elementales, feéricos, infernales o muertos   existencia. Mientras tengas este conocimiento, la criatura\nvivientes. El círculo afecta a una criatura del tipo elegido   no podrá ocultarse de ti y, si tiene el estado de invisible,\nde las siguientes formas:   no se beneficiará de dicho estado contra ti.\n+ La criatura no puede entrar voluntariamente en el\nCon un espacio de conjuro de nivel superior. El daño\naumenta en 1d8 por cada nivel por encima de 2 que tenga\ncilindro por medios no mágicos. Si la criatura intenta\nel espacio.\nusar el teletransporte o el viaje interplanar para hacerlo,\nantes deberá superar una tirada de salvación de Carisma.\n+ La criatura tiene desventaja en las tiradas de ataque\ncontra objetivos que estén dentro del cilindro.   CLON\n+ Los objetivos dentro del cilindro no pueden ser poseídos   Nigromancia\nde nivel 8 (mago)\npor la criatura ni obtener los estados de asustados   Tiempo de lanzamiento: 1 hora\no hechizados a causa de ella.   Alcance: Toque\nCada vez que lances este conjuro, puedes hacer que su\nmagia funcione en sentido inverso para impedir que una\ncriatura del tipo especificado salga del cilindro y proteger\nasí a los objetivos que estén fuera de él.\nV, S, M (un diamante que valga al menos\n1000 po, que se consume como parte del conjuro, y un\nrecipiente sellable que valga al menos 2000 po y sea lo\nbastante grande como para alojar a la criatura que se clone)\nCon un espacio de conjuro de nivel superior. La duración\naumenta en 1 hora por cada nivel por encima de 3 que   Tocas a una criatura o al menos un cubo de su carne de\ntenga el espacio.   2,5 cm. Dentro del recipiente empleado para lanzar el\nconjuro se crea un duplicado inerte de la criatura que\nalcanza la madurez en 120 días; tú decides si el clon",
-      "bookPage": 257
-    },
-    {
       "id": "clarividencia",
       "name": "Clarividencia",
       "level": 3,
@@ -12001,6 +13603,30 @@
       "ritual": false,
       "description": "Tira 1d6 al final de cada uno de tus turnos hasta que el\nconjuro termine. Si el resultado es 4-6, desapareces de\ntu plano de existencia actual y apareces en el Plano Etéreo\n(el conjuro termina al instante si ya estabas en ese plano).\nMientras estás en el Plano Etéreo, puedes percibir lo que\nsucede en el plano del que procedes, que se muestra en\ndistintos tonos de gris, pero no puedes ver nada que esté\na más de 18 m. Solo puedes afectar a criaturas que estén\nen el Plano Etéreo y solo estas criaturas te pueden afectar\na ti. Las criaturas que estén en el otro plano no pueden\npercibirte en el Plano Etéreo a menos que tengan una\ncapacidad especial que les permita percibir cosas en el\nPlano Etéreo.\nAl principio de tu siguiente turno, y si el conjuro\nacaba mientras estás en el Plano Etéreo, volverás al\notro plano y aparecerás en un espacio sin ocupar de tu\nelección que puedas ver a 3 m o menos del espacio que\nhayas abandonado. Si no hay ningún espacio sin ocupar\nen ese alcance, aparecerás en el espacio sin ocupar más\ncercano.",
       "bookPage": 270
+    },
+    {
+      "id": "disipar_magia",
+      "name": "Disipar Magia",
+      "level": 3,
+      "school": "Abjuración",
+      "classes": [
+        "bardo",
+        "brujo",
+        "clerigo",
+        "druida",
+        "explorador",
+        "hechicero",
+        "mago",
+        "paladin"
+      ],
+      "castingTime": "Acción",
+      "range": "36 m",
+      "components": "V, S",
+      "duration": "Instantáneo",
+      "concentration": false,
+      "ritual": false,
+      "description": "Elige una criatura, un objeto o un efecto mágico dentro\ndel alcance. Cualquier conjuro activo de nivel 3 o inferior\npresente en el objetivo termina. Para cada conjuro activo\nde nivel 4 o superior, haz una prueba de característica\nusando tu aptitud mágica (CD 10 más el nivel de ese\nconjuro). Si superas la tirada, el conjuro termina.\nCon un espacio de conjuro de nivel superior. Disipas\nautomáticamente un conjuro sobre el objetivo cuyo nivel\nsea menor o igual al nivel del espacio de conjuro que\nhayas utilizado.\nUna CLÉRIGA TIEFLING LANZA DISIPAR EL\nBIEN Y EL MAL PARA EXPULSAR UN ESPÍRITU\nMALIGNO DE UNA INOCENTE POSEÍDA.",
+      "bookPage": 273
     },
     {
       "id": "don_de_lenguas",
@@ -12323,6 +13949,27 @@
       "bookPage": 305
     },
     {
+      "id": "luz_del_dia",
+      "name": "Luz del Día",
+      "level": 3,
+      "school": "Evocación",
+      "classes": [
+        "clerigo",
+        "druida",
+        "explorador",
+        "hechicero",
+        "paladin"
+      ],
+      "castingTime": "Acción",
+      "range": "18 m",
+      "components": "V, S",
+      "duration": "1 hora",
+      "concentration": false,
+      "ritual": false,
+      "description": "Hasta que el conjuro termine, una luz solar se extiende\ndesde un punto dentro del alcance y llena una esfera\nde 18 m de radio. La zona que cubre es de luz brillante\ny emite una luz tenue 18 m más allá.\nComo alternativa, lanzas el conjuro sobre un objeto\nque no lleve o vista nadie, lo que hará que la luz solar\nllene una emanación de 18 m metros que se origina en él.\nCubrir el objeto con algo opaco, como un cuenco o un\ncasco, bloqueará la luz solar.\nSi cualquier zona del conjuro se superpone con una\nzona de oscuridad creada por un conjuro de nivel 3\no inferior, el conjuro que creó esa oscuridad se disipa.",
+      "bookPage": 307
+    },
+    {
       "id": "manto_del_cruzado",
       "name": "Manto del Cruzado",
       "level": 3,
@@ -12338,6 +13985,26 @@
       "ritual": false,
       "description": "Irradias un aura mágica en una emanación de 9 m.\nMientras permanezcáis dentro, tus aliados y tú causaréis\n1d4 de daño radiante adicional cuando acertéis con un\narma o un ataque sin armas.",
       "bookPage": 309
+    },
+    {
+      "id": "mental",
+      "name": "Mental",
+      "level": 3,
+      "school": "Abjuración",
+      "classes": [
+        "brujo",
+        "clerigo",
+        "mago",
+        "paladin"
+      ],
+      "castingTime": "1 minuto   Tiempo de lanzamiento: Acción",
+      "range": "3 m   Alcance: 36 m",
+      "components": "",
+      "duration": "Instantáneo",
+      "concentration": false,
+      "ritual": false,
+      "description": "S\nmenos 100 po, que se consumen como parte del conjuro)   Duración: Concentración, hasta 1 hora\nIntroduces\nuna púa de energía psiónica en la mente de una\nCreas un cilindro de energía mágica de 3 m de radio y 6 m   criatura que puedas ver dentro del alcance. El objetivo\nde altura centrado en un punto del suelo que puedas ver   hace una tirada de salvación de Sabiduría; sufrirá 3d8 de\ndentro del alcance. En los puntos de intersección entre el   daño psíquico si la falla o la mitad del daño si la supera.\ncilindro y el suelo o cualquier otra superficie aparecerán   Además, si falla la tirada, conocerás en todo momento\nunas runas brillantes.   la ubicación del objetivo hasta que el conjuro termine,\nElige uno o más de los siguientes tipos de criaturas:   pero solo mientras los dos estéis en el mismo plano de\ncelestiales, elementales, feéricos, infernales o muertos   existencia. Mientras tengas este conocimiento, la criatura\nvivientes. El círculo afecta a una criatura del tipo elegido   no podrá ocultarse de ti y, si tiene el estado de invisible,\nde las siguientes formas:   no se beneficiará de dicho estado contra ti.\n+ La criatura no puede entrar voluntariamente en el\nCon un espacio de conjuro de nivel superior. El daño\naumenta en 1d8 por cada nivel por encima de 2 que tenga\ncilindro por medios no mágicos. Si la criatura intenta\nel espacio.\nusar el teletransporte o el viaje interplanar para hacerlo,\nantes deberá superar una tirada de salvación de Carisma.\n+ La criatura tiene desventaja en las tiradas de ataque\ncontra objetivos que estén dentro del cilindro.   CLON\n+ Los objetivos dentro del cilindro no pueden ser poseídos   Nigromancia\nde nivel 8 (mago)\npor la criatura ni obtener los estados de asustados   Tiempo de lanzamiento: 1 hora\no hechizados a causa de ella.   Alcance: Toque\nCada vez que lances este conjuro, puedes hacer que su\nmagia funcione en sentido inverso para impedir que una\ncriatura del tipo especificado salga del cilindro y proteger\nasí a los objetivos que estén fuera de él.\nV, S, M (un diamante que valga al menos\n1000 po, que se consume como parte del conjuro, y un\nrecipiente sellable que valga al menos 2000 po y sea lo\nbastante grande como para alojar a la criatura que se clone)\nCon un espacio de conjuro de nivel superior. La duración\naumenta en 1 hora por cada nivel por encima de 3 que   Tocas a una criatura o al menos un cubo de su carne de\ntenga el espacio.   2,5 cm. Dentro del recipiente empleado para lanzar el\nconjuro se crea un duplicado inerte de la criatura que\nalcanza la madurez en 120 días; tú decides si el clon",
+      "bookPage": 257
     },
     {
       "id": "muro_de_viento",
@@ -12433,6 +14100,27 @@
       "bookPage": 319
     },
     {
+      "id": "proteccion_contra_energia",
+      "name": "Protección Contra Energía",
+      "level": 3,
+      "school": "Abjuración",
+      "classes": [
+        "clerigo",
+        "druida",
+        "explorador",
+        "hechicero",
+        "mago"
+      ],
+      "castingTime": "Acción",
+      "range": "Toque",
+      "components": "V, S",
+      "duration": "Concentración, hasta 1 hora",
+      "concentration": true,
+      "ritual": false,
+      "description": "Hasta que termine el conjuro, una criatura voluntaria\na la que toques tendrá resistencia a un tipo de daño de\ntu elección: ácido, frío, fuego, relámpago o trueno.",
+      "bookPage": 322
+    },
+    {
       "id": "ralentizar",
       "name": "Ralentizar",
       "level": 3,
@@ -12499,13 +14187,13 @@
         "hechicero",
         "mago"
       ],
-      "castingTime": "Acción adicional",
-      "range": "Toque",
-      "components": "V, S",
-      "duration": "Instantáneo",
+      "castingTime": "Acción o ritual",
+      "range": "9 m",
+      "components": "V, S, M (un junco corto)",
+      "duration": "24 horas",
       "concentration": false,
-      "ritual": false,
-      "description": "Este conjuro concede a hasta diez criaturas voluntarias\nque elijas dentro del alcance la capacidad de respirar\nbajo el agua hasta que el conjuro termine. Las criaturas\nafectadas también conservan su modo de respiración\nnormal.\nRESTABLECIMIENTO   MAYOR\nAbjuración de nivel 5 (bardo, clérigo, druida, explorador,\npaladín)\nmenos 100 po y que se consume como parte del conjuro)\n\nTocas a una criatura y eliminas mágicamente uno de los\nsiguientes efectos de ella:\n+ 1 nivel de cansancio.\n+ Los estados de hechizado o petrificado.\n+ Una maldición, incluida la sintonización del objetivo\ncon un objeto mágico maldito.\n+ Cualquier reducción de una de las puntuaciones\nde característica del objetivo.\n+ Cualquier reducción de los puntos de golpe máximos\ndel objetivo.\nRESTABLECIMIENTO   MENOR\nAbjuración de nivel 2 (bardo, clérigo, druida, explorador,\npaladín)\nTocas a una criatura y le pones fin a un estado que tenga:\ncegada, ensordecida, envenenada o paralizada.",
+      "ritual": true,
+      "description": "Este conjuro concede a hasta diez criaturas voluntarias\nque elijas dentro del alcance la capacidad de respirar\nbajo el agua hasta que el conjuro termine. Las criaturas\nafectadas también conservan su modo de respiración\nnormal.",
       "bookPage": 328
     },
     {
@@ -12805,6 +14493,23 @@
       "bookPage": 263
     },
     {
+      "id": "de_mordenkainen",
+      "name": "De Mordenkainen",
+      "level": 4,
+      "school": "Abjuración",
+      "classes": [
+        "mago"
+      ],
+      "castingTime": "10 minutos",
+      "range": "36 m",
+      "components": "V, S, M (una lámina fina de plomo)",
+      "duration": "24 horas",
+      "concentration": false,
+      "ritual": false,
+      "description": "Haces que una zona dentro del alcance sea mágicamente\nsegura. Esta zona es un cubo que puede tener un tamaño\ndesde tan solo 1,5 m de lado a hasta 30 m y permanecerá\nhasta que el conjuro termine.\nCuando lanzas el conjuro, decides el tipo de seguridad\nque proporciona eligiendo cualesquiera de las siguientes\npropiedades:\n+ El sonido no puede atravesar la barrera del perímetro\nde la zona protegida.\n+ La barrera de la zona protegida parece oscura y con\nniebla, impidiendo ver a través de ella (incluso a la visión\nen la oscuridad).\n+ Dentro de la zona protegida no pueden aparecer\nsensores creados mediante conjuros de adivinación,\nni estos pueden atravesar la barrera del perímetro.\n+ Las criaturas en la zona no pueden ser el objetivo\nde conjuros de adivinación.\n+ Nada puede teletransportarse ni al interior ni al exterior\ndel área protegida.\n+ El viaje interplanar está bloqueado dentro de la zona.\nSi este conjuro se lanza a diario en el mismo lugar\ndurante 365 días, durará hasta que sea disipado.\nCon un espacio de conjuro de nivel superior. Puedes\naumentar el tamaño del cubo en 30 m por cada nivel\npor encima de 4 que tenga el espacio.",
+      "bookPage": 331
+    },
+    {
       "id": "destierro",
       "name": "Destierro",
       "level": 4,
@@ -12970,8 +14675,8 @@
       "bookPage": 287
     },
     {
-      "id": "hablar_con_los_animales_guardian_de_la_fe",
-      "name": "Hablar con los Animales Guardián de la Fe",
+      "id": "guardian_de_la_fe",
+      "name": "Guardián de la Fe",
       "level": 4,
       "school": "Conjuración",
       "classes": [
@@ -13096,6 +14801,28 @@
       "concentration": false,
       "ritual": false,
       "description": "Tocas a una criatura voluntaria. Hasta que termine el\nconjuro, el movimiento del objetivo no se ve afectado por\nel terreno difícil y los conjuros y otros efectos mágicos no\npueden reducir su velocidad ni hacer que tenga los estados\nde apresado o paralizado. Además, el objetivo tiene una\nvelocidad nadando igual a su velocidad.\nEl objetivo también puede gastar 1,5 m de movimiento\npara escapar automáticamente de ataduras no mágicas,\ncomo unas esposas o una criatura que le imponga el\nestado de agarrado.\nCon un espacio de conjuro de nivel superior. Puedes\nhacer objetivo a una criatura adicional por cada nivel\npor encima de 4 que tenga el espacio.",
+      "bookPage": 305
+    },
+    {
+      "id": "localizar_criatura",
+      "name": "Localizar Criatura",
+      "level": 4,
+      "school": "Adivinación",
+      "classes": [
+        "bardo",
+        "clerigo",
+        "druida",
+        "explorador",
+        "mago",
+        "paladin"
+      ],
+      "castingTime": "Acción",
+      "range": "Lanzador",
+      "components": "V, S, M (pelaje de un sabueso)",
+      "duration": "Concentración, hasta 1 hora",
+      "concentration": true,
+      "ritual": false,
+      "description": "Describe o nombra una criatura que conozcas. Presientes\nla dirección en la que se encuentra dicha criatura si está\na 300 m o menos de ti. Si la criatura se está moviendo,\nconoces la dirección de su movimiento.\nEl conjuro puede localizar a una criatura específica que\nconozcas o a la criatura más cercana de un tipo específico\n(como un humano o un unicornio) si has visto a una\ncriatura así de cerca (a 9 m o menos) al menos una vez.\nSi una criatura que describas o nombres está adoptando\nuna forma distinta, por ejemplo bajo los efectos de un\nconjuro de la carne a la piedra o polimorfar, este conjuro\nno la localiza.\nEl conjuro no puede localizar a una criatura si hay\ncualquier grosor de plomo que bloquee una ruta directa\nentre la criatura y tú.\n\nUN CLÉRIGO ELFO USA EL\nCONJURO LUZ DEL DÍA PARA\nTRAER LA LUZ DEL AMANECER\nA UNA CORTE VAMPÍRICA",
       "bookPage": 305
     },
     {
@@ -13249,23 +14976,6 @@
       "ritual": false,
       "description": "Te teletransportas a una ubicación dentro del alcance\ny llegas exactamente al sitio deseado. Puede ser un lugar\nque tengas a la vista, uno que logres visualizar o uno que\npuedas describir indicando la distancia y la dirección,\ncomo “60 m en línea recta hacia abajo” o “90 m hacia\narriba y hacia el noroeste en un ángulo de 45 grados”.\nTambién puedes teletransportar contigo a una criatura\nvoluntaria. La criatura deberá estar a 1,5 m o menos de\nti cuando te teletransportes y aparecerá en un espacio\na 1,5 m o menos de tu espacio de destino.\nSi la otra criatura, tú o las dos fuerais a llegar a un\nespacio ya ocupado por una criatura o totalmente ocupado\npor uno o más objetos, la criatura que viaje contigo y tú\nsufriréis 4d6 de daño de fuerza y la teletransportación\nfallará.",
       "bookPage": 324
-    },
-    {
-      "id": "sanctasanctorum_privado_de_mordenkainen",
-      "name": "Sanctasanctórum Privado de Mordenkainen",
-      "level": 4,
-      "school": "Abjuración",
-      "classes": [
-        "mago"
-      ],
-      "castingTime": "10 minutos",
-      "range": "36 m",
-      "components": "V, S, M (una lámina fina de plomo)",
-      "duration": "24 horas",
-      "concentration": false,
-      "ritual": false,
-      "description": "Haces que una zona dentro del alcance sea mágicamente\nsegura. Esta zona es un cubo que puede tener un tamaño\ndesde tan solo 1,5 m de lado a hasta 30 m y permanecerá\nhasta que el conjuro termine.\nCuando lanzas el conjuro, decides el tipo de seguridad\nque proporciona eligiendo cualesquiera de las siguientes\npropiedades:\n+ El sonido no puede atravesar la barrera del perímetro\nde la zona protegida.\n+ La barrera de la zona protegida parece oscura y con\nniebla, impidiendo ver a través de ella (incluso a la visión\nen la oscuridad).\n+ Dentro de la zona protegida no pueden aparecer\nsensores creados mediante conjuros de adivinación,\nni estos pueden atravesar la barrera del perímetro.\n+ Las criaturas en la zona no pueden ser el objetivo\nde conjuros de adivinación.\n+ Nada puede teletransportarse ni al interior ni al exterior\ndel área protegida.\n+ El viaje interplanar está bloqueado dentro de la zona.\nSi este conjuro se lanza a diario en el mismo lugar\ndurante 365 días, durará hasta que sea disipado.\nCon un espacio de conjuro de nivel superior. Puedes\naumentar el tamaño del cubo en 30 m por cada nivel\npor encima de 4 que tenga el espacio.",
-      "bookPage": 331
     },
     {
       "id": "tentaculos_negros_de_evard",
@@ -13735,12 +15445,12 @@
         "paladin"
       ],
       "castingTime": "Acción",
-      "range": "36 m",
-      "components": "V, S",
-      "duration": "Instantáneo",
-      "concentration": false,
+      "range": "Lanzador",
+      "components": "V, S, M (plata y hierro en polvo)",
+      "duration": "Concentración, hasta 1 minuto",
+      "concentration": true,
       "ritual": false,
-      "description": "Hasta que termine el conjuro, celestiales, elementales,\nfeéricos, infernales y muertos vivientes tendrán desventaja\nen las tiradas de ataque contra ti. Puedes poner fin al conjuro\nanticipadamente si usas cualquiera de las siguientes\nfunciones especiales.\nDespido. Como acción de magia, haces objetivo a una\ncriatura que puedas ver a 1,5 m o menos de ti que tenga\nuno de los tipos de criatura anteriores. El objetivo\ndeberá superar una tirada de salvación de Carisma o será\ndevuelto a su plano natal si no está allí ya. Si no están\nen su plano natal, los muertos vivientes son enviados al\nPáramo Sombrío, y los feéricos, a los Parajes Feéricos.\nRomper encantamiento. Como acción de magia,\ntocas a una criatura que tenga los estados de asustada\no hechizada o esté poseída por una o más criaturas de los\ntipos anteriores. La criatura objetivo deja de estar poseída,\nasustada o hechizada por dichas criaturas.\n\nDISIPAR MAGIA\nAbjuración de nivel 3 (bardo, brujo, clérigo, druida, explorador,\nhechicero, mago, paladín)\nElige una criatura, un objeto o un efecto mágico dentro\ndel alcance. Cualquier conjuro activo de nivel 3 o inferior\npresente en el objetivo termina. Para cada conjuro activo\nde nivel 4 o superior, haz una prueba de característica\nusando tu aptitud mágica (CD 10 más el nivel de ese\nconjuro). Si superas la tirada, el conjuro termina.\nCon un espacio de conjuro de nivel superior. Disipas\nautomáticamente un conjuro sobre el objetivo cuyo nivel\nsea menor o igual al nivel del espacio de conjuro que\nhayas utilizado.\nUna CLÉRIGA TIEFLING LANZA DISIPAR EL\nBIEN Y EL MAL PARA EXPULSAR UN ESPÍRITU\nMALIGNO DE UNA INOCENTE POSEÍDA.",
+      "description": "Hasta que termine el conjuro, celestiales, elementales,\nfeéricos, infernales y muertos vivientes tendrán desventaja\nen las tiradas de ataque contra ti. Puedes poner fin al conjuro\nanticipadamente si usas cualquiera de las siguientes\nfunciones especiales.\nDespido. Como acción de magia, haces objetivo a una\ncriatura que puedas ver a 1,5 m o menos de ti que tenga\nuno de los tipos de criatura anteriores. El objetivo\ndeberá superar una tirada de salvación de Carisma o será\ndevuelto a su plano natal si no está allí ya. Si no están\nen su plano natal, los muertos vivientes son enviados al\nPáramo Sombrío, y los feéricos, a los Parajes Feéricos.\nRomper encantamiento. Como acción de magia,\ntocas a una criatura que tenga los estados de asustada\no hechizada o esté poseída por una o más criaturas de los\ntipos anteriores. La criatura objetivo deja de estar poseída,\nasustada o hechizada por dichas criaturas.",
       "bookPage": 272
     },
     {
@@ -13759,7 +15469,7 @@
       "duration": "Concentración, hasta 1 minuto",
       "concentration": true,
       "ritual": false,
-      "description": "Un humanoide que puedas ver dentro del alcance deberá\nsuperar una tirada de salvación de Sabiduría o tendrá\nel estado de hechizado hasta que termine el conjuro.\nEl objetivo tiene ventaja en la tirada si está luchando\ncontra ti o tus aliados. Siempre que reciba daño, repetirá\nla tirada de salvación y, si tiene éxito, se librará del\nconjuro.\nTendrás un vínculo telepático con el objetivo hechizado\nmientras estéis en el mismo plano de existencia. En tu\nturno, puedes usar este vínculo para dar órdenes al\nobjetivo (no requiere acción), como “ataca a esa criatura”,\n“muévete hacia allí” o “tráeme ese objeto”. En su turno,\nel objetivo hace todo lo posible por obedecer. Si lleva\na cabo una orden y no recibe más instrucciones de\ntu parte, actúa y se mueve libremente y se centra en\nprotegerse.\nPuedes ordenarle al objetivo que lleve a cabo reacciones,\npero para ello deberás usar tu propia reacción.\nCon un espacio de conjuro de nivel superior.",
+      "description": "Un humanoide que puedas ver dentro del alcance deberá\nsuperar una tirada de salvación de Sabiduría o tendrá\nel estado de hechizado hasta que termine el conjuro.\nEl objetivo tiene ventaja en la tirada si está luchando\ncontra ti o tus aliados. Siempre que reciba daño, repetirá\nla tirada de salvación y, si tiene éxito, se librará del\nconjuro.\nTendrás un vínculo telepático con el objetivo hechizado\nmientras estéis en el mismo plano de existencia. En tu\nturno, puedes usar este vínculo para dar órdenes al\nobjetivo (no requiere acción), como “ataca a esa criatura”,\n“muévete hacia allí” o “tráeme ese objeto”. En su turno,\nel objetivo hace todo lo posible por obedecer. Si lleva\na cabo una orden y no recibe más instrucciones de\ntu parte, actúa y se mueve libremente y se centra en\nprotegerse.\nPuedes ordenarle al objetivo que lleve a cabo reacciones,\npero para ello deberás usar tu propia reacción.\nCon un espacio de conjuro de nivel superior.\nTu concentración puede durar más con un espacio de\nconjuro de nivel 6 (hasta 10 minutos), 7 (hasta 1 hora)\nu 8 o más (hasta 8 horas).",
       "bookPage": 274
     },
     {
@@ -13927,12 +15637,12 @@
         "mago"
       ],
       "castingTime": "Acción",
-      "range": "18 m",
+      "range": "27 m",
       "components": "V, S, M (un trozo de hierro recto)",
       "duration": "Concentración, hasta 1 minuto",
       "concentration": true,
       "ritual": false,
-      "description": "Elige a una criatura que puedas ver dentro del alcance.\nEl objetivo deberá superar una tirada de salvación de\nSabiduría o tendrá el estado de paralizado hasta que\ntermine el conjuro. Al final de cada uno de sus turnos,\nel objetivo repite la tirada de salvación y, si tiene éxito,\nse librará del conjuro.\nCon un espacio de conjuro de nivel superior. Puedes\nhacer objetivo a una criatura adicional por cada nivel\npor encima de 5 que tenga el espacio.\nINMOVILIZAR PERSONA\nEncantamiento de nivel 2 (bardo, brujo, clérigo, druida,\nhechicero, mago)\ny la duración pasará a ser de 8 horas (espacio de nivel 5 o 6)   Duración: Concentración, hasta 1 minuto\no de 24 horas (espacio de nivel 7 u 8). Si usas un espacio de\nconjuro de nivel 9, el conjuro durará hasta que sea disipado.",
+      "description": "Elige a una criatura que puedas ver dentro del alcance.\nEl objetivo deberá superar una tirada de salvación de\nSabiduría o tendrá el estado de paralizado hasta que\ntermine el conjuro. Al final de cada uno de sus turnos,\nel objetivo repite la tirada de salvación y, si tiene éxito,\nse librará del conjuro.\nCon un espacio de conjuro de nivel superior. Puedes\nhacer objetivo a una criatura adicional por cada nivel\npor encima de 5 que tenga el espacio.",
       "bookPage": 294
     },
     {
@@ -14147,6 +15857,27 @@
       "ritual": false,
       "description": "1000 po, que se consumen como parte del conjuro)\nTocas a un humanoide muerto o una parte de sus\nrestos. Siempre que la criatura no lleve muerta más de\n10 días, el conjuro forma un nuevo cuerpo y llama al\nalma para que entre en él. Tira 1d10 y consulta la tabla\na continuación para determinar la especie del cuerpo,\no bien tu DM elige otra especie jugable.\n1d10   Especie   1410   Especie\n1   Aasimar   6   Goliat\n2   Dracónido   7   Humano\n3   Elfo   8   Mediano\n4   Enano   o)   Orco\n>)   Gnomo   10   Tiefling\nLa criatura reencarnada hace cualquier elección que\nofrezca la descripción de la especie y recuerda su vida\nanterior. Conserva las capacidades que tenía en su forma\noriginal, pero los atributos de su especie nueva sustituyen\na los de la anterior.",
       "bookPage": 327
+    },
+    {
+      "id": "restablecimiento",
+      "name": "Restablecimiento",
+      "level": 5,
+      "school": "Abjuración",
+      "classes": [
+        "bardo",
+        "clerigo",
+        "druida",
+        "explorador",
+        "paladin"
+      ],
+      "castingTime": "Acción",
+      "range": "Toque",
+      "components": "V, S, M (polvo de diamante que valga al",
+      "duration": "Instantáneo",
+      "concentration": false,
+      "ritual": false,
+      "description": "menos 100 po y que se consume como parte del conjuro)\n\nTocas a una criatura y eliminas mágicamente uno de los\nsiguientes efectos de ella:\n+ 1 nivel de cansancio.\n+ Los estados de hechizado o petrificado.\n+ Una maldición, incluida la sintonización del objetivo\ncon un objeto mágico maldito.\n+ Cualquier reducción de una de las puntuaciones\nde característica del objetivo.\n+ Cualquier reducción de los puntos de golpe máximos\ndel objetivo.",
+      "bookPage": 328
     },
     {
       "id": "telequinesis",
@@ -14698,13 +16429,13 @@
         "hechicero",
         "mago"
       ],
-      "castingTime": "1 minuto",
-      "range": "Toque",
-      "components": "V, S, M (dos imanes naturales)",
+      "castingTime": "Acción",
+      "range": "45 m",
+      "components": "V, S, M (tres alfileres de plata)",
       "duration": "Instantáneo",
       "concentration": false,
       "ritual": false,
-      "description": "Lanzas un relámpago hacia un objetivo que puedas\nver dentro del alcance. A continuación, de ese objetivo\nsurgirán otros tres relámpagos dirigidos a otros tantos\nobjetivos de tu elección, cada uno de los cuales deberá\nestar a 9 m o menos del primero. Un objetivo puede ser\nuna criatura o un objeto y solo puede ser objetivo de uno\nde los relámpagos.\nCada objetivo hace una tirada de salvación de Destreza;\nsufrirá 10d8 de daño de relámpago si la falla o la mitad del\ndaño si la supera.\nCon un espacio de conjuro de nivel superior. Surge un\nrelámpago adicional del primer objetivo a otro objetivo\npor cada nivel por encima de 6 que tenga el espacio.\nREPARAR\nTruco de transmutación (bardo, clérigo, druida, hechicero,\nmago)\nEste conjuro repara una sola grieta o desgarrón en un\nobjeto que toques, como un eslabón roto en una cadena,\nlas dos mitades de una llave partida, una capa rasgada\no una fuga en una bota de vino. Mientras la grieta o el\ndesgarrón no tenga más de 30 cm de tamaño en ninguna\nde sus dimensiones, lo arreglarás sin dejar rastro del daño.\nEste conjuro puede reparar el componente físico de un\nobjeto mágico, pero no puede restaurar su magia.",
+      "description": "Lanzas un relámpago hacia un objetivo que puedas\nver dentro del alcance. A continuación, de ese objetivo\nsurgirán otros tres relámpagos dirigidos a otros tantos\nobjetivos de tu elección, cada uno de los cuales deberá\nestar a 9 m o menos del primero. Un objetivo puede ser\nuna criatura o un objeto y solo puede ser objetivo de uno\nde los relámpagos.\nCada objetivo hace una tirada de salvación de Destreza;\nsufrirá 10d8 de daño de relámpago si la falla o la mitad del\ndaño si la supera.\nCon un espacio de conjuro de nivel superior. Surge un\nrelámpago adicional del primer objetivo a otro objetivo\npor cada nivel por encima de 6 que tenga el espacio.",
       "bookPage": 327
     },
     {
@@ -14725,21 +16456,6 @@
       "ritual": false,
       "description": "Sugieres un curso de acción (de no más de 25 palabras)\na doce o menos criaturas que puedas ver dentro del\nalcance y que te puedan oír y entender. La sugerencia\ntiene que parecer factible y no ser claramente dañina para\ncualquiera de los objetivos o sus aliados. Por ejemplo,\npodrías decir: “Id hasta el pueblo por ese camino y ayudad\na sus habitantes a recoger la cosecha hasta que atardezca”,\no quizá “no es momento de luchar; soltad las armas,\nponeos a bailar y no paréis hasta dentro de una hora”.\nTodos los objetivos deberán superar una tirada de\nsalvación de Sabiduría o tendrán el estado de hechizados\nhasta que termine el conjuro o hasta que tus aliados o tú\nles hagáis daño. Cada objetivo hechizado llevará a cabo\nla sugerencia lo mejor que pueda. La actividad sugerida\npuede seguir hasta que termine el conjuro, pero si se\npuede completar en menos tiempo, el conjuro terminará\nsobre un objetivo cuando la complete.\nCon un espacio de conjuro de nivel superior. La duración\naumenta al usar espacios de nivel 7 (10 días), 8 (30 días)\n09 (366 días).",
       "bookPage": 334
-    },
-    {
-      "id": "tu_concentracion_puede_durar_mas_con_un_espacio_de",
-      "name": "Tu Concentración Puede Durar Más con un Espacio de",
-      "level": 6,
-      "school": "Conjuro",
-      "classes": [],
-      "castingTime": "Acción",
-      "range": "Personal",
-      "components": "V, S",
-      "duration": "Instantáneo",
-      "concentration": false,
-      "ritual": false,
-      "description": "u 8 o más (hasta 8 horas).",
-      "bookPage": 274
     },
     {
       "id": "urna_magica",
@@ -15540,13 +17256,13 @@
       "classes": [
         "clerigo"
       ],
-      "castingTime": "Acción   |",
-      "range": "Toque",
-      "components": "V, S   |",
+      "castingTime": "Acción",
+      "range": "18 m",
+      "components": "V, S",
       "duration": "Instantáneo",
       "concentration": false,
       "ritual": false,
-      "description": "De ti brota una oleada de energía curativa que envuelve\nalas criaturas que te rodean. Haces recuperar hasta\n700 puntos de golpe, repartidos como tú escojas entre\ncualquier cantidad de criaturas que puedas ver dentro\nCucmitto\nY   DE HIELO\ndel alcance. Las criaturas sanadas con este conjuro\ntambién se libran de los estados de cegadas, ensordecidas\ny envenenadas.\nCURAR HERIDAS\nAbjuración de nivel 1 (bardo, clérigo, druida, explorador,\npaladín)\nUna criatura a la que toques recupera una cantidad\nde puntos de golpe igual a 2d8 más tu modificador por   |\naptitud mágica.   ]\nCon un espacio de conjuro de nivel superior. La curación\naumenta en 2d8 por cada nivel por encima de 1 que tenga\nel espacio.",
+      "description": "De ti brota una oleada de energía curativa que envuelve\nalas criaturas que te rodean. Haces recuperar hasta\n700 puntos de golpe, repartidos como tú escojas entre\ncualquier cantidad de criaturas que puedas ver dentro\nCucmitto\nY   DE HIELO\ndel alcance. Las criaturas sanadas con este conjuro\ntambién se libran de los estados de cegadas, ensordecidas\ny envenenadas.",
       "bookPage": 267
     },
     {
@@ -15672,12 +17388,12 @@
         "mago"
       ],
       "castingTime": "Acción",
-      "range": "Toque",
-      "components": "V, S, M (pelo de animal o una pluma)",
-      "duration": "Concentración, hasta 1 hora",
+      "range": "18 m",
+      "components": "V, S, M (un diamante que valga al menos",
+      "duration": "Concentración, hasta 1 minuto",
       "concentration": true,
       "ritual": false,
-      "description": "5000 po)\nConjuras un portal que enlaza un espacio sin ocupar que\npuedas ver dentro del alcance con una ubicación precisa\nsituada en otro plano de existencia. El portal es una\nabertura circular a la que puedes dar un diámetro de entre\n1,5 y 6 m, que puedes orientar en la dirección que elijas.\nEl portal permanece hasta que el conjuro termine y puede\nverse su destino a través de él.\nEl portal tiene una parte delantera y otra trasera en\ncada plano en el que aparece y solo es posible desplazarse\na través de él si se atraviesa por la parte delantera.\nCualquier cosa que lo haga es transportada al instante\nal otro plano y aparecerá en el espacio sin ocupar más\ncercano al portal.\nLas deidades y otros gobernantes de planos pueden\nimpedir que los portales creados mediante este conjuro se\nabran en su presencia o en cualquier lugar dentro de sus\ndominios.\nCuando lances el conjuro, puedes decir el nombre de una\ncriatura específica (no sirven un pseudónimo, un título\no un apodo). Si esa criatura está en un plano distinto al\ntuyo, el portal se abrirá junto a la criatura mencionada\ny la transportará al espacio sin ocupar más cercano en tu\nlado del portal. No obtienes ningún poder especial sobre\nla criatura y será libre de actuar según tu DM considere\napropiado: puede irse, atacarte o ayudarte.\n\nOTTO EL BARDO LANZA PORTAL PARA\nABRIR UN ACCESO A LAS TIERRAS\nEXTERIORES.\nPOTENCIAR CARACTERÍSTICA\nTransmutación de nivel 2 (bardo, clérigo, druida, explorador,\nhechicero, mago)\nTocas a una criatura y eliges Fuerza, Destreza,\nInteligencia, Sabiduría o Carisma. Hasta que termine\nel conjuro, el objetivo tiene ventaja en las pruebas con\nla característica elegida.\nCon un espacio de conjuro de nivel superior. Puedes\nhacer objetivo a una criatura adicional por cada nivel\npor encima de 2 que tenga el espacio. Puedes elegir una\ncaracterística distinta para cada objetivo.",
+      "description": "5000 po)\nConjuras un portal que enlaza un espacio sin ocupar que\npuedas ver dentro del alcance con una ubicación precisa\nsituada en otro plano de existencia. El portal es una\nabertura circular a la que puedes dar un diámetro de entre\n1,5 y 6 m, que puedes orientar en la dirección que elijas.\nEl portal permanece hasta que el conjuro termine y puede\nverse su destino a través de él.\nEl portal tiene una parte delantera y otra trasera en\ncada plano en el que aparece y solo es posible desplazarse\na través de él si se atraviesa por la parte delantera.\nCualquier cosa que lo haga es transportada al instante\nal otro plano y aparecerá en el espacio sin ocupar más\ncercano al portal.\nLas deidades y otros gobernantes de planos pueden\nimpedir que los portales creados mediante este conjuro se\nabran en su presencia o en cualquier lugar dentro de sus\ndominios.\nCuando lances el conjuro, puedes decir el nombre de una\ncriatura específica (no sirven un pseudónimo, un título\no un apodo). Si esa criatura está en un plano distinto al\ntuyo, el portal se abrirá junto a la criatura mencionada\ny la transportará al espacio sin ocupar más cercano en tu\nlado del portal. No obtienes ningún poder especial sobre\nla criatura y será libre de actuar según tu DM considere\napropiado: puede irse, atacarte o ayudarte.\n\nOTTO EL BARDO LANZA PORTAL PARA\nABRIR UN ACCESO A LAS TIERRAS\nEXTERIORES.",
       "bookPage": 320
     },
     {

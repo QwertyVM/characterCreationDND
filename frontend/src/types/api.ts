@@ -45,7 +45,14 @@ export interface CompendiumBootstrap {
     dexCap: number | null;
     strRequirement: number | null;
     stealthDisadvantage: boolean;
+    weightKg?: number;
     costGp: number;
+  }[];
+  equipmentPacks?: {
+    id: string;
+    name: string;
+    costGp: number;
+    items: { name: string; quantity: number; weightKg: number }[];
   }[];
   eldritchInvocations: { id: string; name: string; minWarlockLevel: number; summary: string }[];
   metamagicOptions: { id: string; name: string; summary: string }[];
@@ -62,6 +69,12 @@ export interface CompendiumBootstrap {
     savingThrows: AbilityKey[];
     armorTraining: string[];
     weaponProficiencies: string[];
+    toolProficiencies?: string[];
+    toolChoice?: {
+      count: number;
+      categories: ('artisan' | 'musical' | 'gaming')[];
+      label: string;
+    };
     skillChoices: { count: number; options: string[] };
     startingEquipment: { code: 'A' | 'B' | 'C'; label: string; goldGp: number; items: string[] }[];
     weaponMasteriesByLevel?: number[];
@@ -100,6 +113,11 @@ export interface CompendiumBootstrap {
     sizeOptions: ('Pequeño' | 'Mediano')[];
     speed: number;
     darkvision: number;
+    innateSpellcasting?: {
+      fixedAbility?: AbilityKey;
+      chooseAbility?: boolean;
+      grants: { minLevel: number; spellId: string; fallbackName: string; isCantrip: boolean; lineageId?: string }[];
+    };
     traits: { name: string; summary: string }[];
     choices?: { id: string; type: string; label: string; count: number; options?: { id: string; name: string; description?: string }[] }[];
   }[];
@@ -194,6 +212,12 @@ export interface ComputedCharacterSheet {
     initiative: number;
     speed: number;
     passivePerception: number;
+    passiveInvestigation: number;
+    passiveInsight: number;
+    stealthDisadvantage: boolean;
+    armorStrPenaltyApplied: boolean;
+    totalWeightKg: number;
+    carryingCapacityKg: number;
     hitDice: { die: string; total: number; used: number }[];
     heroicInspiration: boolean;
   };
@@ -240,6 +264,37 @@ export interface ComputedCharacterSheet {
         range: string;
         concentration: boolean;
         ritual: boolean;
+        alwaysPrepared?: boolean;
+        note?: string;
+      }[];
+      spellbook?: {
+        id: string;
+        name: string;
+        level: number;
+        school: string;
+        castingTime: string;
+        range: string;
+        concentration: boolean;
+        ritual: boolean;
+      }[];
+    }[];
+    innateGroups?: {
+      source: string;
+      ability: AbilityKey;
+      spellSaveDc: number;
+      spellAttackBonus: number;
+      cantrips: { id: string; name: string; school: string; castingTime: string; range: string }[];
+      spells: {
+        id: string;
+        name: string;
+        level: number;
+        school: string;
+        castingTime: string;
+        range: string;
+        concentration: boolean;
+        ritual: boolean;
+        alwaysPrepared?: boolean;
+        note?: string;
       }[];
     }[];
   };
@@ -253,6 +308,8 @@ export interface ComputedCharacterSheet {
       kind: 'weapon' | 'armor' | 'shield' | 'gear';
       refId?: string;
       quantity: number;
+      weightKg?: number;
+      source?: string;
       equipped: boolean;
     }[];
   };

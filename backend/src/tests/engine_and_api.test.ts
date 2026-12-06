@@ -224,6 +224,9 @@ describe('API y Motor de Reglas D&D 2024 (Nivel 1 → 20+ y Multiclase)', async 
         abilityBonuses: { str: 1, cha: 2 }, // STR 15, CHA 17, INT 8 (no elegible para Mago!)
         toolChoice: 'Ajedrez de dragón',
         equipmentChoice: 'A',
+        originFeatChoices: {
+          skilledSkills: ['deception', 'insight', 'intimidation'],
+        },
       },
       speciesId: 'aasimar',
       speciesChoices: { size: 'Mediano' },

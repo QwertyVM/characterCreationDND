@@ -12,6 +12,10 @@ import {
 } from 'lucide-react';
 import { api } from '../api/client';
 import {
+  OriginFeatChoicesPanel,
+  OriginFeatChoicesState,
+} from '../components/OriginFeatChoicesPanel';
+import {
   ABILITY_KEYS,
   ABILITY_NAMES,
   ABILITY_SHORT,
@@ -53,11 +57,14 @@ export function CreateWizardPage({ compendium, onCancel, onCreated }: CreateWiza
   const [bgPlus1, setBgPlus1] = useState<AbilityKey>('con');
   const [bgToolChoice, setBgToolChoice] = useState('Dados');
   const [bgEquipChoice, setBgEquipChoice] = useState<'A' | 'B'>('A');
+  const [bgOriginFeatChoices, setBgOriginFeatChoices] = useState<OriginFeatChoicesState>({});
 
   const [speciesSize, setSpeciesSize] = useState<'Pequeño' | 'Mediano'>('Mediano');
   const [speciesLineage, setSpeciesLineage] = useState<string>('');
+  const [speciesSpellAbility, setSpeciesSpellAbility] = useState<'int' | 'wis' | 'cha'>('int');
   const [speciesExtraSkill, setSpeciesExtraSkill] = useState<string>('perception');
   const [speciesExtraFeatId, setSpeciesExtraFeatId] = useState<string>('duro');
+  const [speciesExtraFeatChoices, setSpeciesExtraFeatChoices] = useState<OriginFeatChoicesState>({});
   const [extraLanguages, setExtraLanguages] = useState<string[]>(['Elfo', 'Enano']);
 
   // Ability scores
@@ -75,6 +82,10 @@ export function CreateWizardPage({ compendium, onCancel, onCreated }: CreateWiza
 
   // Level 1 class choices
   const [skills, setSkills] = useState<string[]>(['acrobatics', 'survival']);
+  const [replacementSkills, setReplacementSkills] = useState<string[]>([]);
+  const [classToolChoices, setClassToolChoices] = useState<string[]>([]);
+  const [replacementTools, setReplacementTools] = useState<string[]>([]);
+  const [rogueExtraLanguage, setRogueExtraLanguage] = useState<string>('Goblin');
   const [classEquipChoice, setClassEquipChoice] = useState<'A' | 'B' | 'C'>('A');
   const [weaponMasteries, setWeaponMasteries] = useState<string[]>(['espadon', 'mangual', 'jabalina']);
   const [fightingStyleId, setFightingStyleId] = useState<string>('defensa');
@@ -82,6 +93,7 @@ export function CreateWizardPage({ compendium, onCancel, onCreated }: CreateWiza
   const [eldritchInvocations, setEldritchInvocations] = useState<string[]>([]);
   const [expertise, setExpertise] = useState<string[]>([]);
   const [cantripsAdded, setCantripsAdded] = useState<string[]>([]);
+  const [spellbookAdded, setSpellbookAdded] = useState<string[]>([]);
   const [spellsAdded, setSpellsAdded] = useState<string[]>([]);
 
   // Class spells pool loaded from backend
@@ -129,13 +141,31 @@ export function CreateWizardPage({ compendium, onCancel, onCreated }: CreateWiza
       .slice(0, selectedClass.skillChoices.count);
     setSkills(defaultSkills);
 
-    // Masteries
+    // Masteries (filtered by class eligibility: Barbarian melee-only, Rogue proficient-only)
     const wmCount = selectedClass.weaponMasteriesByLevel?.[0] || 0;
     if (wmCount > 0) {
-      setWeaponMasteries(compendium.weapons.slice(0, wmCount).map(w => w.id));
+      const eligibleWeapons = compendium.weapons.filter(w => {
+        if (selectedClass.id === 'barbaro') return w.rangeType === 'Cuerpo a cuerpo';
+        if (selectedClass.id === 'picaro') {
+          if (w.category === 'Sencilla') return true;
+          return w.properties.some(p => p.toLowerCase().includes('sutil') || p.toLowerCase().includes('ligera'));
+        }
+        return true;
+      });
+      setWeaponMasteries(eligibleWeapons.slice(0, wmCount).map(w => w.id));
     } else {
       setWeaponMasteries([]);
     }
+
+    // Class tool choices (Bard 3 instruments, Monk 1 artisan/musical)
+    if (selectedClass.toolChoice) {
+      const pool = selectedClass.toolChoice.categories.flatMap(cat => compendium.tools[cat]);
+      setClassToolChoices(pool.slice(0, selectedClass.toolChoice.count));
+    } else {
+      setClassToolChoices([]);
+    }
+    setReplacementSkills([]);
+    setReplacementTools([]);
 
     // Class order defaults
     const orderChoice = selectedClass.features
@@ -166,6 +196,7 @@ export function CreateWizardPage({ compendium, onCancel, onCreated }: CreateWiza
     setExpertise(expChoice ? defaultSkills.slice(0, expChoice.count) : []);
 
     setCantripsAdded([]);
+    setSpellbookAdded([]);
     setSpellsAdded([]);
   }, [selectedClass]);
 
@@ -173,6 +204,7 @@ export function CreateWizardPage({ compendium, onCancel, onCreated }: CreateWiza
   useEffect(() => {
     setBgPlus2(selectedBg.abilityOptions[0]);
     setBgPlus1(selectedBg.abilityOptions[1]);
+    setBgOriginFeatChoices({});
     if (selectedBg.toolProficiency.chooseFromCategory) {
       const cat = selectedBg.toolProficiency.chooseFromCategory;
       setBgToolChoice(compendium.tools[cat][0] || '');
@@ -186,8 +218,10 @@ export function CreateWizardPage({ compendium, onCancel, onCreated }: CreateWiza
     setSpeciesSize(selectedSpecies.sizeOptions[0]);
     const lin = selectedSpecies.choices?.find(c => c.id === 'lineage');
     setSpeciesLineage(lin?.options?.[0]?.id || '');
+    setSpeciesExtraFeatChoices({});
     if (selectedSpecies.id === 'elfo') {
       setSpeciesExtraSkill('perception');
+      setSpeciesExtraFeatId('');
     } else if (selectedSpecies.id === 'humano') {
       setSpeciesExtraSkill('perception');
       const altOriginFeat = compendium.feats.find(
@@ -239,17 +273,24 @@ export function CreateWizardPage({ compendium, onCancel, onCreated }: CreateWiza
         abilityBonuses: backgroundBonuses,
         toolChoice: bgToolChoice,
         equipmentChoice: bgEquipChoice,
+        originFeatChoices: Object.keys(bgOriginFeatChoices).length ? bgOriginFeatChoices : undefined,
       },
       speciesId,
       speciesChoices: {
         size: speciesSize,
         lineage: speciesLineage || undefined,
+        spellcastingAbility: selectedSpecies.innateSpellcasting?.chooseAbility ? speciesSpellAbility : undefined,
         extraSkill: speciesExtraSkill || undefined,
         extraOriginFeatId: speciesExtraFeatId || undefined,
+        extraOriginFeatChoices: Object.keys(speciesExtraFeatChoices).length ? speciesExtraFeatChoices : undefined,
       },
       languages: ['Común', ...extraLanguages],
       level1Choices: {
         skills,
+        replacementSkills: replacementSkills.length ? replacementSkills : undefined,
+        toolChoices: classToolChoices.length ? classToolChoices : undefined,
+        replacementTools: replacementTools.length ? replacementTools : undefined,
+        extraLanguage: classId === 'picaro' ? rogueExtraLanguage || undefined : undefined,
         equipmentChoice: classEquipChoice,
         weaponMasteries: weaponMasteries.length ? weaponMasteries : undefined,
         fightingStyleId: fightingStyleId || undefined,
@@ -257,6 +298,7 @@ export function CreateWizardPage({ compendium, onCancel, onCreated }: CreateWiza
         eldritchInvocations: eldritchInvocations.length ? eldritchInvocations : undefined,
         expertise: expertise.length ? expertise : undefined,
         cantripsAdded: cantripsAdded.length ? cantripsAdded : undefined,
+        spellbookAdded: classId === 'mago' && spellbookAdded.length ? spellbookAdded : undefined,
         spellsAdded: spellsAdded.length ? spellsAdded : undefined,
       },
     }),
@@ -274,13 +316,20 @@ export function CreateWizardPage({ compendium, onCancel, onCreated }: CreateWiza
       backgroundBonuses,
       bgToolChoice,
       bgEquipChoice,
+      bgOriginFeatChoices,
       speciesId,
       speciesSize,
       speciesLineage,
+      speciesSpellAbility,
       speciesExtraSkill,
       speciesExtraFeatId,
+      speciesExtraFeatChoices,
       extraLanguages,
       skills,
+      replacementSkills,
+      classToolChoices,
+      replacementTools,
+      rogueExtraLanguage,
       classEquipChoice,
       weaponMasteries,
       fightingStyleId,
@@ -288,7 +337,9 @@ export function CreateWizardPage({ compendium, onCancel, onCreated }: CreateWiza
       eldritchInvocations,
       expertise,
       cantripsAdded,
+      spellbookAdded,
       spellsAdded,
+      selectedSpecies.innateSpellcasting?.chooseAbility,
     ]
   );
 
@@ -371,11 +422,41 @@ export function CreateWizardPage({ compendium, onCancel, onCreated }: CreateWiza
     }
   }
 
-  const allProficientSkillsSoFar = new Set([
+  const baseSkillSources = [
     ...selectedBg.skills,
     ...skills,
     ...(speciesExtraSkill ? [speciesExtraSkill] : []),
+  ];
+  const uniqueBaseSkills = new Set(baseSkillSources);
+  const duplicateSkillsNeeded = baseSkillSources.length - uniqueBaseSkills.size;
+
+  const bgToolActual = selectedBg.toolProficiency.fixed || bgToolChoice;
+  const classToolSources = [...(selectedClass.toolProficiencies || []), ...classToolChoices];
+  const allToolSources = [...(bgToolActual ? [bgToolActual] : []), ...classToolSources];
+  const uniqueToolsSoFar = new Set(allToolSources);
+  const duplicateToolsNeeded = allToolSources.length - uniqueToolsSoFar.size;
+
+  const allProficientSkillsSoFar = new Set([
+    ...selectedBg.skills,
+    ...skills,
+    ...replacementSkills,
+    ...(bgOriginFeatChoices.skilledSkills || []),
+    ...(speciesExtraFeatChoices.skilledSkills || []),
+    ...(speciesExtraSkill ? [speciesExtraSkill] : []),
   ]);
+
+  const eligibleMasteryWeapons = useMemo(
+    () =>
+      compendium.weapons.filter(w => {
+        if (selectedClass.id === 'barbaro') return w.rangeType === 'Cuerpo a cuerpo';
+        if (selectedClass.id === 'picaro') {
+          if (w.category === 'Sencilla') return true;
+          return w.properties.some(p => p.toLowerCase().includes('sutil') || p.toLowerCase().includes('ligera'));
+        }
+        return true;
+      }),
+    [compendium.weapons, selectedClass.id]
+  );
 
   const filteredCantrips = classSpellsPool.filter(
     s => s.level === 0 && (!spellSearch || s.name.toLowerCase().includes(spellSearch.toLowerCase()))
@@ -592,6 +673,14 @@ export function CreateWizardPage({ compendium, onCancel, onCreated }: CreateWiza
                         <strong>Opción B:</strong> {selectedBg.goldOptionB} po
                       </button>
                     </div>
+
+                    <OriginFeatChoicesPanel
+                      featId={selectedBg.originFeatId}
+                      label={`Trasfondo (${selectedBg.name})`}
+                      compendium={compendium}
+                      value={bgOriginFeatChoices}
+                      onChange={setBgOriginFeatChoices}
+                    />
                   </div>
                 </div>
 
@@ -695,6 +784,28 @@ export function CreateWizardPage({ compendium, onCancel, onCreated }: CreateWiza
                       </div>
                     )}
 
+                    {/* Species innate spellcasting ability (Elf, Gnome, Tiefling) */}
+                    {selectedSpecies.innateSpellcasting?.chooseAbility && (
+                      <div className="flex flex-wrap items-center gap-2">
+                        <span className="font-medium text-stone-300">
+                          Aptitud mágica de {selectedSpecies.name}:
+                        </span>
+                        {(['int', 'wis', 'cha'] as const).map(ab => (
+                          <button
+                            key={ab}
+                            onClick={() => setSpeciesSpellAbility(ab)}
+                            className={`cursor-pointer rounded-md border px-2.5 py-1 text-xs font-semibold ${
+                              speciesSpellAbility === ab
+                                ? 'border-indigo-400 bg-indigo-500/20 text-indigo-200'
+                                : 'border-stone-700 bg-stone-900 text-stone-400'
+                            }`}
+                          >
+                            {ABILITY_NAMES[ab]}
+                          </button>
+                        ))}
+                      </div>
+                    )}
+
                     {/* Human extra origin feat */}
                     {selectedSpecies.id === 'humano' && (
                       <div>
@@ -703,7 +814,10 @@ export function CreateWizardPage({ compendium, onCancel, onCreated }: CreateWiza
                         </label>
                         <select
                           value={speciesExtraFeatId}
-                          onChange={e => setSpeciesExtraFeatId(e.target.value)}
+                          onChange={e => {
+                            setSpeciesExtraFeatId(e.target.value);
+                            setSpeciesExtraFeatChoices({});
+                          }}
                           className="w-full rounded-lg border border-stone-700 bg-stone-900 px-3 py-2 text-xs text-stone-100"
                         >
                           {compendium.feats
@@ -718,6 +832,13 @@ export function CreateWizardPage({ compendium, onCancel, onCreated }: CreateWiza
                               </option>
                             ))}
                         </select>
+                        <OriginFeatChoicesPanel
+                          featId={speciesExtraFeatId}
+                          label="Humano (Versátil)"
+                          compendium={compendium}
+                          value={speciesExtraFeatChoices}
+                          onChange={setSpeciesExtraFeatChoices}
+                        />
                       </div>
                     )}
 
@@ -1065,7 +1186,151 @@ export function CreateWizardPage({ compendium, onCancel, onCreated }: CreateWiza
                       );
                     })}
                   </div>
+
+                  {/* Duplicate skill replacement (PHB 2024 rule) */}
+                  {duplicateSkillsNeeded > 0 && (
+                    <div className="mt-3 rounded-xl border border-amber-500/35 bg-amber-950/20 p-3">
+                      <div className="text-xs font-semibold text-amber-200">
+                        Regla PHB 2024 — Reemplazo de habilidad duplicada ({replacementSkills.length} / {duplicateSkillsNeeded})
+                      </div>
+                      <p className="mt-0.5 text-[11px] text-stone-400">
+                        Repetiste una habilidad entre Trasfondo, Especie y Clase: elige cualquier otra habilidad libre.
+                      </p>
+                      <div className="mt-2 flex flex-wrap gap-1.5">
+                        {compendium.skills
+                          .filter(s => !uniqueBaseSkills.has(s.id))
+                          .map(s => {
+                            const picked = replacementSkills.includes(s.id);
+                            return (
+                              <button
+                                key={s.id}
+                                onClick={() =>
+                                  toggleArraySelection(
+                                    replacementSkills,
+                                    s.id,
+                                    duplicateSkillsNeeded,
+                                    setReplacementSkills
+                                  )
+                                }
+                                className={`cursor-pointer rounded-lg border px-2.5 py-1 text-xs ${
+                                  picked
+                                    ? 'border-amber-400 bg-amber-500/20 text-amber-100'
+                                    : 'border-stone-700 bg-stone-900 text-stone-300'
+                                }`}
+                              >
+                                {s.name}
+                              </button>
+                            );
+                          })}
+                      </div>
+                    </div>
+                  )}
                 </div>
+
+                {/* Class Tool Choices (Bard 3 musical instruments, Monk 1 artisan/musical) */}
+                {selectedClass.toolChoice && (
+                  <div>
+                    <h3 className="text-sm font-bold text-stone-200">
+                      {selectedClass.toolChoice.label} ({classToolChoices.length} / {selectedClass.toolChoice.count})
+                    </h3>
+                    <div className="mt-2 flex max-h-36 flex-wrap gap-1.5 overflow-y-auto pr-1">
+                      {selectedClass.toolChoice.categories
+                        .flatMap(cat => compendium.tools[cat])
+                        .map(t => {
+                          const picked = classToolChoices.includes(t);
+                          return (
+                            <button
+                              key={t}
+                              onClick={() =>
+                                toggleArraySelection(
+                                  classToolChoices,
+                                  t,
+                                  selectedClass.toolChoice!.count,
+                                  setClassToolChoices
+                                )
+                              }
+                              className={`cursor-pointer rounded-lg border px-2.5 py-1 text-xs ${
+                                picked
+                                  ? 'border-amber-400 bg-amber-500/15 text-amber-100'
+                                  : 'border-stone-800 bg-stone-950/60 text-stone-300 hover:border-stone-700'
+                              }`}
+                            >
+                              {t}
+                            </button>
+                          );
+                        })}
+                    </div>
+                  </div>
+                )}
+
+                {/* Duplicate Tool Replacement (e.g. Rogue + Criminal) */}
+                {duplicateToolsNeeded > 0 && (
+                  <div className="rounded-xl border border-amber-500/35 bg-amber-950/20 p-3">
+                    <div className="text-xs font-semibold text-amber-200">
+                      Regla PHB 2024 — Reemplazo de herramienta duplicada ({replacementTools.length} / {duplicateToolsNeeded})
+                    </div>
+                    <p className="mt-0.5 text-[11px] text-stone-400">
+                      Tu trasfondo y tu clase otorgan la misma herramienta: elige otra herramienta en su lugar.
+                    </p>
+                    <div className="mt-2 flex max-h-32 flex-wrap gap-1.5 overflow-y-auto pr-1">
+                      {[
+                        ...compendium.tools.artisan,
+                        ...compendium.tools.musical,
+                        ...compendium.tools.gaming,
+                        ...compendium.tools.other,
+                      ]
+                        .filter(t => !uniqueToolsSoFar.has(t))
+                        .map(t => {
+                          const picked = replacementTools.includes(t);
+                          return (
+                            <button
+                              key={t}
+                              onClick={() =>
+                                toggleArraySelection(
+                                  replacementTools,
+                                  t,
+                                  duplicateToolsNeeded,
+                                  setReplacementTools
+                                )
+                              }
+                              className={`cursor-pointer rounded-lg border px-2.5 py-1 text-xs ${
+                                picked
+                                  ? 'border-amber-400 bg-amber-500/20 text-amber-100'
+                                  : 'border-stone-700 bg-stone-900 text-stone-300'
+                              }`}
+                            >
+                              {t}
+                            </button>
+                          );
+                        })}
+                    </div>
+                  </div>
+                )}
+
+                {/* Rogue L1 Extra Language (Thieves' Cant) */}
+                {selectedClass.id === 'picaro' && (
+                  <div>
+                    <h3 className="text-sm font-bold text-stone-200">
+                      Jerga de ladrones — Idioma adicional
+                    </h3>
+                    <p className="text-xs text-stone-400 mb-1.5">
+                      En D&amp;D 2024, Jerga de ladrones otorga además 1 idioma adicional a tu elección.
+                    </p>
+                    <select
+                      value={rogueExtraLanguage}
+                      onChange={e => setRogueExtraLanguage(e.target.value)}
+                      className="rounded-lg border border-stone-700 bg-stone-900 px-3 py-1.5 text-xs text-stone-100"
+                    >
+                      {[...compendium.languages.standard, ...compendium.languages.rare]
+                        .filter(l => l !== 'Común' && l !== 'Jerga de ladrones' && !extraLanguages.includes(l))
+                        .map(l => (
+                          <option key={l} value={l}>
+                            {l}
+                          </option>
+                        ))}
+                    </select>
+                  </div>
+                )}
 
                 {/* Class Order (Cleric / Druid) */}
                 {orderChoiceMeta && (
@@ -1122,7 +1387,7 @@ export function CreateWizardPage({ compendium, onCancel, onCreated }: CreateWiza
                       Maestría con Armas ({weaponMasteries.length} / {lvl1MasteriesRequired})
                     </h3>
                     <div className="mt-2 grid max-h-56 grid-cols-2 gap-2 overflow-y-auto pr-1 sm:grid-cols-3">
-                      {compendium.weapons.map(w => {
+                      {eligibleMasteryWeapons.map(w => {
                         const m = compendium.weaponMasteries.find(x => x.id === w.masteryId);
                         const picked = weaponMasteries.includes(w.id);
                         return (
@@ -1261,7 +1526,80 @@ export function CreateWizardPage({ compendium, onCancel, onCreated }: CreateWiza
                       </div>
                     )}
 
-                    {requiredPreparedSpells > 0 && (
+                    {selectedClass.id === 'mago' && (
+                      <div className="space-y-3">
+                        <div>
+                          <div className="mb-1.5 text-xs font-semibold text-amber-200">
+                            Libro de conjuros — Elige 6 conjuros de Nivel 1 ({spellbookAdded.length} / 6)
+                          </div>
+                          <div className="grid max-h-48 grid-cols-2 gap-1.5 overflow-y-auto pr-1 sm:grid-cols-3">
+                            {filteredLevel1Spells.map(sp => {
+                              const inBook = spellbookAdded.includes(sp.id);
+                              return (
+                                <button
+                                  key={sp.id}
+                                  onClick={() => {
+                                    if (inBook) {
+                                      setSpellbookAdded(prev => prev.filter(x => x !== sp.id));
+                                      setSpellsAdded(prev => prev.filter(x => x !== sp.id));
+                                    } else if (spellbookAdded.length < 6) {
+                                      setSpellbookAdded(prev => [...prev, sp.id]);
+                                      if (spellsAdded.length < requiredPreparedSpells) {
+                                        setSpellsAdded(prev => [...prev, sp.id]);
+                                      }
+                                    }
+                                  }}
+                                  className={`cursor-pointer rounded-lg border px-2.5 py-2 text-left text-xs ${
+                                    inBook
+                                      ? 'border-amber-400 bg-amber-500/20 text-amber-100'
+                                      : 'border-stone-800 bg-stone-950/60 text-stone-300 hover:border-stone-700'
+                                  }`}
+                                >
+                                  <div className="font-semibold truncate">{sp.name}</div>
+                                  <div className="text-[10px] text-stone-400">
+                                    {sp.school}
+                                    {sp.ritual ? ' · Ritual' : ''}
+                                    {sp.concentration ? ' · Conc.' : ''}
+                                  </div>
+                                </button>
+                              );
+                            })}
+                          </div>
+                        </div>
+
+                        {spellbookAdded.length > 0 && (
+                          <div>
+                            <div className="mb-1.5 text-xs font-semibold text-indigo-200">
+                              Preparados hoy de tu Libro ({spellsAdded.length} / {requiredPreparedSpells})
+                            </div>
+                            <div className="flex flex-wrap gap-1.5">
+                              {spellbookAdded.map(sid => {
+                                const sp = classSpellsPool.find(x => x.id === sid);
+                                if (!sp) return null;
+                                const prep = spellsAdded.includes(sid);
+                                return (
+                                  <button
+                                    key={sid}
+                                    onClick={() =>
+                                      toggleArraySelection(spellsAdded, sid, requiredPreparedSpells, setSpellsAdded)
+                                    }
+                                    className={`cursor-pointer rounded-lg border px-2.5 py-1.5 text-xs ${
+                                      prep
+                                        ? 'border-indigo-400 bg-indigo-500/25 text-indigo-100'
+                                        : 'border-stone-700 bg-stone-900 text-stone-400'
+                                    }`}
+                                  >
+                                    {sp.name}
+                                  </button>
+                                );
+                              })}
+                            </div>
+                          </div>
+                        )}
+                      </div>
+                    )}
+
+                    {selectedClass.id !== 'mago' && requiredPreparedSpells > 0 && (
                       <div>
                         <div className="mb-1.5 text-xs font-semibold text-stone-300">
                           Conjuros preparados Nivel 1 ({spellsAdded.length} / {requiredPreparedSpells})
