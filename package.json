@@ -1,0 +1,13 @@
+{
+  "name": "dnd2024-character-creator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Creador y gestor continuo de personajes de D&D 2024 (Nivel 1 a 20+ con Multiclase)",
+  "scripts": {
+    "build:compendium": "npm --prefix backend run build:compendium",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "test": "npm --prefix backend test"
+  }
+}
